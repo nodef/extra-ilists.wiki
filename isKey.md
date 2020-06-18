@@ -1,9 +1,9 @@
-Checks if entries has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-entries.isKey(x, k);
-// x: entries
+lists.isKey(x, k);
+// x: lists
 // k: key?
 ```
 
@@ -31,3 +31,7 @@ entries.isKey(x, 'c');
 [keys]: https://github.com/nodef/extra-entries/wiki/keys
 [isKey]: https://github.com/nodef/extra-entries/wiki/isKey
 [:vhs:]: https://asciinema.org/a/340371
+[:running:]: https://npm.runkit.com/@extra-lists/is-key
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-key
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-key.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-key/

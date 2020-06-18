@@ -2,9 +2,9 @@ Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [some], [every].
 
 ```javascript
-entries.every(x, ft);
-// x:  entries
-// ft: test function (v, k, x)
+lists.every(x, ft);
+// x:  lists
+// ft: test function (v, k ,x)
 ```
 
 ```javascript
@@ -32,3 +32,7 @@ entries.every(x, v => v > -10);
 [some]: https://github.com/nodef/extra-entries/wiki/some
 [every]: https://github.com/nodef/extra-entries/wiki/every
 [:vhs:]: https://asciinema.org/a/340351
+[:running:]: https://npm.runkit.com/@extra-lists/every
+[:package:]: https://www.npmjs.com/package/@extra-lists/every
+[:moon:]: https://www.npmjs.com/package/@extra-lists/every.min
+[:ledger:]: https://unpkg.com/@extra-lists/every/

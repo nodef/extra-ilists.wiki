@@ -1,10 +1,10 @@
-Checks if entries have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-entries.isDisjoint(x, y);
-// x: entries
-// y: another entries
+lists.isDisjoint(x, y);
+// x: lists
+// y: another lists
 ```
 
 ```javascript
@@ -35,3 +35,7 @@ entries.isDisjoint(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/340366
+[:running:]: https://npm.runkit.com/@extra-lists/is-disjoint
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-disjoint
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-disjoint.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-disjoint/

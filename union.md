@@ -1,11 +1,11 @@
-Gives entries present in any entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives lists present in any lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-entries.union(x, y, [fc]);
-// x:  entries
-// y:  another entries
+lists.union(x, y, [fc]);
+// x:  lists
+// y:  another lists
 // fc: combine function (a, b)
 ```
 
@@ -41,3 +41,7 @@ var y = [['b', 20], ['c', 30], ['d', 40]];
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/340404
+[:running:]: https://npm.runkit.com/@extra-lists/union
+[:package:]: https://www.npmjs.com/package/@extra-lists/union
+[:moon:]: https://www.npmjs.com/package/@extra-lists/union.min
+[:ledger:]: https://unpkg.com/@extra-lists/union/

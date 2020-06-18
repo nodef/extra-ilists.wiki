@@ -1,9 +1,9 @@
-Lists cartesian product of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-entries.cartesianProduct(xs, fm);
-// xs: n entries
+lists.cartesianProduct(xs, fm);
+// xs: lists
 // fm: map function (vs, i)
 ```
 
@@ -50,3 +50,7 @@ var y = [['d', 10], ['e', 20]];
 [cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-entries/wiki/zip
 [:vhs:]: https://asciinema.org/a/340340
+[:running:]: https://npm.runkit.com/@extra-lists/cartesian-product
+[:package:]: https://www.npmjs.com/package/@extra-lists/cartesian-product
+[:moon:]: https://www.npmjs.com/package/@extra-lists/cartesian-product.min
+[:ledger:]: https://unpkg.com/@extra-lists/cartesian-product/

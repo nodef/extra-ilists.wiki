@@ -2,8 +2,8 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [count], [countAs].
 
 ```javascript
-entries.countAs(x, fm);
-// x:  entries
+lists.countAs(x, [fm]);
+// x:  lists
 // fm: map function (v, k, x)
 // --> Map {value => count}
 ```
@@ -33,3 +33,7 @@ entries.countAs(x, v => v % 2);
 [count]: https://github.com/nodef/extra-entries/wiki/count
 [countAs]: https://github.com/nodef/extra-entries/wiki/countAs
 [:vhs:]: https://asciinema.org/a/340346
+[:running:]: https://npm.runkit.com/@extra-lists/count-as
+[:package:]: https://www.npmjs.com/package/@extra-lists/count-as
+[:moon:]: https://www.npmjs.com/package/@extra-lists/count-as.min
+[:ledger:]: https://unpkg.com/@extra-lists/count-as/

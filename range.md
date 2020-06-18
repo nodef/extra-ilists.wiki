@@ -2,8 +2,8 @@ Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [min], [max], [range].
 
 ```javascript
-entries.range(x, [fc], [fm]);
-// x:  entries
+lists.range(x, [fc], [fm]);
+// x:  lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 // --> [smallest, largest]
@@ -35,3 +35,7 @@ entries.range(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-entries/wiki/max
 [range]: https://github.com/nodef/extra-entries/wiki/range
 [:vhs:]: https://asciinema.org/a/340383
+[:running:]: https://npm.runkit.com/@extra-lists/range
+[:package:]: https://www.npmjs.com/package/@extra-lists/range
+[:moon:]: https://www.npmjs.com/package/@extra-lists/range.min
+[:ledger:]: https://unpkg.com/@extra-lists/range/

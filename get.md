@@ -2,8 +2,8 @@ Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-entries.get(x, k);
-// x: entries
+lists.get(x, k);
+// x: lists
 // k: key
 ```
 
@@ -32,3 +32,7 @@ entries.get(x, 'd');
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
 [:vhs:]: https://asciinema.org/a/340360
+[:running:]: https://npm.runkit.com/@extra-lists/get
+[:package:]: https://www.npmjs.com/package/@extra-lists/get
+[:moon:]: https://www.npmjs.com/package/@extra-lists/get.min
+[:ledger:]: https://unpkg.com/@extra-lists/get/

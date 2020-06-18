@@ -1,7 +1,7 @@
-Checks if value is entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if value is lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-entries.is(v);
+lists.is(v);
 // v: value
 ```
 
@@ -28,3 +28,7 @@ entries.is(1);
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is.min
 [:ledger:]: https://unpkg.com/@extra-entries/is/
 [:vhs:]: https://asciinema.org/a/340365
+[:running:]: https://npm.runkit.com/@extra-lists/is
+[:package:]: https://www.npmjs.com/package/@extra-lists/is
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is.min
+[:ledger:]: https://unpkg.com/@extra-lists/is/

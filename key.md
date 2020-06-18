@@ -2,8 +2,8 @@ Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-entries.key(x, [r]);
-// x: entries
+lists.key(x, [r]);
+// x: lists
 // r: random seed 0->1
 ```
 
@@ -30,3 +30,7 @@ entries.key(x, 0.5);
 [keys]: https://github.com/nodef/extra-entries/wiki/keys
 [isKey]: https://github.com/nodef/extra-entries/wiki/isKey
 [:vhs:]: https://asciinema.org/a/340375
+[:running:]: https://npm.runkit.com/@extra-lists/key
+[:package:]: https://www.npmjs.com/package/@extra-lists/key
+[:moon:]: https://www.npmjs.com/package/@extra-lists/key.min
+[:ledger:]: https://unpkg.com/@extra-lists/key/

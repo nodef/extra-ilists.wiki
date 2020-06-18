@@ -1,10 +1,10 @@
-Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two lists are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-entries.isEqual(x, y, [fc], [fm]);
-// x:  a map
-// y:  another map
+lists.isEqual(x, y, [fc], [fm]);
+// x:  lists
+// y:  another lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
@@ -41,3 +41,7 @@ entries.isEqual(x, y, null, v => v % 10);
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-equal/
 [:vhs:]: https://asciinema.org/a/340370
+[:running:]: https://npm.runkit.com/@extra-lists/is-equal
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-equal
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-equal.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-equal/

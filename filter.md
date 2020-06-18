@@ -3,8 +3,8 @@ Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-entries.filter(x, ft);
-// x:  entries
+lists.filter(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -48,3 +48,7 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [reject]: https://github.com/nodef/extra-entries/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/340352
+[:running:]: https://npm.runkit.com/@extra-lists/filter
+[:package:]: https://www.npmjs.com/package/@extra-lists/filter
+[:moon:]: https://www.npmjs.com/package/@extra-lists/filter.min
+[:ledger:]: https://unpkg.com/@extra-lists/filter/

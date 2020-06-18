@@ -2,8 +2,8 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [count], [countAs].
 
 ```javascript
-entries.count(x, ft);
-// x:  a map
+lists.count(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -32,3 +32,7 @@ entries.count(x, v => v % 2 === 0);
 [count]: https://github.com/nodef/extra-entries/wiki/count
 [countAs]: https://github.com/nodef/extra-entries/wiki/countAs
 [:vhs:]: https://asciinema.org/a/340345
+[:running:]: https://npm.runkit.com/@extra-lists/count
+[:package:]: https://www.npmjs.com/package/@extra-lists/count
+[:moon:]: https://www.npmjs.com/package/@extra-lists/count.min
+[:ledger:]: https://unpkg.com/@extra-lists/count/

@@ -1,9 +1,9 @@
-Checks if entries has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [isEntry].
 
 ```javascript
-entries.isEntry(x, e, [fc], [fm]);
-// x:  entries
+lists.isEntry(x, e, [fc], [fm]);
+// x:  a map
 // e:  entry?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
@@ -35,3 +35,7 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [entry]: https://github.com/nodef/extra-entries/wiki/entry
 [isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
 [:vhs:]: https://asciinema.org/a/340369
+[:running:]: https://npm.runkit.com/@extra-lists/is-entry
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-entry
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-entry.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-entry/

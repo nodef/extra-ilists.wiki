@@ -1,10 +1,10 @@
-Flattens nested entries to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested lists to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-entries.flat(x, [n], [fm], [ft]);
-// x:  nested entries
-// n:  maximum depth (-1 => all)
+lists.flat(x, [n], [fm], [ft]);
+// x:  nested lists
+// n:  maximum depth (-1)
 // fm: map function (v, k, x)
 // ft: test function (v, k, x)
 ```
@@ -47,3 +47,7 @@ var x = [
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
 [:vhs:]: https://asciinema.org/a/340674
+[:running:]: https://npm.runkit.com/@extra-lists/flat
+[:package:]: https://www.npmjs.com/package/@extra-lists/flat
+[:moon:]: https://www.npmjs.com/package/@extra-lists/flat.min
+[:ledger:]: https://unpkg.com/@extra-lists/flat/

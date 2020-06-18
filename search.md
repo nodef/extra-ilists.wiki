@@ -3,8 +3,8 @@ Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-entries.search(x, ft);
-// x:  entries
+lists.search(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -34,3 +34,7 @@ entries.search(x, v => v === 4);
 [find]: https://github.com/nodef/extra-entries/wiki/find
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/340390
+[:running:]: https://npm.runkit.com/@extra-lists/search
+[:package:]: https://www.npmjs.com/package/@extra-lists/search
+[:moon:]: https://www.npmjs.com/package/@extra-lists/search.min
+[:ledger:]: https://unpkg.com/@extra-lists/search/

@@ -2,8 +2,8 @@ Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-entries.values(x);
-// x: entries
+lists.values(x);
+// x: lists
 ```
 
 ```javascript
@@ -26,3 +26,7 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue
 [:vhs:]: https://asciinema.org/a/340407
+[:running:]: https://npm.runkit.com/@extra-lists/values
+[:package:]: https://www.npmjs.com/package/@extra-lists/values
+[:moon:]: https://www.npmjs.com/package/@extra-lists/values.min
+[:ledger:]: https://unpkg.com/@extra-lists/values/

@@ -1,9 +1,9 @@
-Checks if entries has a submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists has a submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-entries.isSubmap(x, y, [fc], [fm]);
-// x:  entries
+lists.isSubmap(x, y, [fc], [fm]);
+// x:  lists
 // y:  submap?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
@@ -41,3 +41,7 @@ entries.isSubmap(x, y, null, v => Math.abs(v));
 [subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/340372
+[:running:]: https://npm.runkit.com/@extra-lists/is-submap
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-submap
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-submap.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-submap/

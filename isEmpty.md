@@ -1,9 +1,9 @@
-Checks if entries is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-entries.isEmpty(x);
-// x: entries
+lists.isEmpty(x);
+// x: lists
 ```
 
 ```javascript
@@ -32,3 +32,7 @@ entries.isEmpty(x);
 [size]: https://github.com/nodef/extra-entries/wiki/size
 [isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/340367
+[:running:]: https://npm.runkit.com/@extra-lists/is-empty
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-empty
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-empty.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-empty/

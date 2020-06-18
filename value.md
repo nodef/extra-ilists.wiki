@@ -2,8 +2,8 @@ Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-entries.value(x, [r]);
-// x: entries
+lists.value(x, [r]);
+// x: lists
 // r: random seed 0->1
 ```
 
@@ -30,3 +30,7 @@ entries.value(x, 0.5);
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue
 [:vhs:]: https://asciinema.org/a/340406
+[:running:]: https://npm.runkit.com/@extra-lists/value
+[:package:]: https://www.npmjs.com/package/@extra-lists/value
+[:moon:]: https://www.npmjs.com/package/@extra-lists/value.min
+[:ledger:]: https://unpkg.com/@extra-lists/value/

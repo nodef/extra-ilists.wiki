@@ -1,9 +1,9 @@
-Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-entries.scanUntil(x, ft);
-// x:  entries
+lists.scanUntil(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -31,3 +31,7 @@ entries.scanUntil(x, v => v % 8 === 0);
 [scanWhile]: https://github.com/nodef/extra-entries/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-entries/wiki/scanUntil
 [:vhs:]: https://asciinema.org/a/340388
+[:running:]: https://npm.runkit.com/@extra-lists/scan-until
+[:package:]: https://www.npmjs.com/package/@extra-lists/scan-until
+[:moon:]: https://www.npmjs.com/package/@extra-lists/scan-until.min
+[:ledger:]: https://unpkg.com/@extra-lists/scan-until/

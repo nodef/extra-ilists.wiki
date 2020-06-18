@@ -1,8 +1,8 @@
 Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-entries.forEach(x, fc);
-// x:  entries
+lists.forEach(x, fc);
+// x:  lists
 // fc: called function (v, k, x)
 ```
 
@@ -29,3 +29,7 @@ entries.forEach(x, v => console.log(v));
 [:moon:]: https://www.npmjs.com/package/@extra-entries/for-each.min
 [:ledger:]: https://unpkg.com/@extra-entries/for-each/
 [:vhs:]: https://asciinema.org/a/340358
+[:running:]: https://npm.runkit.com/@extra-lists/for-each
+[:package:]: https://www.npmjs.com/package/@extra-lists/for-each
+[:moon:]: https://www.npmjs.com/package/@extra-lists/for-each.min
+[:ledger:]: https://unpkg.com/@extra-lists/for-each/

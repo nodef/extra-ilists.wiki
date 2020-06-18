@@ -1,11 +1,11 @@
-Gives entries not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries of lists not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-entries.difference(x, y);
-// x: entries
-// y: another entries
+lists.difference(x, y);
+// x: lists
+// y: another lists
 ```
 
 ```javascript
@@ -42,3 +42,7 @@ var y = [['b', -2], ['d', -4]];
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/340347
+[:running:]: https://npm.runkit.com/@extra-lists/difference
+[:package:]: https://www.npmjs.com/package/@extra-lists/difference
+[:moon:]: https://www.npmjs.com/package/@extra-lists/difference.min
+[:ledger:]: https://unpkg.com/@extra-lists/difference/

@@ -2,8 +2,8 @@ Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [shift], [shift$].
 
 ```javascript
-entries.shift(x);
-// x: entries
+lists.shift(x);
+// x: lists
 ```
 
 ```javascript
@@ -30,3 +30,7 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [shift]: https://github.com/nodef/extra-entries/wiki/shift
 [shift$]: https://github.com/nodef/extra-entries/wiki/shift$
 [:vhs:]: https://asciinema.org/a/340395
+[:running:]: https://npm.runkit.com/@extra-lists/shift
+[:package:]: https://www.npmjs.com/package/@extra-lists/shift
+[:moon:]: https://www.npmjs.com/package/@extra-lists/shift.min
+[:ledger:]: https://unpkg.com/@extra-lists/shift/

@@ -2,8 +2,8 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [some], [every].
 
 ```javascript
-entries.some(x, ft);
-// x:  entries
+lists.some(x, [ft]);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -31,3 +31,7 @@ entries.some(x, v => v < 0);
 [some]: https://github.com/nodef/extra-entries/wiki/some
 [every]: https://github.com/nodef/extra-entries/wiki/every
 [:vhs:]: https://asciinema.org/a/340397
+[:running:]: https://npm.runkit.com/@extra-lists/some
+[:package:]: https://www.npmjs.com/package/@extra-lists/some
+[:moon:]: https://www.npmjs.com/package/@extra-lists/some.min
+[:ledger:]: https://unpkg.com/@extra-lists/some/

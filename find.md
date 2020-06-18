@@ -3,8 +3,8 @@ Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-entries.find(x, ft);
-// x:  entries
+lists.find(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -34,3 +34,7 @@ entries.find(x, v => v % 8 === 0);
 [search]: https://github.com/nodef/extra-entries/wiki/search
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/340354
+[:running:]: https://npm.runkit.com/@extra-lists/find
+[:package:]: https://www.npmjs.com/package/@extra-lists/find
+[:moon:]: https://www.npmjs.com/package/@extra-lists/find.min
+[:ledger:]: https://unpkg.com/@extra-lists/find/

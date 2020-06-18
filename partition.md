@@ -2,8 +2,8 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-entries.partition(x, ft);
-// x:  entries
+lists.partition(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 // --> [satisfies, doesnt]
 ```
@@ -31,3 +31,7 @@ entries.partition(x, v => v % 2 == 1).map(x => [...x]);
 [partition]: https://github.com/nodef/extra-entries/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/340381
+[:running:]: https://npm.runkit.com/@extra-lists/partition
+[:package:]: https://www.npmjs.com/package/@extra-lists/partition
+[:moon:]: https://www.npmjs.com/package/@extra-lists/partition.min
+[:ledger:]: https://unpkg.com/@extra-lists/partition/

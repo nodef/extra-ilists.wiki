@@ -3,8 +3,8 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-entries.map(x, fm);
-// x:  entries
+lists.map(x, fm);
+// x:  lists
 // fm: map function (v, k, x)
 ```
 
@@ -36,3 +36,7 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [reject]: https://github.com/nodef/extra-entries/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/340378
+[:running:]: https://npm.runkit.com/@extra-lists/map
+[:package:]: https://www.npmjs.com/package/@extra-lists/map
+[:moon:]: https://www.npmjs.com/package/@extra-lists/map.min
+[:ledger:]: https://unpkg.com/@extra-lists/map/

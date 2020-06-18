@@ -1,11 +1,12 @@
-Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
-entries.max(x, [fc], [fm]);
-// x:  entries
+lists.max(x, [fc], [fm]);
+// x:  lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
+// --> [key, value]
 ```
 
 ```javascript
@@ -35,3 +36,7 @@ entries.max(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-entries/wiki/max
 [range]: https://github.com/nodef/extra-entries/wiki/range
 [:vhs:]: https://asciinema.org/a/340379
+[:running:]: https://npm.runkit.com/@extra-lists/max
+[:package:]: https://www.npmjs.com/package/@extra-lists/max
+[:moon:]: https://www.npmjs.com/package/@extra-lists/max.min
+[:ledger:]: https://unpkg.com/@extra-lists/max/

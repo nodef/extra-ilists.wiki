@@ -1,9 +1,9 @@
-Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-entries.isValue(x, v, [fc], [fm]);
-// x:  a map
+lists.isValue(x, v, [fc], [fm]);
+// x:  lists
 // v:  value?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
@@ -36,3 +36,7 @@ entries.isValue(x, 3, null, v => Math.abs(v));
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue
 [:vhs:]: https://asciinema.org/a/340373
+[:running:]: https://npm.runkit.com/@extra-lists/is-value
+[:package:]: https://www.npmjs.com/package/@extra-lists/is-value
+[:moon:]: https://www.npmjs.com/package/@extra-lists/is-value.min
+[:ledger:]: https://unpkg.com/@extra-lists/is-value/

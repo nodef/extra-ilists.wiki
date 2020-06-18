@@ -2,8 +2,8 @@ Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-entries.head(x, [ed]);
-// x:  entries
+lists.head(x, [ed]);
+// x:  lists
 // ed: default entry
 ```
 
@@ -32,3 +32,7 @@ entries.head(x, ['', -1]);
 [head]: https://github.com/nodef/extra-entries/wiki/head
 [tail]: https://github.com/nodef/extra-entries/wiki/tail
 [:vhs:]: https://asciinema.org/a/340363
+[:running:]: https://npm.runkit.com/@extra-lists/head
+[:package:]: https://www.npmjs.com/package/@extra-lists/head
+[:moon:]: https://www.npmjs.com/package/@extra-lists/head.min
+[:ledger:]: https://unpkg.com/@extra-lists/head/

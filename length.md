@@ -1,9 +1,9 @@
-Gets size of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-entries.length(x);
-// x: entries
+lists.length(x);
+// x: lists
 ```
 
 ```javascript
@@ -26,3 +26,7 @@ entries.length(x);
 [size]: https://github.com/nodef/extra-entries/wiki/size
 [isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/340377
+[:running:]: https://npm.runkit.com/@extra-lists/length
+[:package:]: https://www.npmjs.com/package/@extra-lists/length
+[:moon:]: https://www.npmjs.com/package/@extra-lists/length.min
+[:ledger:]: https://unpkg.com/@extra-lists/length/

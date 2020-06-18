@@ -1,9 +1,9 @@
-Gets entries without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets lists without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-entries.tail(x);
-// x: entries
+lists.tail(x);
+// x: lists
 ```
 
 ```javascript
@@ -30,3 +30,7 @@ var x = [['a', 1]];
 [head]: https://github.com/nodef/extra-entries/wiki/head
 [tail]: https://github.com/nodef/extra-entries/wiki/tail
 [:vhs:]: https://asciinema.org/a/340402
+[:running:]: https://npm.runkit.com/@extra-lists/tail
+[:package:]: https://www.npmjs.com/package/@extra-lists/tail
+[:moon:]: https://www.npmjs.com/package/@extra-lists/tail.min
+[:ledger:]: https://unpkg.com/@extra-lists/tail/

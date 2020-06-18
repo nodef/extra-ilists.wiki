@@ -2,8 +2,8 @@ Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-entries.scanWhile(x, ft);
-// x:  entries
+lists.scanWhile(x, ft);
+// x:  lists
 // ft: test function (v, k, x)
 ```
 
@@ -31,3 +31,7 @@ entries.scanWhile(x, v => v % 8 !== 0);
 [scanWhile]: https://github.com/nodef/extra-entries/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-entries/wiki/scanUntil
 [:vhs:]: https://asciinema.org/a/340389
+[:running:]: https://npm.runkit.com/@extra-lists/scan-while
+[:package:]: https://www.npmjs.com/package/@extra-lists/scan-while
+[:moon:]: https://www.npmjs.com/package/@extra-lists/scan-while.min
+[:ledger:]: https://unpkg.com/@extra-lists/scan-while/

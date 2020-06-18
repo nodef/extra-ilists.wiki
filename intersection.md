@@ -1,11 +1,11 @@
-Gives entries present in both entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries present in both lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-entries.intersection(x, y, [fc]);
-// x:  entries
-// y:  another entries
+lists.intersection(x, y, [fc]);
+// x:  lists
+// y:  another lists
 // fc: combine function (a, b)
 ```
 
@@ -41,3 +41,7 @@ var y = [['b', 20], ['c', 30], ['e', 50]];
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/340364
+[:running:]: https://npm.runkit.com/@extra-lists/intersection
+[:package:]: https://www.npmjs.com/package/@extra-lists/intersection
+[:moon:]: https://www.npmjs.com/package/@extra-lists/intersection.min
+[:ledger:]: https://unpkg.com/@extra-lists/intersection/

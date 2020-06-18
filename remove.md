@@ -3,8 +3,8 @@ Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-entries.remove(x, k);
-// x: entries
+lists.remove(x, k);
+// x: lists
 // k: key
 ```
 
@@ -33,3 +33,7 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [:vhs:]: https://asciinema.org/a/340387
+[:running:]: https://npm.runkit.com/@extra-lists/remove
+[:package:]: https://www.npmjs.com/package/@extra-lists/remove
+[:moon:]: https://www.npmjs.com/package/@extra-lists/remove.min
+[:ledger:]: https://unpkg.com/@extra-lists/remove/

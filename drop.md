@@ -3,8 +3,8 @@ Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-entries.drop(x, [n]);
-// x: entries
+lists.drop(x, [n]);
+// x: lists
 // n: number of entries (1)
 ```
 
@@ -33,3 +33,7 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [drop$]: https://github.com/nodef/extra-entries/wiki/drop$
 [take]: https://github.com/nodef/extra-entries/wiki/take
 [:vhs:]: https://asciinema.org/a/340348
+[:running:]: https://npm.runkit.com/@extra-lists/drop
+[:package:]: https://www.npmjs.com/package/@extra-lists/drop
+[:moon:]: https://www.npmjs.com/package/@extra-lists/drop.min
+[:ledger:]: https://unpkg.com/@extra-lists/drop/

@@ -3,8 +3,8 @@ Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-entries.take(x, [n]);
-// x: entries
+lists.take(x, [n]);
+// x: lists
 // n: number of entries (1)
 ```
 
@@ -34,3 +34,7 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [take$]: https://github.com/nodef/extra-entries/wiki/take$
 [drop]: https://github.com/nodef/extra-entries/wiki/drop
 [:vhs:]: https://asciinema.org/a/340403
+[:running:]: https://npm.runkit.com/@extra-lists/take
+[:package:]: https://www.npmjs.com/package/@extra-lists/take
+[:moon:]: https://www.npmjs.com/package/@extra-lists/take.min
+[:ledger:]: https://unpkg.com/@extra-lists/take/

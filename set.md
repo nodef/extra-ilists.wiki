@@ -3,8 +3,8 @@ Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-entries.set(x, k, v);
-// x: entries
+lists.set(x, k, v);
+// x: lists
 // k: key
 // v: value
 ```
@@ -34,3 +34,7 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
 [:vhs:]: https://asciinema.org/a/340394
+[:running:]: https://npm.runkit.com/@extra-lists/set
+[:package:]: https://www.npmjs.com/package/@extra-lists/set
+[:moon:]: https://www.npmjs.com/package/@extra-lists/set.min
+[:ledger:]: https://unpkg.com/@extra-lists/set/
