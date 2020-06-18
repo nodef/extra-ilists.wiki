@@ -10,6 +10,7 @@ lists.every(x, ft);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
 lists.every(x, v => v > 0);
 // false

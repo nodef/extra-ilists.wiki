@@ -10,13 +10,13 @@ lists.symmetricDifference(x, y);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-var y = [['c', 30], ['d', 40], ['e', 50], ['f', 60]];
-[...lists.symmetricDifference(x, y)];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
+var y = [['c', 'd', 'e', 'f'], [30, 40, 50, 60]];
+lists.symmetricDifference(x, y).map(c => [...c]);
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'e', 50 ], [ 'f', 60 ] ]
 
-var y = [['d', 40], ['e', 50], ['f', 60]];
-[...lists.symmetricDifference(x, y)];
+var y = [['d', 'e', 'f'], [40, 50, 60]];
+lists.symmetricDifference(x, y).map(c => [...c]);
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'e', 50 ], [ 'f', 60 ] ]
 ```
 

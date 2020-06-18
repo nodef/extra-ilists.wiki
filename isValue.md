@@ -12,6 +12,7 @@ lists.isValue(x, v, [fc], [fm]);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', -3]];
 lists.isValue(x, 3);
 // false

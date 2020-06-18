@@ -10,6 +10,7 @@ lists.count(x, ft);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
 lists.count(x, v => v % 2 === 1);
 // 2

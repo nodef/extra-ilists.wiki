@@ -11,6 +11,7 @@ lists.partitionAs(x, [fm]);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 lists.partitionAs(x, v => v % 2 == 0);
 // Map(2) {
@@ -18,6 +19,7 @@ lists.partitionAs(x, v => v % 2 == 0);
 //   true => Map(2) { 'b' => 2, 'd' => 4 }
 // }
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 lists.partitionAs(x, v => v % 3);
 // Map(3) {

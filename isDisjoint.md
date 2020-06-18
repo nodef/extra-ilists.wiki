@@ -10,11 +10,14 @@ lists.isDisjoint(x, y);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [[], []];
 var y = [['c', 3], ['d', 4]];
 lists.isDisjoint(x, y);
 // false
 
+var x = [[], []];
 var y = [['d', 4]];
 lists.isDisjoint(x, y);
 // true

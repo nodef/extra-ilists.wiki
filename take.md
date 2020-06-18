@@ -10,12 +10,12 @@ lists.take(x, [n]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...lists.take(x, 2)];
-// [ [ 'a', 1 ], [ 'b', 2 ] ]
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
+lists.take(x, 2).map(c => [...c]);
+// [ [ 'a', 'b' ], [ 1, 2 ] ]
 
-[...lists.take(x, 3)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
+lists.take(x, 3).map(c => [...c]);
+// [ [ 'a', 'b', 'c' ], [ 1, 2, 3 ] ]
 ```
 
 ### references

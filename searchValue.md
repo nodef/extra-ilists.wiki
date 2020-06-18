@@ -13,6 +13,7 @@ lists.searchValue(x, v, [fc], [fm]);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]];
 lists.searchValue(x, 2);
 // 'd'                                            ^

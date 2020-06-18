@@ -8,11 +8,14 @@ lists.concat(...xs);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2]];
+var x = [[], []];
 var y = [['c', 3], ['d', 4]];
 [...lists.concat(x, y)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ] ]
 
+var x = [[], []];
 var z = [['d', 40], ['e', 50]];
 [...lists.concat(x, y, z)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ], [ 'e', 50 ] ]

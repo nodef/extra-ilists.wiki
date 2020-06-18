@@ -11,6 +11,7 @@ lists.searchAll(x, ft);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', -2]];
 [...lists.searchAll(x, v => v === 2)];
 // [ 'b' ]           ^

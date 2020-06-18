@@ -12,6 +12,7 @@ lists.isEntry(x, e, [fc], [fm]);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', -3]];
 lists.isEntry(x, ['c', 3]);
 // false

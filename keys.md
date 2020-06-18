@@ -9,6 +9,7 @@ lists.keys(x);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', 3]];
 [...lists.keys(x)];
 // [ 'a', 'b', 'c' ]

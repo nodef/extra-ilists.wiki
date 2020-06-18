@@ -10,6 +10,7 @@ lists.rejectAt(x, ks);
 ```javascript
 const lists = require('extra-lists');
 
+var x = [[], []];
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [...lists.rejectAt(x, ['a', 'c', 'e'])];
 // [ [ 'b', 2 ], [ 'd', 4 ] ]

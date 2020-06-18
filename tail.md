@@ -9,13 +9,13 @@ lists.tail(x);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
-[...lists.tail(x)];
-// [ [ 'b', 2 ], [ 'c', 3 ] ]
+var x = [['a', 'b', 'c'], [1, 2, 3]];
+lists.tail(x).map(c => [...c]);
+// [ [ 'b', 'c' ], [ 2, 3 ] ]
 
-var x = [['a', 1]];
-[...lists.tail(x)];
-// []
+var x = [['a'], [1]];
+lists.tail(x).map(c => [...c]);
+// [ [], [] ]
 ```
 
 ### references
