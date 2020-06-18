@@ -1,26 +1,29 @@
-Join values in [lists] into [string], like [Array.join()].
+Joins entries together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-const join = require('@extra-lists/join');
-// join(<lists>, [format=%k=%v], [separator=,], [start index=0], [values target])
-
-a = {a: 'from', b: '1985'};
-join([Object.keys(a), Object.values(a)]);
-// 'a=from,b=1985'
-a = {a: 'to', b: '1955'};
-join([Object.keys(a), Object.values(a)], "%k = '%v'");
-// "a = 'to',b = '1955'"
-a = {a: 'the', b: 'future'};
-join([Object.keys(a), Object.values(a)], '%k = $%i', ' OR ', 1);
-// "a = $1 OR b = $2"
-a = {a: 'back', b: 'to'};
-join([Object.keys(a), Object.values(a)], '%k = $%i', ' AND ', 1, val=[]);
-// "a = $1 AND b = $2", val = ["back", "to"]
+entries.join(x, [sep], [asc]);
+// x:   entries
+// sep: separator (,)
+// asc: associator (=)
 ```
 
+```javascript
+const entries = require('extra-entries');
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.join(x);
+// 'a=1,b=2,c=3'
 
-[lists]: https://www.npmjs.com/package/lists-is
-[string]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
-[Array.join()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join
+entries.join(x, ', ', ' => ');
+// 'a => 1, b => 2, c => 3'
+```
+
+### references
+
+- [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+
+[:running:]: https://npm.runkit.com/@extra-entries/join
+[:package:]: https://www.npmjs.com/package/@extra-entries/join
+[:moon:]: https://www.npmjs.com/package/@extra-entries/join.min
+[:ledger:]: https://unpkg.com/@extra-entries/join/
+[:vhs:]: https://asciinema.org/a/340374

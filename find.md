@@ -1,19 +1,36 @@
-Get first value in [lists] that satisfies the test, like [Array.find()].
+Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [find], [findAll].<br>
+> Similar: [find], [search], [searchValue].
 
 ```javascript
-const find = require('@extra-lists/find');
-// find(<lists>, <test function>, [this])
-
-a = ['edge', 'opera', 'chrome'];
-find([a.keys(), a], (v) => v.includes('r'));
-// 'opera'
-a = {s1: 'bing', s2: 'duckduckgo', s3: 'google'};
-find([Object.keys(a), Object.values(a)], (v, i, lst) => v.length>4);
-// 'duckduckgo'
+entries.find(x, ft);
+// x:  entries
+// ft: test function (v, k, x)
 ```
 
+```javascript
+const entries = require('extra-entries');
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+entries.find(x, v => v % 2 === 0);
+// 2                             ^
 
-[lists]: https://www.npmjs.com/package/lists-is
-[Array.find()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find
+entries.find(x, v => v % 8 === 0);
+// undefined
+```
+
+### references
+
+- [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
+- [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
+- [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
+
+[:running:]: https://npm.runkit.com/@extra-entries/find
+[:package:]: https://www.npmjs.com/package/@extra-entries/find
+[:moon:]: https://www.npmjs.com/package/@extra-entries/find.min
+[:ledger:]: https://unpkg.com/@extra-entries/find/
+[find]: https://github.com/nodef/extra-entries/wiki/find
+[findAll]: https://github.com/nodef/extra-entries/wiki/findAll
+[search]: https://github.com/nodef/extra-entries/wiki/search
+[searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/340354

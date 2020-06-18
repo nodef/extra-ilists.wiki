@@ -1,19 +1,33 @@
-Check if atleast one value in [lists] passes the test, like [Array.some()].
+Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [some], [every].
 
 ```javascript
-const some = require('@extra-lists/some');
-// some(<lists>, <test function>, [this])
+entries.some(x, ft);
+// x:  entries
+// ft: test function (v, k, x)
+```
 
-a = ['defence', 'of', 'the', 'ancients'];
-some([a.keys(), a], (v) => v.length===2);
-// true
-a = {c1: 'sniper', c2: 'invoker', c3: 'kunkka'};
-some([Object.keys(a), Object.values(a)], (v, i, lst) => !v.endsWith('er'));
+```javascript
+const entries = require('extra-entries');
+
+var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+entries.some(x, v => v > 10);
+// false
+
+entries.some(x, v => v < 0);
 // true
 ```
 
+### references
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+- [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+- [any: Python](https://docs.python.org/3/library/functions.html#any)
+- [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
-[lists]: https://www.npmjs.com/package/lists-is
-[Array.some()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some
+[:running:]: https://npm.runkit.com/@extra-entries/some
+[:package:]: https://www.npmjs.com/package/@extra-entries/some
+[:moon:]: https://www.npmjs.com/package/@extra-entries/some.min
+[:ledger:]: https://unpkg.com/@extra-entries/some/
+[some]: https://github.com/nodef/extra-entries/wiki/some
+[every]: https://github.com/nodef/extra-entries/wiki/every
+[:vhs:]: https://asciinema.org/a/340397

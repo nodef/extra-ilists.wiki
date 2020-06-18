@@ -1,19 +1,28 @@
-Get index of all values in [lists], like [Object.keys()].
+Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [key], [keys], [isKey].
 
 ```javascript
-const keys = require('@extra-lists/keys');
-// keys(<lists>)
-
-a = ['ides', 'of',  'march'];
-keys([a.keys(), a]);
-// [0, 1, 2]
-a = {p1: 'caesar', p2: 'antony', p3: 'octavius'};
-keys([Object.keys(a), Object.values(a)]);
-// ['p1', 'p2', 'p3']
+entries.keys(x);
+// x: entries
 ```
 
+```javascript
+const entries = require('extra-entries');
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+var x = [['a', 1], ['b', 2], ['c', 3]];
+[...entries.keys(x)];
+// [ 'a', 'b', 'c' ]
+```
 
-[lists]: https://www.npmjs.com/package/lists-is
-[Object.keys()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys
+### references
+
+- [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
+
+[:running:]: https://npm.runkit.com/@extra-entries/keys
+[:package:]: https://www.npmjs.com/package/@extra-entries/keys
+[:moon:]: https://www.npmjs.com/package/@extra-entries/keys.min
+[:ledger:]: https://unpkg.com/@extra-entries/keys/
+[key]: https://github.com/nodef/extra-entries/wiki/key
+[keys]: https://github.com/nodef/extra-entries/wiki/keys
+[isKey]: https://github.com/nodef/extra-entries/wiki/isKey
+[:vhs:]: https://asciinema.org/a/340376

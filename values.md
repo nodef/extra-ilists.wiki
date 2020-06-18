@@ -1,19 +1,28 @@
-Get all values in [lists], like [Object.values()].
+Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [value], [values], [isValue].
 
 ```javascript
-const values = require('@extra-lists/values');
-// values(<lists>)
-
-a = ['admiral', 'bulldog', 'dota2'];
-values([a.keys(), a]);
-// ['admiral', 'bulldog', 'dota2']
-a = {w1: 'powered', w2: 'by', w3: 'source'};
-values([Object.keys(a), Object.values(a)]);
-// ['powered', 'by', 'source']
+entries.values(x);
+// x: entries
 ```
 
+```javascript
+const entries = require('extra-entries');
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+var x = [['a', 1], ['b', 2], ['c', 3]];
+[...entries.values(x)];
+// [ 1, 2, 3 ]
+```
 
-[lists]: https://www.npmjs.com/package/lists-is
-[Object.values()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/values
+### references
+
+- [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
+
+[:running:]: https://npm.runkit.com/@extra-entries/values
+[:package:]: https://www.npmjs.com/package/@extra-entries/values
+[:moon:]: https://www.npmjs.com/package/@extra-entries/values.min
+[:ledger:]: https://unpkg.com/@extra-entries/values/
+[value]: https://github.com/nodef/extra-entries/wiki/value
+[values]: https://github.com/nodef/extra-entries/wiki/values
+[isValue]: https://github.com/nodef/extra-entries/wiki/isValue
+[:vhs:]: https://asciinema.org/a/340407

@@ -1,19 +1,39 @@
-Reduce values in [lists] to single values, like [Array.reduce()].
+Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-const reduce = require('@extra-lists/reduce');
-// reduce(<lists>, <reduce function>, [initial value])
-
-a = ['et', 'tu', 'brute'];
-reduce([a.keys(), a], (acc, v) => acc+v);
-// 'ettubrute'
-a = {w1: 'then', w2: 'fall', w3: 'caesar'};
-reduce([Object.keys(a), Object.values(a)], (acc, v, i, lst) => acc+v, ':');
-// ':thenfallcaesar'
+entries.reduce(x, fr, [acc]);
+// x:   entries
+// fr:  reduce function (acc, v, k, x)
+// acc: initial value
 ```
 
+```javascript
+const entries = require('extra-entries');
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+entries.reduce(x, (acc, v) => acc+v);
+// 10
 
-[lists]: https://www.npmjs.com/package/lists-is
-[Array.reduce()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce
+entries.reduce(x, (acc, v) => acc+v, 100);
+// 110
+```
+
+### references
+
+- [Data.List.reduce: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:reduce)
+- [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
+- [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
+- [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
+
+[:running:]: https://npm.runkit.com/@extra-entries/reduce
+[:package:]: https://www.npmjs.com/package/@extra-entries/reduce
+[:moon:]: https://www.npmjs.com/package/@extra-entries/reduce.min
+[:ledger:]: https://unpkg.com/@extra-entries/reduce/
+[map]: https://github.com/nodef/extra-entries/wiki/map
+[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
+[filter]: https://github.com/nodef/extra-entries/wiki/filter
+[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
+[reject]: https://github.com/nodef/extra-entries/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/340384

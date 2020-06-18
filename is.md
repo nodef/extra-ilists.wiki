@@ -1,26 +1,30 @@
-Check if value is [lists].
+Checks if value is entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-const is = require('@extra-lists/is');
-// is(<value>)
+entries.is(v);
+// v: value
+```
 
-a = ['italy', 'rome', 'caesar'];
-is([a.keys(), a]);
+```javascript
+const entries = require('extra-entries');
+
+entries.is([['a', 1], ['b', 2]]);
 // true
-a = {p1: 'pompeii', p2: 'caesar', p2: 'crassus'};
-is([Object.keys(a), Object.values(a)]);
+
+entries.is([]);
 // true
-a = new Set(['caesar', 'calphurnia']);
-is([a.keys(), a.values()]);
-// true
-a = new Map([['h', 'brutus'], ['w', 'portia']]);
-is([a.keys(), a.values()]);
-// true
-is('cassius');
+
+entries.is(1);
 // false
 ```
 
+### references
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+- [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
+- [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
 
-[lists]: https://www.npmjs.com/package/lists-is
+[:running:]: https://npm.runkit.com/@extra-entries/is
+[:package:]: https://www.npmjs.com/package/@extra-entries/is
+[:moon:]: https://www.npmjs.com/package/@extra-entries/is.min
+[:ledger:]: https://unpkg.com/@extra-entries/is/
+[:vhs:]: https://asciinema.org/a/340365

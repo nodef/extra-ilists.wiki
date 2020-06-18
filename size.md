@@ -1,19 +1,28 @@
-Get size of [lists], like [Set.size].
+Gets size of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [size], [isEmpty].
 
 ```javascript
-const size = require('@extra-lists/size');
-// size(<lists>)
-
-a = ['directed', 'acyclic', 'graph'];
-size([a.keys(), a]);
-// 3
-a = {w1: 'linked', w2: 'list'};
-size([Object.keys(a), Object.values(a)]);
-// 2
+entries.size(x);
+// x: entries
 ```
 
+```javascript
+const entries = require('extra-entries');
 
-[![extra-lists](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-lists)
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.size(x);
+// 3
+```
 
-[lists]: https://www.npmjs.com/package/lists-is
-[Set.size]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/size
+### references
+
+- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+
+[:running:]: https://npm.runkit.com/@extra-entries/size
+[:package:]: https://www.npmjs.com/package/@extra-entries/size
+[:moon:]: https://www.npmjs.com/package/@extra-entries/size.min
+[:ledger:]: https://unpkg.com/@extra-entries/size/
+[size]: https://github.com/nodef/extra-entries/wiki/size
+[isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/340396
