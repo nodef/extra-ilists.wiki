@@ -30,10 +30,6 @@ var y = [['b', 20], ['c', 30], ['d', 40]];
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[:running:]: https://npm.runkit.com/@extra-entries/union
-[:package:]: https://www.npmjs.com/package/@extra-entries/union
-[:moon:]: https://www.npmjs.com/package/@extra-entries/union.min
-[:ledger:]: https://unpkg.com/@extra-entries/union/
 [union]: https://github.com/nodef/extra-entries/wiki/union
 [union$]: https://github.com/nodef/extra-entries/wiki/union$
 [intersection]: https://github.com/nodef/extra-entries/wiki/intersection

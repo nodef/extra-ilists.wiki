@@ -33,10 +33,6 @@ entries.isSubmap(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[:running:]: https://npm.runkit.com/@extra-entries/is-submap
-[:package:]: https://www.npmjs.com/package/@extra-entries/is-submap
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is-submap.min
-[:ledger:]: https://unpkg.com/@extra-entries/is-submap/
 [subobject]: https://github.com/nodef/extra-entries/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject

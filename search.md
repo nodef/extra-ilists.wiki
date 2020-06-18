@@ -25,10 +25,6 @@ entries.search(x, v => v === 4);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-entries/search
-[:package:]: https://www.npmjs.com/package/@extra-entries/search
-[:moon:]: https://www.npmjs.com/package/@extra-entries/search.min
-[:ledger:]: https://unpkg.com/@extra-entries/search/
 [search]: https://github.com/nodef/extra-entries/wiki/search
 [searchAll]: https://github.com/nodef/extra-entries/wiki/searchAll
 [find]: https://github.com/nodef/extra-entries/wiki/find

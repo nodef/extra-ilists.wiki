@@ -30,10 +30,6 @@ var y = [['b', 20], ['c', 30], ['e', 50]];
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:running:]: https://npm.runkit.com/@extra-entries/intersection
-[:package:]: https://www.npmjs.com/package/@extra-entries/intersection
-[:moon:]: https://www.npmjs.com/package/@extra-entries/intersection.min
-[:ledger:]: https://unpkg.com/@extra-entries/intersection/
 [intersection]: https://github.com/nodef/extra-entries/wiki/intersection
 [intersection$]: https://github.com/nodef/extra-entries/wiki/intersection$
 [union]: https://github.com/nodef/extra-entries/wiki/union

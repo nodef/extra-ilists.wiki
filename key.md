@@ -22,10 +22,6 @@ entries.key(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-entries/key
-[:package:]: https://www.npmjs.com/package/@extra-entries/key
-[:moon:]: https://www.npmjs.com/package/@extra-entries/key.min
-[:ledger:]: https://unpkg.com/@extra-entries/key/
 [key]: https://github.com/nodef/extra-entries/wiki/key
 [keys]: https://github.com/nodef/extra-entries/wiki/keys
 [isKey]: https://github.com/nodef/extra-entries/wiki/isKey

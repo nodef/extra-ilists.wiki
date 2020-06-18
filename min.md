@@ -28,10 +28,6 @@ entries.min(x, null, v => Math.abs(v));
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
 
-[:running:]: https://npm.runkit.com/@extra-entries/min
-[:package:]: https://www.npmjs.com/package/@extra-entries/min
-[:moon:]: https://www.npmjs.com/package/@extra-entries/min.min
-[:ledger:]: https://unpkg.com/@extra-entries/min/
 [min]: https://github.com/nodef/extra-entries/wiki/min
 [max]: https://github.com/nodef/extra-entries/wiki/max
 [range]: https://github.com/nodef/extra-entries/wiki/range

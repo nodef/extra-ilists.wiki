@@ -31,10 +31,6 @@ var y = [['b', -2], ['d', -4]];
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[:running:]: https://npm.runkit.com/@extra-entries/difference
-[:package:]: https://www.npmjs.com/package/@extra-entries/difference
-[:moon:]: https://www.npmjs.com/package/@extra-entries/difference.min
-[:ledger:]: https://unpkg.com/@extra-entries/difference/
 [difference]: https://github.com/nodef/extra-entries/wiki/difference
 [difference$]: https://github.com/nodef/extra-entries/wiki/difference$
 [union]: https://github.com/nodef/extra-entries/wiki/union

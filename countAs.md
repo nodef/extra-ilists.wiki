@@ -26,10 +26,6 @@ entries.countAs(x, v => v % 2);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[:running:]: https://npm.runkit.com/@extra-entries/count-as
-[:package:]: https://www.npmjs.com/package/@extra-entries/count-as
-[:moon:]: https://www.npmjs.com/package/@extra-entries/count-as.min
-[:ledger:]: https://unpkg.com/@extra-entries/count-as/
 [count]: https://github.com/nodef/extra-entries/wiki/count
 [countAs]: https://github.com/nodef/extra-entries/wiki/countAs
 [:vhs:]: https://asciinema.org/a/340346

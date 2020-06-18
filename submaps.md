@@ -32,10 +32,6 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
-[:running:]: https://npm.runkit.com/@extra-entries/submaps
-[:package:]: https://www.npmjs.com/package/@extra-entries/submaps
-[:moon:]: https://www.npmjs.com/package/@extra-entries/submaps.min
-[:ledger:]: https://unpkg.com/@extra-entries/submaps/
 [subobject]: https://github.com/nodef/extra-entries/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject

@@ -25,10 +25,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
-[:running:]: https://npm.runkit.com/@extra-entries/drop
-[:package:]: https://www.npmjs.com/package/@extra-entries/drop
-[:moon:]: https://www.npmjs.com/package/@extra-entries/drop.min
-[:ledger:]: https://unpkg.com/@extra-entries/drop/
 [drop]: https://github.com/nodef/extra-entries/wiki/drop
 [drop$]: https://github.com/nodef/extra-entries/wiki/drop$
 [take]: https://github.com/nodef/extra-entries/wiki/take

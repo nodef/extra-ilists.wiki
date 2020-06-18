@@ -24,10 +24,6 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[:running:]: https://npm.runkit.com/@extra-entries/remove
-[:package:]: https://www.npmjs.com/package/@extra-entries/remove
-[:moon:]: https://www.npmjs.com/package/@extra-entries/remove.min
-[:ledger:]: https://unpkg.com/@extra-entries/remove/
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
 [remove$]: https://github.com/nodef/extra-entries/wiki/remove$
 [get]: https://github.com/nodef/extra-entries/wiki/get

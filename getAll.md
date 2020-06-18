@@ -24,10 +24,6 @@ entries.getAll(x, ['e']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:running:]: https://npm.runkit.com/@extra-entries/get-all
-[:package:]: https://www.npmjs.com/package/@extra-entries/get-all
-[:moon:]: https://www.npmjs.com/package/@extra-entries/get-all.min
-[:ledger:]: https://unpkg.com/@extra-entries/get-all/
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [remove]: https://github.com/nodef/extra-entries/wiki/remove

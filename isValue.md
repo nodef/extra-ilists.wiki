@@ -28,10 +28,6 @@ entries.isValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-entries/is-value
-[:package:]: https://www.npmjs.com/package/@extra-entries/is-value
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is-value.min
-[:ledger:]: https://unpkg.com/@extra-entries/is-value/
 [value]: https://github.com/nodef/extra-entries/wiki/value
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue

@@ -24,10 +24,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[:running:]: https://npm.runkit.com/@extra-entries/map
-[:package:]: https://www.npmjs.com/package/@extra-entries/map
-[:moon:]: https://www.npmjs.com/package/@extra-entries/map.min
-[:ledger:]: https://unpkg.com/@extra-entries/map/
 [map]: https://github.com/nodef/extra-entries/wiki/map
 [map$]: https://github.com/nodef/extra-entries/wiki/map$
 [reduce]: https://github.com/nodef/extra-entries/wiki/reduce

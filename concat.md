@@ -24,10 +24,6 @@ var z = [['d', 40], ['e', 50]];
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
-[:running:]: https://npm.runkit.com/@extra-entries/concat
-[:package:]: https://www.npmjs.com/package/@extra-entries/concat
-[:moon:]: https://www.npmjs.com/package/@extra-entries/concat.min
-[:ledger:]: https://unpkg.com/@extra-entries/concat/
 [concat]: https://github.com/nodef/extra-entries/wiki/concat
 [concat$]: https://github.com/nodef/extra-entries/wiki/concat$
 [:vhs:]: https://asciinema.org/a/340344

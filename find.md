@@ -25,10 +25,6 @@ entries.find(x, v => v % 8 === 0);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-entries/find
-[:package:]: https://www.npmjs.com/package/@extra-entries/find
-[:moon:]: https://www.npmjs.com/package/@extra-entries/find.min
-[:ledger:]: https://unpkg.com/@extra-entries/find/
 [find]: https://github.com/nodef/extra-entries/wiki/find
 [findAll]: https://github.com/nodef/extra-entries/wiki/findAll
 [search]: https://github.com/nodef/extra-entries/wiki/search

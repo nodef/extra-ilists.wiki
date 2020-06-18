@@ -24,10 +24,6 @@ entries.partition(x, v => v % 2 == 1).map(x => [...x]);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-entries/partition
-[:package:]: https://www.npmjs.com/package/@extra-entries/partition
-[:moon:]: https://www.npmjs.com/package/@extra-entries/partition.min
-[:ledger:]: https://unpkg.com/@extra-entries/partition/
 [partition]: https://github.com/nodef/extra-entries/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/340381

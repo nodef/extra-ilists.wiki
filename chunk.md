@@ -51,10 +51,6 @@ entries.chunk(x, 4, 3).map(x => [...x]);
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
 
-[:running:]: https://npm.runkit.com/@extra-entries/chunk
-[:package:]: https://www.npmjs.com/package/@extra-entries/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-entries/chunk.min
-[:ledger:]: https://unpkg.com/@extra-entries/chunk/
 [:vhs:]: https://asciinema.org/a/340342
 [:running:]: https://npm.runkit.com/@extra-lists/chunk
 [:package:]: https://www.npmjs.com/package/@extra-lists/chunk

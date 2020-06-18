@@ -36,10 +36,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-entries/filter-at
-[:package:]: https://www.npmjs.com/package/@extra-entries/filter-at
-[:moon:]: https://www.npmjs.com/package/@extra-entries/filter-at.min
-[:ledger:]: https://unpkg.com/@extra-entries/filter-at/
 [filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
 [filterAt$]: https://github.com/nodef/extra-entries/wiki/filterAt$
 [map]: https://github.com/nodef/extra-entries/wiki/map

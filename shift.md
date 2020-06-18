@@ -23,10 +23,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-entries/shift
-[:package:]: https://www.npmjs.com/package/@extra-entries/shift
-[:moon:]: https://www.npmjs.com/package/@extra-entries/shift.min
-[:ledger:]: https://unpkg.com/@extra-entries/shift/
 [shift]: https://github.com/nodef/extra-entries/wiki/shift
 [shift$]: https://github.com/nodef/extra-entries/wiki/shift$
 [:vhs:]: https://asciinema.org/a/340395

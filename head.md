@@ -25,10 +25,6 @@ entries.head(x, ['', -1]);
 - [_.head: lodash](https://lodash.com/docs/4.17.15#head)
 - [Array.first: sugarjs](https://sugarjs.com/docs/#/Array/first)
 
-[:running:]: https://npm.runkit.com/@extra-entries/head
-[:package:]: https://www.npmjs.com/package/@extra-entries/head
-[:moon:]: https://www.npmjs.com/package/@extra-entries/head.min
-[:ledger:]: https://unpkg.com/@extra-entries/head/
 [head]: https://github.com/nodef/extra-entries/wiki/head
 [tail]: https://github.com/nodef/extra-entries/wiki/tail
 [:vhs:]: https://asciinema.org/a/340363

@@ -24,10 +24,6 @@ entries.scanUntil(x, v => v % 8 === 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-entries/scan-until
-[:package:]: https://www.npmjs.com/package/@extra-entries/scan-until
-[:moon:]: https://www.npmjs.com/package/@extra-entries/scan-until.min
-[:ledger:]: https://unpkg.com/@extra-entries/scan-until/
 [scanWhile]: https://github.com/nodef/extra-entries/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-entries/wiki/scanUntil
 [:vhs:]: https://asciinema.org/a/340388

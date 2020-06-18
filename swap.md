@@ -25,10 +25,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[:running:]: https://npm.runkit.com/@extra-entries/swap
-[:package:]: https://www.npmjs.com/package/@extra-entries/swap
-[:moon:]: https://www.npmjs.com/package/@extra-entries/swap.min
-[:ledger:]: https://unpkg.com/@extra-entries/swap/
 [swap]: https://github.com/nodef/extra-entries/wiki/swap
 [swap$]: https://github.com/nodef/extra-entries/wiki/swap$
 [:vhs:]: https://asciinema.org/a/340400

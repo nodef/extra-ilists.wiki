@@ -36,10 +36,6 @@ entries.isEqual(x, y, null, v => v % 10);
 
 [compare]: https://github.com/nodef/extra-entries/wiki/compare
 [isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-entries/is-equal
-[:package:]: https://www.npmjs.com/package/@extra-entries/is-equal
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is-equal.min
-[:ledger:]: https://unpkg.com/@extra-entries/is-equal/
 [:vhs:]: https://asciinema.org/a/340370
 [:running:]: https://npm.runkit.com/@extra-lists/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-equal

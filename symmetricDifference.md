@@ -30,10 +30,6 @@ var y = [['d', 40], ['e', 50], ['f', 60]];
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[:running:]: https://npm.runkit.com/@extra-entries/symmetric-difference
-[:package:]: https://www.npmjs.com/package/@extra-entries/symmetric-difference
-[:moon:]: https://www.npmjs.com/package/@extra-entries/symmetric-difference.min
-[:ledger:]: https://unpkg.com/@extra-entries/symmetric-difference/
 [union]: https://github.com/nodef/extra-entries/wiki/union
 [intersection]: https://github.com/nodef/extra-entries/wiki/intersection
 [difference]: https://github.com/nodef/extra-entries/wiki/difference

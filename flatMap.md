@@ -39,10 +39,6 @@ var x = [
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
-[:running:]: https://npm.runkit.com/@extra-entries/flat-map
-[:package:]: https://www.npmjs.com/package/@extra-entries/flat-map
-[:moon:]: https://www.npmjs.com/package/@extra-entries/flat-map.min
-[:ledger:]: https://unpkg.com/@extra-entries/flat-map/
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
 [:vhs:]: https://asciinema.org/a/340675

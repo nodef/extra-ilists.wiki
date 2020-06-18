@@ -25,10 +25,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-entries/find-all
-[:package:]: https://www.npmjs.com/package/@extra-entries/find-all
-[:moon:]: https://www.npmjs.com/package/@extra-entries/find-all.min
-[:ledger:]: https://unpkg.com/@extra-entries/find-all/
 [find]: https://github.com/nodef/extra-entries/wiki/find
 [findAll]: https://github.com/nodef/extra-entries/wiki/findAll
 [search]: https://github.com/nodef/extra-entries/wiki/search
