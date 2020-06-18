@@ -9,7 +9,7 @@ lists.partition(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 entries.partition(x, v => v % 2 == 0).map(x => [...x]);
@@ -24,8 +24,8 @@ entries.partition(x, v => v % 2 == 1).map(x => [...x]);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[partition]: https://github.com/nodef/extra-entries/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
+[partition]: https://github.com/nodef/extra-lists/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-lists/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/340381
 [:running:]: https://npm.runkit.com/@extra-lists/partition
 [:package:]: https://www.npmjs.com/package/@extra-lists/partition

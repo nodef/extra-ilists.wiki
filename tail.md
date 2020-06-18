@@ -7,7 +7,7 @@ lists.tail(x);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 [...entries.tail(x)];
@@ -23,8 +23,8 @@ var x = [['a', 1]];
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
 
-[head]: https://github.com/nodef/extra-entries/wiki/head
-[tail]: https://github.com/nodef/extra-entries/wiki/tail
+[head]: https://github.com/nodef/extra-lists/wiki/head
+[tail]: https://github.com/nodef/extra-lists/wiki/tail
 [:vhs:]: https://asciinema.org/a/340402
 [:running:]: https://npm.runkit.com/@extra-lists/tail
 [:package:]: https://www.npmjs.com/package/@extra-lists/tail

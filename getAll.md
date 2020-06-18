@@ -8,7 +8,7 @@ lists.getAll(x, ks);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 entries.getAll(x, ['b', 'd']);
@@ -24,9 +24,9 @@ entries.getAll(x, ['e']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[get]: https://github.com/nodef/extra-entries/wiki/get
-[set]: https://github.com/nodef/extra-entries/wiki/set
-[remove]: https://github.com/nodef/extra-entries/wiki/remove
+[get]: https://github.com/nodef/extra-lists/wiki/get
+[set]: https://github.com/nodef/extra-lists/wiki/set
+[remove]: https://github.com/nodef/extra-lists/wiki/remove
 [:vhs:]: https://asciinema.org/a/340361
 [:running:]: https://npm.runkit.com/@extra-lists/get-all
 [:package:]: https://www.npmjs.com/package/@extra-lists/get-all

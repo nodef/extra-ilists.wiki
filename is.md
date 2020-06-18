@@ -6,7 +6,7 @@ lists.is(v);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 entries.is([['a', 1], ['b', 2]]);
 // true

@@ -9,7 +9,7 @@ lists.reduce(x, fr, [acc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 entries.reduce(x, (acc, v) => acc+v);
@@ -26,12 +26,12 @@ entries.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
-[map]: https://github.com/nodef/extra-entries/wiki/map
-[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
-[filter]: https://github.com/nodef/extra-entries/wiki/filter
-[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
-[reject]: https://github.com/nodef/extra-entries/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+[map]: https://github.com/nodef/extra-lists/wiki/map
+[reduce]: https://github.com/nodef/extra-lists/wiki/reduce
+[filter]: https://github.com/nodef/extra-lists/wiki/filter
+[filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
+[reject]: https://github.com/nodef/extra-lists/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/340384
 [:running:]: https://npm.runkit.com/@extra-lists/reduce
 [:package:]: https://www.npmjs.com/package/@extra-lists/reduce

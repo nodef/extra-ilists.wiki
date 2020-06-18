@@ -8,7 +8,7 @@ lists.scanUntil(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
 entries.scanUntil(x, v => v % 2 === 0);
@@ -24,8 +24,8 @@ entries.scanUntil(x, v => v % 8 === 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[scanWhile]: https://github.com/nodef/extra-entries/wiki/scanWhile
-[scanUntil]: https://github.com/nodef/extra-entries/wiki/scanUntil
+[scanWhile]: https://github.com/nodef/extra-lists/wiki/scanWhile
+[scanUntil]: https://github.com/nodef/extra-lists/wiki/scanUntil
 [:vhs:]: https://asciinema.org/a/340388
 [:running:]: https://npm.runkit.com/@extra-lists/scan-until
 [:package:]: https://www.npmjs.com/package/@extra-lists/scan-until

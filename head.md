@@ -8,7 +8,7 @@ lists.head(x, [ed]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 entries.head(x);
@@ -25,8 +25,8 @@ entries.head(x, ['', -1]);
 - [_.head: lodash](https://lodash.com/docs/4.17.15#head)
 - [Array.first: sugarjs](https://sugarjs.com/docs/#/Array/first)
 
-[head]: https://github.com/nodef/extra-entries/wiki/head
-[tail]: https://github.com/nodef/extra-entries/wiki/tail
+[head]: https://github.com/nodef/extra-lists/wiki/head
+[tail]: https://github.com/nodef/extra-lists/wiki/tail
 [:vhs:]: https://asciinema.org/a/340363
 [:running:]: https://npm.runkit.com/@extra-lists/head
 [:package:]: https://www.npmjs.com/package/@extra-lists/head

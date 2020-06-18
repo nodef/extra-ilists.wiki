@@ -10,7 +10,7 @@ lists.union(x, y, [fc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 var y = [['b', 20], ['c', 30], ['d', 40]];
@@ -30,12 +30,12 @@ var y = [['b', 20], ['c', 30], ['d', 40]];
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[union]: https://github.com/nodef/extra-entries/wiki/union
-[union$]: https://github.com/nodef/extra-entries/wiki/union$
-[intersection]: https://github.com/nodef/extra-entries/wiki/intersection
-[difference]: https://github.com/nodef/extra-entries/wiki/difference
-[symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
+[union]: https://github.com/nodef/extra-lists/wiki/union
+[union$]: https://github.com/nodef/extra-lists/wiki/union$
+[intersection]: https://github.com/nodef/extra-lists/wiki/intersection
+[difference]: https://github.com/nodef/extra-lists/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/340404
 [:running:]: https://npm.runkit.com/@extra-lists/union
 [:package:]: https://www.npmjs.com/package/@extra-lists/union

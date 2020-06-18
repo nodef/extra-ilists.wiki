@@ -7,7 +7,7 @@ lists.values(x);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 [...entries.values(x)];
@@ -18,9 +18,9 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
-[value]: https://github.com/nodef/extra-entries/wiki/value
-[values]: https://github.com/nodef/extra-entries/wiki/values
-[isValue]: https://github.com/nodef/extra-entries/wiki/isValue
+[value]: https://github.com/nodef/extra-lists/wiki/value
+[values]: https://github.com/nodef/extra-lists/wiki/values
+[isValue]: https://github.com/nodef/extra-lists/wiki/isValue
 [:vhs:]: https://asciinema.org/a/340407
 [:running:]: https://npm.runkit.com/@extra-lists/values
 [:package:]: https://www.npmjs.com/package/@extra-lists/values

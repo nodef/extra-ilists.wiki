@@ -7,7 +7,7 @@ lists.isEmpty(x);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 entries.isEmpty(x);
@@ -25,8 +25,8 @@ entries.isEmpty(x);
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 - [Array.isEmpty: sugarjs](https://sugarjs.com/docs/#/Array/isEmpty)
 
-[size]: https://github.com/nodef/extra-entries/wiki/size
-[isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
+[size]: https://github.com/nodef/extra-lists/wiki/size
+[isEmpty]: https://github.com/nodef/extra-lists/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/340367
 [:running:]: https://npm.runkit.com/@extra-lists/is-empty
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-empty

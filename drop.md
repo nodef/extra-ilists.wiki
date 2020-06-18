@@ -9,7 +9,7 @@ lists.drop(x, [n]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [...entries.drop(x, 2)];
@@ -25,9 +25,9 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
-[drop]: https://github.com/nodef/extra-entries/wiki/drop
-[drop$]: https://github.com/nodef/extra-entries/wiki/drop$
-[take]: https://github.com/nodef/extra-entries/wiki/take
+[drop]: https://github.com/nodef/extra-lists/wiki/drop
+[drop$]: https://github.com/nodef/extra-lists/wiki/drop$
+[take]: https://github.com/nodef/extra-lists/wiki/take
 [:vhs:]: https://asciinema.org/a/340348
 [:running:]: https://npm.runkit.com/@extra-lists/drop
 [:package:]: https://www.npmjs.com/package/@extra-lists/drop

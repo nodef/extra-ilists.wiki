@@ -8,7 +8,7 @@ lists.cartesianProduct(xs, fm);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 var y = [['d', 10], ['e', 20]];
@@ -43,8 +43,8 @@ var y = [['d', 10], ['e', 20]];
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
-[cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
-[zip]: https://github.com/nodef/extra-entries/wiki/zip
+[cartesianProduct]: https://github.com/nodef/extra-lists/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-lists/wiki/zip
 [:vhs:]: https://asciinema.org/a/340340
 [:running:]: https://npm.runkit.com/@extra-lists/cartesian-product
 [:package:]: https://www.npmjs.com/package/@extra-lists/cartesian-product

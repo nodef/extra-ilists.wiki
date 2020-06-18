@@ -11,7 +11,7 @@ lists.searchValue(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]];
 entries.searchValue(x, 2);
@@ -30,9 +30,9 @@ entries.searchValue(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
-[searchValueAll]: https://github.com/nodef/extra-entries/wiki/searchValueAll
-[search]: https://github.com/nodef/extra-entries/wiki/search
+[searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
+[searchValueAll]: https://github.com/nodef/extra-lists/wiki/searchValueAll
+[search]: https://github.com/nodef/extra-lists/wiki/search
 [:vhs:]: https://asciinema.org/a/340392
 [:running:]: https://npm.runkit.com/@extra-lists/search-value
 [:package:]: https://www.npmjs.com/package/@extra-lists/search-value

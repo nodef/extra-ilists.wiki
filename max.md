@@ -10,7 +10,7 @@ lists.max(x, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
 entries.max(x);
@@ -28,9 +28,9 @@ entries.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[min]: https://github.com/nodef/extra-entries/wiki/min
-[max]: https://github.com/nodef/extra-entries/wiki/max
-[range]: https://github.com/nodef/extra-entries/wiki/range
+[min]: https://github.com/nodef/extra-lists/wiki/min
+[max]: https://github.com/nodef/extra-lists/wiki/max
+[range]: https://github.com/nodef/extra-lists/wiki/range
 [:vhs:]: https://asciinema.org/a/340379
 [:running:]: https://npm.runkit.com/@extra-lists/max
 [:package:]: https://www.npmjs.com/package/@extra-lists/max

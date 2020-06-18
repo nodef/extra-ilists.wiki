@@ -8,7 +8,7 @@ lists.every(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
 entries.every(x, v => v > 0);
@@ -25,8 +25,8 @@ entries.every(x, v => v > -10);
 - [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
 - [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
-[some]: https://github.com/nodef/extra-entries/wiki/some
-[every]: https://github.com/nodef/extra-entries/wiki/every
+[some]: https://github.com/nodef/extra-lists/wiki/some
+[every]: https://github.com/nodef/extra-lists/wiki/every
 [:vhs:]: https://asciinema.org/a/340351
 [:running:]: https://npm.runkit.com/@extra-lists/every
 [:package:]: https://www.npmjs.com/package/@extra-lists/every

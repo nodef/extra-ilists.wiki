@@ -8,7 +8,7 @@ lists.entry(x, [r]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 entries.entry(x);
@@ -22,8 +22,8 @@ entries.entry(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[entry]: https://github.com/nodef/extra-entries/wiki/entry
-[isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
+[entry]: https://github.com/nodef/extra-lists/wiki/entry
+[isEntry]: https://github.com/nodef/extra-lists/wiki/isEntry
 [:vhs:]: https://asciinema.org/a/340350
 [:running:]: https://npm.runkit.com/@extra-lists/entry
 [:package:]: https://www.npmjs.com/package/@extra-lists/entry

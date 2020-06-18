@@ -8,7 +8,7 @@ lists.key(x, [r]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 entries.key(x);
@@ -22,9 +22,9 @@ entries.key(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[key]: https://github.com/nodef/extra-entries/wiki/key
-[keys]: https://github.com/nodef/extra-entries/wiki/keys
-[isKey]: https://github.com/nodef/extra-entries/wiki/isKey
+[key]: https://github.com/nodef/extra-lists/wiki/key
+[keys]: https://github.com/nodef/extra-lists/wiki/keys
+[isKey]: https://github.com/nodef/extra-lists/wiki/isKey
 [:vhs:]: https://asciinema.org/a/340375
 [:running:]: https://npm.runkit.com/@extra-lists/key
 [:package:]: https://www.npmjs.com/package/@extra-lists/key

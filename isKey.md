@@ -8,7 +8,7 @@ lists.isKey(x, k);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
 entries.isKey(x, 'd');
@@ -23,9 +23,9 @@ entries.isKey(x, 'c');
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[key]: https://github.com/nodef/extra-entries/wiki/key
-[keys]: https://github.com/nodef/extra-entries/wiki/keys
-[isKey]: https://github.com/nodef/extra-entries/wiki/isKey
+[key]: https://github.com/nodef/extra-lists/wiki/key
+[keys]: https://github.com/nodef/extra-lists/wiki/keys
+[isKey]: https://github.com/nodef/extra-lists/wiki/isKey
 [:vhs:]: https://asciinema.org/a/340371
 [:running:]: https://npm.runkit.com/@extra-lists/is-key
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-key

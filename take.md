@@ -9,7 +9,7 @@ lists.take(x, [n]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [...entries.take(x, 2)];
@@ -26,9 +26,9 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[take]: https://github.com/nodef/extra-entries/wiki/take
-[take$]: https://github.com/nodef/extra-entries/wiki/take$
-[drop]: https://github.com/nodef/extra-entries/wiki/drop
+[take]: https://github.com/nodef/extra-lists/wiki/take
+[take$]: https://github.com/nodef/extra-lists/wiki/take$
+[drop]: https://github.com/nodef/extra-lists/wiki/drop
 [:vhs:]: https://asciinema.org/a/340403
 [:running:]: https://npm.runkit.com/@extra-lists/take
 [:package:]: https://www.npmjs.com/package/@extra-lists/take

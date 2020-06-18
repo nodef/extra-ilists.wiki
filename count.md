@@ -8,7 +8,7 @@ lists.count(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
 entries.count(x, v => v % 2 === 1);
@@ -25,8 +25,8 @@ entries.count(x, v => v % 2 === 0);
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[count]: https://github.com/nodef/extra-entries/wiki/count
-[countAs]: https://github.com/nodef/extra-entries/wiki/countAs
+[count]: https://github.com/nodef/extra-lists/wiki/count
+[countAs]: https://github.com/nodef/extra-lists/wiki/countAs
 [:vhs:]: https://asciinema.org/a/340345
 [:running:]: https://npm.runkit.com/@extra-lists/count
 [:package:]: https://www.npmjs.com/package/@extra-lists/count

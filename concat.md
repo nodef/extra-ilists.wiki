@@ -7,7 +7,7 @@ lists.concat(...xs);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 var y = [['c', 3], ['d', 4]];
@@ -24,8 +24,8 @@ var z = [['d', 40], ['e', 50]];
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
-[concat]: https://github.com/nodef/extra-entries/wiki/concat
-[concat$]: https://github.com/nodef/extra-entries/wiki/concat$
+[concat]: https://github.com/nodef/extra-lists/wiki/concat
+[concat$]: https://github.com/nodef/extra-lists/wiki/concat$
 [:vhs:]: https://asciinema.org/a/340344
 [:running:]: https://npm.runkit.com/@extra-lists/concat
 [:package:]: https://www.npmjs.com/package/@extra-lists/concat

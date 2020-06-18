@@ -10,7 +10,7 @@ lists.isEqual(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 var y = [['a', 1], ['b', 2]];
@@ -34,8 +34,8 @@ entries.isEqual(x, y, null, v => v % 10);
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
-[compare]: https://github.com/nodef/extra-entries/wiki/compare
-[isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
+[compare]: https://github.com/nodef/extra-lists/wiki/compare
+[isEqual]: https://github.com/nodef/extra-lists/wiki/isEqual
 [:vhs:]: https://asciinema.org/a/340370
 [:running:]: https://npm.runkit.com/@extra-lists/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-equal

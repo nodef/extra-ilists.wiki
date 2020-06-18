@@ -8,7 +8,7 @@ lists.submaps(x, [n]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 [...entries.submaps(x)].map(a => [...a]);
@@ -32,9 +32,9 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
-[subobject]: https://github.com/nodef/extra-entries/wiki/subobject
-[subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
-[isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject
+[subobject]: https://github.com/nodef/extra-lists/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-lists/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-lists/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/340399
 [:running:]: https://npm.runkit.com/@extra-lists/submaps
 [:package:]: https://www.npmjs.com/package/@extra-lists/submaps

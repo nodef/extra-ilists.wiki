@@ -10,7 +10,7 @@ lists.min(x, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
 entries.min(x);
@@ -28,9 +28,9 @@ entries.min(x, null, v => Math.abs(v));
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
 
-[min]: https://github.com/nodef/extra-entries/wiki/min
-[max]: https://github.com/nodef/extra-entries/wiki/max
-[range]: https://github.com/nodef/extra-entries/wiki/range
+[min]: https://github.com/nodef/extra-lists/wiki/min
+[max]: https://github.com/nodef/extra-lists/wiki/max
+[range]: https://github.com/nodef/extra-lists/wiki/range
 [:vhs:]: https://asciinema.org/a/340380
 [:running:]: https://npm.runkit.com/@extra-lists/min
 [:package:]: https://www.npmjs.com/package/@extra-lists/min

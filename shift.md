@@ -7,7 +7,7 @@ lists.shift(x);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 [...entries.shift(x)];
@@ -23,8 +23,8 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[shift]: https://github.com/nodef/extra-entries/wiki/shift
-[shift$]: https://github.com/nodef/extra-entries/wiki/shift$
+[shift]: https://github.com/nodef/extra-lists/wiki/shift
+[shift$]: https://github.com/nodef/extra-lists/wiki/shift$
 [:vhs:]: https://asciinema.org/a/340395
 [:running:]: https://npm.runkit.com/@extra-lists/shift
 [:package:]: https://www.npmjs.com/package/@extra-lists/shift

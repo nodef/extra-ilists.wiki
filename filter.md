@@ -9,7 +9,7 @@ lists.filter(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [...entries.filter(x, v => v % 2 === 1)];
@@ -36,13 +36,13 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[filter]: https://github.com/nodef/extra-entries/wiki/filter
-[filter$]: https://github.com/nodef/extra-entries/wiki/filter$
-[map]: https://github.com/nodef/extra-entries/wiki/map
-[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
-[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
-[reject]: https://github.com/nodef/extra-entries/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+[filter]: https://github.com/nodef/extra-lists/wiki/filter
+[filter$]: https://github.com/nodef/extra-lists/wiki/filter$
+[map]: https://github.com/nodef/extra-lists/wiki/map
+[reduce]: https://github.com/nodef/extra-lists/wiki/reduce
+[filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
+[reject]: https://github.com/nodef/extra-lists/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/340352
 [:running:]: https://npm.runkit.com/@extra-lists/filter
 [:package:]: https://www.npmjs.com/package/@extra-lists/filter

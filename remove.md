@@ -9,7 +9,7 @@ lists.remove(x, k);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [...entries.remove(x, 'b')];
@@ -24,10 +24,10 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[remove]: https://github.com/nodef/extra-entries/wiki/remove
-[remove$]: https://github.com/nodef/extra-entries/wiki/remove$
-[get]: https://github.com/nodef/extra-entries/wiki/get
-[set]: https://github.com/nodef/extra-entries/wiki/set
+[remove]: https://github.com/nodef/extra-lists/wiki/remove
+[remove$]: https://github.com/nodef/extra-lists/wiki/remove$
+[get]: https://github.com/nodef/extra-lists/wiki/get
+[set]: https://github.com/nodef/extra-lists/wiki/set
 [:vhs:]: https://asciinema.org/a/340387
 [:running:]: https://npm.runkit.com/@extra-lists/remove
 [:package:]: https://www.npmjs.com/package/@extra-lists/remove

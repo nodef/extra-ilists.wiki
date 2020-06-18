@@ -7,7 +7,7 @@ lists.unionKeys(...xs);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 var y = [['b', 20], ['c', 30], ['e', 50]];
@@ -24,8 +24,8 @@ entries.unionKeys(x, y);
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[unionKeys]: https://github.com/nodef/extra-entries/wiki/unionKeys
-[intersectionKeys]: https://github.com/nodef/extra-entries/wiki/intersectionKeys
+[unionKeys]: https://github.com/nodef/extra-lists/wiki/unionKeys
+[intersectionKeys]: https://github.com/nodef/extra-lists/wiki/intersectionKeys
 [:vhs:]: https://asciinema.org/a/340405
 [:running:]: https://npm.runkit.com/@extra-lists/union-keys
 [:package:]: https://www.npmjs.com/package/@extra-lists/union-keys

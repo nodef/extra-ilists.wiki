@@ -10,7 +10,7 @@ lists.set(x, k, v);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [...entries.set(x, 'b', 40)];
@@ -25,10 +25,10 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[set]: https://github.com/nodef/extra-entries/wiki/set
-[set$]: https://github.com/nodef/extra-entries/wiki/set$
-[get]: https://github.com/nodef/extra-entries/wiki/get
-[remove]: https://github.com/nodef/extra-entries/wiki/remove
+[set]: https://github.com/nodef/extra-lists/wiki/set
+[set$]: https://github.com/nodef/extra-lists/wiki/set$
+[get]: https://github.com/nodef/extra-lists/wiki/get
+[remove]: https://github.com/nodef/extra-lists/wiki/remove
 [:vhs:]: https://asciinema.org/a/340394
 [:running:]: https://npm.runkit.com/@extra-lists/set
 [:package:]: https://www.npmjs.com/package/@extra-lists/set

@@ -8,7 +8,7 @@ lists.join(x, [sep], [asc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 entries.join(x);

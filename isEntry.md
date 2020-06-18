@@ -10,7 +10,7 @@ lists.isEntry(x, e, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
 entries.isEntry(x, ['c', 3]);
@@ -28,8 +28,8 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[entry]: https://github.com/nodef/extra-entries/wiki/entry
-[isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
+[entry]: https://github.com/nodef/extra-lists/wiki/entry
+[isEntry]: https://github.com/nodef/extra-lists/wiki/isEntry
 [:vhs:]: https://asciinema.org/a/340369
 [:running:]: https://npm.runkit.com/@extra-lists/is-entry
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-entry

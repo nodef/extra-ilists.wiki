@@ -10,7 +10,7 @@ lists.flat(x, [n], [fm], [ft]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [
   ['ab', [['a', 1], ['b', 2]]],
@@ -40,8 +40,8 @@ var x = [
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
-[flat]: https://github.com/nodef/extra-entries/wiki/flat
-[flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
+[flat]: https://github.com/nodef/extra-lists/wiki/flat
+[flatMap]: https://github.com/nodef/extra-lists/wiki/flatMap
 [:vhs:]: https://asciinema.org/a/340674
 [:running:]: https://npm.runkit.com/@extra-lists/flat
 [:package:]: https://www.npmjs.com/package/@extra-lists/flat

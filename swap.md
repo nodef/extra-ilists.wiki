@@ -9,7 +9,7 @@ lists.swap(x, k, l);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [...entries.swap(x, 'a', 'b')];
@@ -25,8 +25,8 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[swap]: https://github.com/nodef/extra-entries/wiki/swap
-[swap$]: https://github.com/nodef/extra-entries/wiki/swap$
+[swap]: https://github.com/nodef/extra-lists/wiki/swap
+[swap$]: https://github.com/nodef/extra-lists/wiki/swap$
 [:vhs:]: https://asciinema.org/a/340400
 [:running:]: https://npm.runkit.com/@extra-lists/swap
 [:package:]: https://www.npmjs.com/package/@extra-lists/swap

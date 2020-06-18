@@ -11,7 +11,7 @@ entries.compare(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 var y = [['a', 1], ['b', 2], ['c', 3]];
@@ -39,10 +39,10 @@ entries.compare(x, y, null, v => Math.abs(v));
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
-[compare]: https://github.com/nodef/extra-entries/wiki/compare
-[isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-entries/compare
-[:package:]: https://www.npmjs.com/package/@extra-entries/compare
-[:moon:]: https://www.npmjs.com/package/@extra-entries/compare.min
-[:ledger:]: https://unpkg.com/@extra-entries/compare/
+[compare]: https://github.com/nodef/extra-lists/wiki/compare
+[isEqual]: https://github.com/nodef/extra-lists/wiki/isEqual
+[:running:]: https://npm.runkit.com/@extra-lists/compare
+[:package:]: https://www.npmjs.com/package/@extra-lists/compare
+[:moon:]: https://www.npmjs.com/package/@extra-lists/compare.min
+[:ledger:]: https://unpkg.com/@extra-lists/compare/
 [:vhs:]: https://asciinema.org/a/340343

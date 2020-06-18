@@ -8,7 +8,7 @@ lists.some(x, [ft]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
 entries.some(x, v => v > 10);
@@ -24,8 +24,8 @@ entries.some(x, v => v < 0);
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 - [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
-[some]: https://github.com/nodef/extra-entries/wiki/some
-[every]: https://github.com/nodef/extra-entries/wiki/every
+[some]: https://github.com/nodef/extra-lists/wiki/some
+[every]: https://github.com/nodef/extra-lists/wiki/every
 [:vhs:]: https://asciinema.org/a/340397
 [:running:]: https://npm.runkit.com/@extra-lists/some
 [:package:]: https://www.npmjs.com/package/@extra-lists/some
