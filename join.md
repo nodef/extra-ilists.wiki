@@ -10,8 +10,7 @@ lists.join(x, [sep], [asc]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [['a', 'b', 'c'], [1, 2, 3]];
 lists.join(x);
 // 'a=1,b=2,c=3'
 

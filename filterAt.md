@@ -10,8 +10,7 @@ lists.filterAt(x, ks);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
 [...lists.filterAt(x, ['a', 'c', 'e'])];
 // [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
 

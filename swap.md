@@ -10,12 +10,11 @@ lists.swap(x, k, l);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...lists.swap(x, 'a', 'b')];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
+lists.swap(x, 'a', 'b').map(c => [...c]);
 // [ [ 'a', 2 ], [ 'b', 1 ], [ 'c', 3 ], [ 'd', 4 ] ]
 
-[...lists.swap(x, 'a', 'd')];
+lists.swap(x, 'a', 'd').map(c => [...c]);
 // [ [ 'a', 4 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 1 ] ]
 ```
 

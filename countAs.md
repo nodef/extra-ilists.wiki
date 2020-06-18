@@ -11,13 +11,11 @@ lists.countAs(x, [fm]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
+var x = [['a', 'b', 'c', 'd', 'e'], [1, 1, 2, 2, 4]];
 lists.countAs(x);
 // Map(3) { 1 => 2, 2 => 2, 4 => 1 }
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
 lists.countAs(x, v => v % 2);
 // Map(2) { 1 => 2, 0 => 2 }
 ```

@@ -9,7 +9,7 @@ lists.forEach(x, fc);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+var x = [['a', 'b', 'c', 'd'], [1, 2, -3, -4]];
 lists.forEach(x, v => console.log(v));
 // 1
 // 2

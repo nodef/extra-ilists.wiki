@@ -11,16 +11,14 @@ lists.partitionAs(x, [fm]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
 lists.partitionAs(x, v => v % 2 == 0);
 // Map(2) {
 //   false => Map(2) { 'a' => 1, 'c' => 3 },
 //   true => Map(2) { 'b' => 2, 'd' => 4 }
 // }
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
 lists.partitionAs(x, v => v % 3);
 // Map(3) {
 //   1 => Map(2) { 'a' => 1, 'd' => 4 },

@@ -9,13 +9,11 @@ lists.isEmpty(x);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [['a', 'b', 'c'], [1, 2, 3]];
 lists.isEmpty(x);
 // false
 
 var x = [[], []];
-var x = [];
 lists.isEmpty(x);
 // true
 ```

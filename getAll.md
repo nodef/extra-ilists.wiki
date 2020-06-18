@@ -10,8 +10,7 @@ lists.getAll(x, ks);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
+var x = [['a', 'b', 'c', 'd'], [2, 4, 6, 8]];
 lists.getAll(x, ['b', 'd']);
 // [ 4, 8 ]
 

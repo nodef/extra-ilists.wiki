@@ -11,10 +11,8 @@ lists.intersection(x, y, [fc]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-var x = [[], []];
-var y = [['b', 20], ['c', 30], ['e', 50]];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
+var y = [['b', 'c', 'e'], [20, 30, 50]];
 [...lists.intersection(x, y)];
 // [ [ 'b', 2 ], [ 'c', 3 ] ]
 

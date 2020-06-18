@@ -8,10 +8,10 @@ lists.is(v);
 ```javascript
 const lists = require('extra-lists');
 
-lists.is([['a', 1], ['b', 2]]);
+lists.is([['a', 'b'], [1, 2]]);
 // true
 
-lists.is([]);
+lists.is([[], []]);
 // true
 
 lists.is(1);

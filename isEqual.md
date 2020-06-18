@@ -12,15 +12,12 @@ lists.isEqual(x, y, [fc], [fm]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2]];
-var x = [[], []];
-var y = [['a', 1], ['b', 2]];
+var x = [['a', 'b'], [1, 2]];
+var x = [['a', 'b'], [1, 2]];
 lists.isEqual(x, y);
 // true
 
-var x = [[], []];
-var y = [['a', 11], ['b', 12]];
+var x = [['a', 'b'], [11, 12]];
 lists.isEqual(x, y);
 // false
 

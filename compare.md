@@ -13,16 +13,16 @@ lists.compare(x, y, [fc], [fm]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [['a', 1], ['b', 2]];
-var y = [['a', 1], ['b', 2], ['c', 3]];
+var x = [['a', 'b'], [1, 2]];
+var y = [['a', 'b', 'c'], [1, 2, 3]];
 lists.compare(x, y);
 // -1
 
-var y = [['a', 1], ['b', 2]];
+var y = [['a', 'b'], [1, 2]];
 lists.compare(x, y);
 // 0
 
-var y = [['a', 1], ['b', -2]];
+var y = [['a', 'b'], [1, -2]];
 lists.compare(x, y);
 // 1
 

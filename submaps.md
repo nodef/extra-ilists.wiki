@@ -10,14 +10,12 @@ lists.submaps(x, [n]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2]];
-[...lists.submaps(x)].map(a => [...a]);
+var x = [['a', 'b'], [1, 2]];
+[...lists.submaps(x)].map(c => [...c]);
 // [ [], [ [ 'a', 1 ] ], [ [ 'b', 2 ] ], [ [ 'a', 1 ], [ 'b', 2 ] ] ]
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3]];
-[...lists.submaps(x)].map(a => [...a]);
+var x = [['a', 'b', 'c'], [1, 2, 3]];
+[...lists.submaps(x)].map(c => [...c]);
 // [
 //   [],
 //   [ [ 'a', 1 ] ],

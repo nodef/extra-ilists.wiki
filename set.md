@@ -11,8 +11,7 @@ lists.set(x, k, v);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
+var x = [['a', 'b', 'c', 'd'], [2, 4, 6, 8]];
 [...lists.set(x, 'b', 40)];
 // [ [ 'a', 2 ], [ 'b', 40 ], [ 'c', 6 ], [ 'd', 8 ] ]
 

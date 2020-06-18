@@ -11,10 +11,18 @@ lists.flatMap(x, [fm], [ft]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [
-  ['ab', [['a', 1], ['b', 2]]],
-  ['cde', [['c', 3], ['de', [['d', 4], ['e', [['e', 5]]]]]]]
-];
+var x = [['ab', 'cde'], [
+  [['a', 'b'], [1, 2]],
+  [['c', 'de'], [
+    3,
+    [['d', 'e'], [
+      3,
+      [['e'], [
+        5
+      ]]
+    ]]
+  ]]
+]];
 [...lists.flatMap(x)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
 

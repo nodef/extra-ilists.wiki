@@ -10,10 +10,8 @@ lists.cartesianProduct(xs, fm);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3]];
-var x = [[], []];
-var y = [['d', 10], ['e', 20]];
+var x = [['a', 'b', 'c'], [1, 2, 3]];
+var y = [['d', 'e'], [10, 20]];
 [...lists.cartesianProduct([x, y])].map(x => [...x]);
 // [
 //   [ [ 'a', 1 ], [ 'd', 10 ] ],

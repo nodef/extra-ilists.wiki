@@ -12,15 +12,12 @@ lists.isSubmap(x, y, [fc], [fm]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-var x = [[], []];
-var y = [['b', 2], ['d', 4]];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
+var x = [['b', 'd'], [2, 4]];
 lists.isSubmap(x, y);
 // true
 
-var x = [[], []];
-var y = [['b', -2], ['d', -4]];
+var x = [['b', 'd'], [-2, -4]];
 lists.isSubmap(x, y);
 // false
 

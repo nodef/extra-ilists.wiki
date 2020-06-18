@@ -11,8 +11,7 @@ lists.search(x, ft);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
+var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 2]];
 lists.search(x, v => v === 2);
 // 'b'                       ^
 

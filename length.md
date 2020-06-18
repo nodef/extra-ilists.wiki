@@ -9,8 +9,7 @@ lists.length(x);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [[], []];
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [['a', 'b', 'c'], [1, 2, 3]];
 lists.length(x);
 // 3
 ```
