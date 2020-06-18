@@ -9,7 +9,7 @@ lists.swap(x, k, l);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [...entries.swap(x, 'a', 'b')];

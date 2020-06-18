@@ -8,7 +8,7 @@ lists.entry(x, [r]);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 entries.entry(x);

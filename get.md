@@ -8,7 +8,7 @@ lists.get(x, k);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 entries.get(x, 'b');

@@ -8,7 +8,7 @@ lists.isKey(x, k);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
 entries.isKey(x, 'd');

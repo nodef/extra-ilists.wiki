@@ -10,7 +10,7 @@ lists.union(x, y, [fc]);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 var y = [['b', 20], ['c', 30], ['d', 40]];

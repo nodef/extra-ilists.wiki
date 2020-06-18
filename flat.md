@@ -10,7 +10,7 @@ lists.flat(x, [n], [fm], [ft]);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [
   ['ab', [['a', 1], ['b', 2]]],

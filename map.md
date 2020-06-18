@@ -9,7 +9,7 @@ lists.map(x, fm);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [...entries.map(x, v => v * 2)];

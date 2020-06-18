@@ -9,7 +9,7 @@ lists.partition(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-lists');
+const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 entries.partition(x, v => v % 2 == 0).map(x => [...x]);
