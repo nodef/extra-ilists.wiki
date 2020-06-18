@@ -41,7 +41,6 @@ lists.filter(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/340352
 [:running:]: https://npm.runkit.com/@extra-lists/filter
 [:package:]: https://www.npmjs.com/package/@extra-lists/filter
 [:moon:]: https://www.npmjs.com/package/@extra-lists/filter.min

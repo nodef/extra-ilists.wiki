@@ -25,7 +25,6 @@ lists.value(x, 0.5);
 [value]: https://github.com/nodef/extra-lists/wiki/value
 [values]: https://github.com/nodef/extra-lists/wiki/values
 [isValue]: https://github.com/nodef/extra-lists/wiki/isValue
-[:vhs:]: https://asciinema.org/a/340406
 [:running:]: https://npm.runkit.com/@extra-lists/value
 [:package:]: https://www.npmjs.com/package/@extra-lists/value
 [:moon:]: https://www.npmjs.com/package/@extra-lists/value.min

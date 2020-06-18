@@ -27,7 +27,6 @@ lists.set(x, 'd', 80);
 [set]: https://github.com/nodef/extra-lists/wiki/set
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
-[:vhs:]: https://asciinema.org/a/340394
 [:running:]: https://npm.runkit.com/@extra-lists/set
 [:package:]: https://www.npmjs.com/package/@extra-lists/set
 [:moon:]: https://www.npmjs.com/package/@extra-lists/set.min

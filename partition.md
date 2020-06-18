@@ -26,7 +26,6 @@ lists.partition(x, v => v % 2 == 1).map(x => [...x]);
 
 [partition]: https://github.com/nodef/extra-lists/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-lists/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/340381
 [:running:]: https://npm.runkit.com/@extra-lists/partition
 [:package:]: https://www.npmjs.com/package/@extra-lists/partition
 [:moon:]: https://www.npmjs.com/package/@extra-lists/partition.min

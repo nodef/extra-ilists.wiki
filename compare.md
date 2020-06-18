@@ -45,4 +45,3 @@ lists.compare(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/compare
 [:moon:]: https://www.npmjs.com/package/@extra-lists/compare.min
 [:ledger:]: https://unpkg.com/@extra-lists/compare/
-[:vhs:]: https://asciinema.org/a/340343

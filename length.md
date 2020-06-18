@@ -21,7 +21,6 @@ lists.length(x);
 
 [size]: https://github.com/nodef/extra-lists/wiki/size
 [isEmpty]: https://github.com/nodef/extra-lists/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/340377
 [:running:]: https://npm.runkit.com/@extra-lists/length
 [:package:]: https://www.npmjs.com/package/@extra-lists/length
 [:moon:]: https://www.npmjs.com/package/@extra-lists/length.min

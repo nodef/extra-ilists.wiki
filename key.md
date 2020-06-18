@@ -25,7 +25,6 @@ lists.key(x, 0.5);
 [key]: https://github.com/nodef/extra-lists/wiki/key
 [keys]: https://github.com/nodef/extra-lists/wiki/keys
 [isKey]: https://github.com/nodef/extra-lists/wiki/isKey
-[:vhs:]: https://asciinema.org/a/340375
 [:running:]: https://npm.runkit.com/@extra-lists/key
 [:package:]: https://www.npmjs.com/package/@extra-lists/key
 [:moon:]: https://www.npmjs.com/package/@extra-lists/key.min

@@ -36,7 +36,6 @@ lists.isSubmap(x, y, null, v => Math.abs(v));
 [subobject]: https://github.com/nodef/extra-lists/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-lists/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-lists/wiki/isSubobject
-[:vhs:]: https://asciinema.org/a/340372
 [:running:]: https://npm.runkit.com/@extra-lists/is-submap
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-submap
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-submap.min

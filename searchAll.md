@@ -28,7 +28,6 @@ var x = [['a', 'b', 'c', 'd'], [1, 2, 3, -2]];
 [search]: https://github.com/nodef/extra-lists/wiki/search
 [searchAll]: https://github.com/nodef/extra-lists/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/340391
 [:running:]: https://npm.runkit.com/@extra-lists/search-all
 [:package:]: https://www.npmjs.com/package/@extra-lists/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-lists/search-all.min

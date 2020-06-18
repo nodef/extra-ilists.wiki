@@ -27,7 +27,6 @@ lists.head(x, ['', -1]);
 
 [head]: https://github.com/nodef/extra-lists/wiki/head
 [tail]: https://github.com/nodef/extra-lists/wiki/tail
-[:vhs:]: https://asciinema.org/a/340363
 [:running:]: https://npm.runkit.com/@extra-lists/head
 [:package:]: https://www.npmjs.com/package/@extra-lists/head
 [:moon:]: https://www.npmjs.com/package/@extra-lists/head.min

@@ -51,7 +51,6 @@ lists.chunk(x, 4, 3);
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
 
-[:vhs:]: https://asciinema.org/a/340342
 [:running:]: https://npm.runkit.com/@extra-lists/chunk
 [:package:]: https://www.npmjs.com/package/@extra-lists/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-lists/chunk.min

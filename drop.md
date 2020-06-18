@@ -26,7 +26,6 @@ lists.drop(x, 3).map(c => [...c]);
 
 [drop]: https://github.com/nodef/extra-lists/wiki/drop
 [take]: https://github.com/nodef/extra-lists/wiki/take
-[:vhs:]: https://asciinema.org/a/340348
 [:running:]: https://npm.runkit.com/@extra-lists/drop
 [:package:]: https://www.npmjs.com/package/@extra-lists/drop
 [:moon:]: https://www.npmjs.com/package/@extra-lists/drop.min

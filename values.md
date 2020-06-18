@@ -21,7 +21,6 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 [value]: https://github.com/nodef/extra-lists/wiki/value
 [values]: https://github.com/nodef/extra-lists/wiki/values
 [isValue]: https://github.com/nodef/extra-lists/wiki/isValue
-[:vhs:]: https://asciinema.org/a/340407
 [:running:]: https://npm.runkit.com/@extra-lists/values
 [:package:]: https://www.npmjs.com/package/@extra-lists/values
 [:moon:]: https://www.npmjs.com/package/@extra-lists/values.min

@@ -27,7 +27,6 @@ lists.take(x, 3).map(c => [...c]);
 
 [take]: https://github.com/nodef/extra-lists/wiki/take
 [drop]: https://github.com/nodef/extra-lists/wiki/drop
-[:vhs:]: https://asciinema.org/a/340403
 [:running:]: https://npm.runkit.com/@extra-lists/take
 [:package:]: https://www.npmjs.com/package/@extra-lists/take
 [:moon:]: https://www.npmjs.com/package/@extra-lists/take.min

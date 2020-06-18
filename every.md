@@ -27,7 +27,6 @@ lists.every(x, v => v > -10);
 
 [some]: https://github.com/nodef/extra-lists/wiki/some
 [every]: https://github.com/nodef/extra-lists/wiki/every
-[:vhs:]: https://asciinema.org/a/340351
 [:running:]: https://npm.runkit.com/@extra-lists/every
 [:package:]: https://www.npmjs.com/package/@extra-lists/every
 [:moon:]: https://www.npmjs.com/package/@extra-lists/every.min

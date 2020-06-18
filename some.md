@@ -26,7 +26,6 @@ lists.some(x, v => v < 0);
 
 [some]: https://github.com/nodef/extra-lists/wiki/some
 [every]: https://github.com/nodef/extra-lists/wiki/every
-[:vhs:]: https://asciinema.org/a/340397
 [:running:]: https://npm.runkit.com/@extra-lists/some
 [:package:]: https://www.npmjs.com/package/@extra-lists/some
 [:moon:]: https://www.npmjs.com/package/@extra-lists/some.min

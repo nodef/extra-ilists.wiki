@@ -31,7 +31,6 @@ lists.max(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-lists/wiki/min
 [max]: https://github.com/nodef/extra-lists/wiki/max
 [range]: https://github.com/nodef/extra-lists/wiki/range
-[:vhs:]: https://asciinema.org/a/340379
 [:running:]: https://npm.runkit.com/@extra-lists/max
 [:package:]: https://www.npmjs.com/package/@extra-lists/max
 [:moon:]: https://www.npmjs.com/package/@extra-lists/max.min

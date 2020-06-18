@@ -35,7 +35,6 @@ lists.symmetricDifference(x, y).map(c => [...c]);
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/340401
 [:running:]: https://npm.runkit.com/@extra-lists/symmetric-difference
 [:package:]: https://www.npmjs.com/package/@extra-lists/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-lists/symmetric-difference.min

@@ -27,7 +27,6 @@ lists.isEmpty(x);
 
 [size]: https://github.com/nodef/extra-lists/wiki/size
 [isEmpty]: https://github.com/nodef/extra-lists/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/340367
 [:running:]: https://npm.runkit.com/@extra-lists/is-empty
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-empty.min

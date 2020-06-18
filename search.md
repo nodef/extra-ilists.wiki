@@ -29,7 +29,6 @@ lists.search(x, v => v === 4);
 [searchAll]: https://github.com/nodef/extra-lists/wiki/searchAll
 [find]: https://github.com/nodef/extra-lists/wiki/find
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/340390
 [:running:]: https://npm.runkit.com/@extra-lists/search
 [:package:]: https://www.npmjs.com/package/@extra-lists/search
 [:moon:]: https://www.npmjs.com/package/@extra-lists/search.min

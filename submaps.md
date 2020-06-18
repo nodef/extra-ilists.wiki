@@ -40,7 +40,6 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 [subobject]: https://github.com/nodef/extra-lists/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-lists/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-lists/wiki/isSubobject
-[:vhs:]: https://asciinema.org/a/340399
 [:running:]: https://npm.runkit.com/@extra-lists/submaps
 [:package:]: https://www.npmjs.com/package/@extra-lists/submaps
 [:moon:]: https://www.npmjs.com/package/@extra-lists/submaps.min

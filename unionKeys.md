@@ -26,7 +26,6 @@ lists.unionKeys(x, y);
 
 [unionKeys]: https://github.com/nodef/extra-lists/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-lists/wiki/intersectionKeys
-[:vhs:]: https://asciinema.org/a/340405
 [:running:]: https://npm.runkit.com/@extra-lists/union-keys
 [:package:]: https://www.npmjs.com/package/@extra-lists/union-keys
 [:moon:]: https://www.npmjs.com/package/@extra-lists/union-keys.min

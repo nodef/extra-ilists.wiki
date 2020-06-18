@@ -23,7 +23,6 @@ var z = [['d', 'e'], [40, 50]];
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
 [concat]: https://github.com/nodef/extra-lists/wiki/concat
-[:vhs:]: https://asciinema.org/a/340344
 [:running:]: https://npm.runkit.com/@extra-lists/concat
 [:package:]: https://www.npmjs.com/package/@extra-lists/concat
 [:moon:]: https://www.npmjs.com/package/@extra-lists/concat.min

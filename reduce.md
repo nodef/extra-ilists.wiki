@@ -32,7 +32,6 @@ lists.reduce(x, (acc, v) => acc+v, 100);
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/340384
 [:running:]: https://npm.runkit.com/@extra-lists/reduce
 [:package:]: https://www.npmjs.com/package/@extra-lists/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-lists/reduce.min

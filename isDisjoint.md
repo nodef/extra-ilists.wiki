@@ -30,7 +30,6 @@ lists.isDisjoint(x, y);
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/340366
 [:running:]: https://npm.runkit.com/@extra-lists/is-disjoint
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-disjoint.min

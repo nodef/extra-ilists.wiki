@@ -36,7 +36,6 @@ lists.isEqual(x, y, null, v => v % 10);
 
 [compare]: https://github.com/nodef/extra-lists/wiki/compare
 [isEqual]: https://github.com/nodef/extra-lists/wiki/isEqual
-[:vhs:]: https://asciinema.org/a/340370
 [:running:]: https://npm.runkit.com/@extra-lists/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-equal.min

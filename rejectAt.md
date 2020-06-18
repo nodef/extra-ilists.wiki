@@ -41,7 +41,6 @@ lists.rejectAt(x, ['b', 'd']);
 [filter]: https://github.com/nodef/extra-lists/wiki/filter
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
-[:vhs:]: https://asciinema.org/a/340386
 [:running:]: https://npm.runkit.com/@extra-lists/reject-at
 [:package:]: https://www.npmjs.com/package/@extra-lists/reject-at
 [:moon:]: https://www.npmjs.com/package/@extra-lists/reject-at.min

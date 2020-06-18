@@ -26,7 +26,6 @@ lists.remove(x, 'd');
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [set]: https://github.com/nodef/extra-lists/wiki/set
-[:vhs:]: https://asciinema.org/a/340387
 [:running:]: https://npm.runkit.com/@extra-lists/remove
 [:package:]: https://www.npmjs.com/package/@extra-lists/remove
 [:moon:]: https://www.npmjs.com/package/@extra-lists/remove.min

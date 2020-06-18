@@ -35,7 +35,6 @@ lists.difference(x, y).map(c => [...c]);
 [intersection]: https://github.com/nodef/extra-lists/wiki/intersection
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/340347
 [:running:]: https://npm.runkit.com/@extra-lists/difference
 [:package:]: https://www.npmjs.com/package/@extra-lists/difference
 [:moon:]: https://www.npmjs.com/package/@extra-lists/difference.min

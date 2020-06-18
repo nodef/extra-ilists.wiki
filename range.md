@@ -30,7 +30,6 @@ lists.range(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-lists/wiki/min
 [max]: https://github.com/nodef/extra-lists/wiki/max
 [range]: https://github.com/nodef/extra-lists/wiki/range
-[:vhs:]: https://asciinema.org/a/340383
 [:running:]: https://npm.runkit.com/@extra-lists/range
 [:package:]: https://www.npmjs.com/package/@extra-lists/range
 [:moon:]: https://www.npmjs.com/package/@extra-lists/range.min

@@ -31,7 +31,6 @@ lists.isValue(x, 3, null, v => Math.abs(v));
 [value]: https://github.com/nodef/extra-lists/wiki/value
 [values]: https://github.com/nodef/extra-lists/wiki/values
 [isValue]: https://github.com/nodef/extra-lists/wiki/isValue
-[:vhs:]: https://asciinema.org/a/340373
 [:running:]: https://npm.runkit.com/@extra-lists/is-value
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-value.min

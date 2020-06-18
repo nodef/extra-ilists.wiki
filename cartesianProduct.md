@@ -45,7 +45,6 @@ var y = [['d', 'e'], [10, 20]];
 
 [cartesianProduct]: https://github.com/nodef/extra-lists/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-lists/wiki/zip
-[:vhs:]: https://asciinema.org/a/340340
 [:running:]: https://npm.runkit.com/@extra-lists/cartesian-product
 [:package:]: https://www.npmjs.com/package/@extra-lists/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-lists/cartesian-product.min

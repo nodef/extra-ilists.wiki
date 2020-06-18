@@ -23,7 +23,6 @@ lists.shift(x).map(c => [...c]);
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [shift]: https://github.com/nodef/extra-lists/wiki/shift
-[:vhs:]: https://asciinema.org/a/340395
 [:running:]: https://npm.runkit.com/@extra-lists/shift
 [:package:]: https://www.npmjs.com/package/@extra-lists/shift
 [:moon:]: https://www.npmjs.com/package/@extra-lists/shift.min

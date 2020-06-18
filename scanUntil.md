@@ -26,7 +26,6 @@ lists.scanUntil(x, v => v % 8 === 0);
 
 [scanWhile]: https://github.com/nodef/extra-lists/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-lists/wiki/scanUntil
-[:vhs:]: https://asciinema.org/a/340388
 [:running:]: https://npm.runkit.com/@extra-lists/scan-until
 [:package:]: https://www.npmjs.com/package/@extra-lists/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-lists/scan-until.min

@@ -33,7 +33,6 @@ lists.partitionAs(x, v => v % 3);
 
 [partition]: https://github.com/nodef/extra-lists/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-lists/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/340382
 [:running:]: https://npm.runkit.com/@extra-lists/partition-as
 [:package:]: https://www.npmjs.com/package/@extra-lists/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-lists/partition-as.min

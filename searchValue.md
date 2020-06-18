@@ -33,7 +33,6 @@ lists.searchValue(x, 2, null, v => Math.abs(v));
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
 [searchValueAll]: https://github.com/nodef/extra-lists/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-lists/wiki/search
-[:vhs:]: https://asciinema.org/a/340392
 [:running:]: https://npm.runkit.com/@extra-lists/search-value
 [:package:]: https://www.npmjs.com/package/@extra-lists/search-value
 [:moon:]: https://www.npmjs.com/package/@extra-lists/search-value.min

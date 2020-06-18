@@ -25,7 +25,6 @@ lists.tail(x).map(c => [...c]);
 
 [head]: https://github.com/nodef/extra-lists/wiki/head
 [tail]: https://github.com/nodef/extra-lists/wiki/tail
-[:vhs:]: https://asciinema.org/a/340402
 [:running:]: https://npm.runkit.com/@extra-lists/tail
 [:package:]: https://www.npmjs.com/package/@extra-lists/tail
 [:moon:]: https://www.npmjs.com/package/@extra-lists/tail.min

@@ -29,7 +29,6 @@ lists.find(x, v => v % 8 === 0);
 [findAll]: https://github.com/nodef/extra-lists/wiki/findAll
 [search]: https://github.com/nodef/extra-lists/wiki/search
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/340354
 [:running:]: https://npm.runkit.com/@extra-lists/find
 [:package:]: https://www.npmjs.com/package/@extra-lists/find
 [:moon:]: https://www.npmjs.com/package/@extra-lists/find.min

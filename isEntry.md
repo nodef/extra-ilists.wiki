@@ -30,7 +30,6 @@ lists.isEntry(x, ['c', 3], null, v => Math.abs(v));
 
 [entry]: https://github.com/nodef/extra-lists/wiki/entry
 [isEntry]: https://github.com/nodef/extra-lists/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/340369
 [:running:]: https://npm.runkit.com/@extra-lists/is-entry
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-entry
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-entry.min

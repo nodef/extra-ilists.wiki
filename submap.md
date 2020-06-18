@@ -32,7 +32,6 @@ lists.submap(x, 2, 0.3).map(c => [...c]);
 [subobject]: https://github.com/nodef/extra-lists/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-lists/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-lists/wiki/isSubobject
-[:vhs:]: https://asciinema.org/a/340398
 [:running:]: https://npm.runkit.com/@extra-lists/submap
 [:package:]: https://www.npmjs.com/package/@extra-lists/submap
 [:moon:]: https://www.npmjs.com/package/@extra-lists/submap.min

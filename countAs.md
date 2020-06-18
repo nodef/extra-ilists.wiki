@@ -28,7 +28,6 @@ lists.countAs(x, v => v % 2);
 
 [count]: https://github.com/nodef/extra-lists/wiki/count
 [countAs]: https://github.com/nodef/extra-lists/wiki/countAs
-[:vhs:]: https://asciinema.org/a/340346
 [:running:]: https://npm.runkit.com/@extra-lists/count-as
 [:package:]: https://www.npmjs.com/package/@extra-lists/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-lists/count-as.min

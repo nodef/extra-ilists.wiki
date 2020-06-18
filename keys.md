@@ -21,7 +21,6 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 [key]: https://github.com/nodef/extra-lists/wiki/key
 [keys]: https://github.com/nodef/extra-lists/wiki/keys
 [isKey]: https://github.com/nodef/extra-lists/wiki/isKey
-[:vhs:]: https://asciinema.org/a/340376
 [:running:]: https://npm.runkit.com/@extra-lists/keys
 [:package:]: https://www.npmjs.com/package/@extra-lists/keys
 [:moon:]: https://www.npmjs.com/package/@extra-lists/keys.min

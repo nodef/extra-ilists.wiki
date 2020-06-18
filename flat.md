@@ -44,7 +44,6 @@ lists.flat(x, 2).map(c => [...c]);
 
 [flat]: https://github.com/nodef/extra-lists/wiki/flat
 [flatMap]: https://github.com/nodef/extra-lists/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/340674
 [:running:]: https://npm.runkit.com/@extra-lists/flat
 [:package:]: https://www.npmjs.com/package/@extra-lists/flat
 [:moon:]: https://www.npmjs.com/package/@extra-lists/flat.min

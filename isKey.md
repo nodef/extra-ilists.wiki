@@ -26,7 +26,6 @@ lists.isKey(x, 'c');
 [key]: https://github.com/nodef/extra-lists/wiki/key
 [keys]: https://github.com/nodef/extra-lists/wiki/keys
 [isKey]: https://github.com/nodef/extra-lists/wiki/isKey
-[:vhs:]: https://asciinema.org/a/340371
 [:running:]: https://npm.runkit.com/@extra-lists/is-key
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-key
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-key.min

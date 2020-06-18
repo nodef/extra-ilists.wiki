@@ -25,7 +25,6 @@ lists.swap(x, 'a', 'd').map(c => [...c]);
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
 [swap]: https://github.com/nodef/extra-lists/wiki/swap
-[:vhs:]: https://asciinema.org/a/340400
 [:running:]: https://npm.runkit.com/@extra-lists/swap
 [:package:]: https://www.npmjs.com/package/@extra-lists/swap
 [:moon:]: https://www.npmjs.com/package/@extra-lists/swap.min

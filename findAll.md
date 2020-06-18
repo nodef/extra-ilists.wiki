@@ -29,7 +29,6 @@ var x = [['a', 'b', 'c', 'd'], [1, 2, 3,  4]];
 [findAll]: https://github.com/nodef/extra-lists/wiki/findAll
 [search]: https://github.com/nodef/extra-lists/wiki/search
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/340355
 [:running:]: https://npm.runkit.com/@extra-lists/find-all
 [:package:]: https://www.npmjs.com/package/@extra-lists/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-lists/find-all.min

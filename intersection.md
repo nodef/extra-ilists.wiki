@@ -34,7 +34,6 @@ lists.intersection(x, y, (a, b) => b).map(c => [...c]);
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/340364
 [:running:]: https://npm.runkit.com/@extra-lists/intersection
 [:package:]: https://www.npmjs.com/package/@extra-lists/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-lists/intersection.min

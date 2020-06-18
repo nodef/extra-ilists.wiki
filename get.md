@@ -27,7 +27,6 @@ lists.get(x, 'd');
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [set]: https://github.com/nodef/extra-lists/wiki/set
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
-[:vhs:]: https://asciinema.org/a/340360
 [:running:]: https://npm.runkit.com/@extra-lists/get
 [:package:]: https://www.npmjs.com/package/@extra-lists/get
 [:moon:]: https://www.npmjs.com/package/@extra-lists/get.min

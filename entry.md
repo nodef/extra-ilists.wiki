@@ -24,7 +24,6 @@ lists.entry(x, 0.5);
 
 [entry]: https://github.com/nodef/extra-lists/wiki/entry
 [isEntry]: https://github.com/nodef/extra-lists/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/340350
 [:running:]: https://npm.runkit.com/@extra-lists/entry
 [:package:]: https://www.npmjs.com/package/@extra-lists/entry
 [:moon:]: https://www.npmjs.com/package/@extra-lists/entry.min

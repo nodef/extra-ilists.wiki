@@ -34,7 +34,6 @@ lists.union(x, y, (a, b) => b).map(v => [...v]);
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/340404
 [:running:]: https://npm.runkit.com/@extra-lists/union
 [:package:]: https://www.npmjs.com/package/@extra-lists/union
 [:moon:]: https://www.npmjs.com/package/@extra-lists/union.min
