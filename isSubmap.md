@@ -13,11 +13,11 @@ lists.isSubmap(x, y, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
-var x = [['b', 'd'], [2, 4]];
+var y = [['b', 'd'], [2, 4]];
 lists.isSubmap(x, y);
 // true
 
-var x = [['b', 'd'], [-2, -4]];
+var y = [['b', 'd'], [-2, -4]];
 lists.isSubmap(x, y);
 // false
 

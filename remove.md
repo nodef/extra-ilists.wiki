@@ -11,11 +11,11 @@ lists.remove(x, k);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [2, 4, 6, 8]];
-[...lists.remove(x, 'b')];
-// [ [ 'a', 2 ], [ 'c', 6 ], [ 'd', 8 ] ]
+lists.remove(x, 'b');
+// [ [ 'a', 'c', 'd' ], [ 2, 6, 8 ] ]
 
-[...lists.remove(x, 'd')];
-// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ] ]
+lists.remove(x, 'd');
+// [ [ 'a', 'b', 'c' ], [ 2, 4, 6 ] ]
 ```
 
 ### references

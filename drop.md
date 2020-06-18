@@ -11,11 +11,11 @@ lists.drop(x, [n]);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-[...lists.drop(x, 2)];
-// [ [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
+lists.drop(x, 2).map(c => [...c]);
+// [ [ 'c', 'd', 'e' ], [ 3, 4, 5 ] ]
 
-[...lists.drop(x, 3)];
-// [ [ 'd', 4 ], [ 'e', 5 ] ]
+lists.drop(x, 3).map(c => [...c]);
+// [ [ 'd', 'e' ], [ 4, 5 ] ]
 ```
 
 ### references

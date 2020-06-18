@@ -9,13 +9,12 @@ lists.concat(...xs);
 const lists = require('extra-lists');
 
 var x = [['a', 'b'], [1, 2]];
-var x = [['c', 'd'], [3, 4]];
-[...lists.concat(x, y)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ] ]
+var y = [['c', 'd'], [3, 4]];
+lists.concat(x, y).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'd' ], [ 1, 2, 3, 4 ] ]
 
-var x = [['d', 'e'], [40, 50]];
-[...lists.concat(x, y, z)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ], [ 'e', 50 ] ]
+var z = [['d', 'e'], [40, 50]];
+// [ [ 'a', 'b', 'c', 'd', 'd', 'e' ], [ 1, 2, 3, 4, 40, 50 ] ]
 ```
 
 ### references

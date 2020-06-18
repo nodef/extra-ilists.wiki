@@ -11,11 +11,11 @@ lists.filter(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-[...lists.filter(x, v => v % 2 === 1)];
-// [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
+lists.filter(x, v => v % 2 === 1);
+// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 
-[...lists.filter(x, v => v % 2 === 0)];
-// [ [ 'b', 2 ], [ 'd', 4 ] ]
+lists.filter(x, v => v % 2 === 0);
+// [ [ 'b', 'd' ], [ 2, 4 ] ]
 ```
 
 ### references

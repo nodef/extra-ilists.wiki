@@ -11,13 +11,13 @@ lists.difference(x, y);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-var x = [['b', 'd'], [2, 4]];
-[...lists.difference(x, y)];
-// [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
+var y = [['b', 'd'], [2, 4]];
+lists.difference(x, y).map(c => [...c]);
+// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 
-var x = [['b', 'd'], [-2, -4]];
-[...lists.difference(x, y)];
-// [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
+var y = [['b', 'd'], [-2, -4]];
+lists.difference(x, y).map(c => [...c]);
+// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 ```
 
 ### references

@@ -13,11 +13,11 @@ const lists = require('extra-lists');
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
 var y = [['c', 'd', 'e', 'f'], [30, 40, 50, 60]];
 lists.symmetricDifference(x, y).map(c => [...c]);
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'e', 50 ], [ 'f', 60 ] ]
+// [ [ 'a', 'b', 'e', 'f' ], [ 1, 2, 50, 60 ] ]
 
 var y = [['d', 'e', 'f'], [40, 50, 60]];
 lists.symmetricDifference(x, y).map(c => [...c]);
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'e', 50 ], [ 'f', 60 ] ]
+// [ [ 'a', 'b', 'c', 'e', 'f' ], [ 1, 2, 3, 50, 60 ] ]
 ```
 
 ### references

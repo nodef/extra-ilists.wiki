@@ -13,13 +13,13 @@ const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
 lists.submap(x).map(c => [...c]);
-// [ [ 'a', 1 ], [ 'd', 4 ] ]
+// [ [ 'b', 'c' ], [ 2, 3 ] ]
 
 lists.submap(x, 3, 0.3).map(c => [...c]);
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'd', 4 ] ]
+// [ [ 'a', 'b', 'd' ], [ 1, 2, 4 ] ]
 
 lists.submap(x, 2, 0.3).map(c => [...c]);
-// [ [ 'b', 2 ], [ 'd', 4 ] ]
+// [ [ 'b', 'd' ], [ 2, 4 ] ]
 ```
 
 ### references

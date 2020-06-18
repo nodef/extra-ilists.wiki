@@ -12,10 +12,10 @@ const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
 lists.swap(x, 'a', 'b').map(c => [...c]);
-// [ [ 'a', 2 ], [ 'b', 1 ], [ 'c', 3 ], [ 'd', 4 ] ]
+// [ [ 'b', 'a', 'c', 'd' ], [ 1, 2, 3, 4 ] ]
 
 lists.swap(x, 'a', 'd').map(c => [...c]);
-// [ [ 'a', 4 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 1 ] ]
+// [ [ 'd', 'b', 'c', 'a' ], [ 1, 2, 3, 4 ] ]
 ```
 
 ### references

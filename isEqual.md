@@ -13,11 +13,11 @@ lists.isEqual(x, y, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 'b'], [1, 2]];
-var x = [['a', 'b'], [1, 2]];
+var y = [['a', 'b'], [1, 2]];
 lists.isEqual(x, y);
 // true
 
-var x = [['a', 'b'], [11, 12]];
+var y = [['a', 'b'], [11, 12]];
 lists.isEqual(x, y);
 // false
 

@@ -11,8 +11,8 @@ lists.map(x, fm);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
-[...lists.map(x, v => v * 2)];
-// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ], [ 'd', 8 ] ]
+lists.map(x, v => v * 2);
+// [ [ 'a', 'b', 'c', 'd' ], [ 2, 4, 6, 8 ] ]
 ```
 
 ### references

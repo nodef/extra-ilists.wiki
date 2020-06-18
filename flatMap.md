@@ -23,20 +23,14 @@ var x = [['ab', 'cde'], [
     ]]
   ]]
 ]];
-[...lists.flatMap(x)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
+lists.flatMap(x).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'de' ], [ 1, 2, 3, [ [Array], [Array] ] ] ]
 
-[...lists.flatMap(x, v => lists.flat(v, 1))];
-// [
-//   [ 'a', 1 ],
-//   [ 'b', 2 ],
-//   [ 'c', 3 ],
-//   [ 'd', 4 ],
-//   [ 'e', [ [Array] ] ]
-// ]
+lists.flatMap(x, v => lists.flat(v, 1)).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'd', 'e' ], [ 1, 2, 3, 3, [ [Array], [Array] ] ] ]
 
-[...lists.flatMap(x, v => lists.flat(v))];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
+lists.flatMap(x, v => lists.flat(v)).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'd', 'e' ], [ 1, 2, 3, 3, 5 ] ]
 ```
 
 ### references

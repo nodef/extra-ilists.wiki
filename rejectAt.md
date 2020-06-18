@@ -11,11 +11,11 @@ lists.rejectAt(x, ks);
 const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-[...lists.rejectAt(x, ['a', 'c', 'e'])];
-// [ [ 'b', 2 ], [ 'd', 4 ] ]
+lists.rejectAt(x, ['a', 'c', 'e']);
+// [ [ 'b', 'd' ], [ 2, 4 ] ]
 
-[...lists.rejectAt(x, ['b', 'd'])];
-// [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
+lists.rejectAt(x, ['b', 'd']);
+// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 ```
 
 ### references

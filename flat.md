@@ -24,20 +24,14 @@ var x = [['ab', 'cde'], [
     ]]
   ]]
 ]];
-[...lists.flat(x)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
+lists.flat(x).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'd', 'e' ], [ 1, 2, 3, 3, 5 ] ]
 
-[...lists.flat(x, 1)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
+lists.flat(x, 1).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'de' ], [ 1, 2, 3, [ [Array], [Array] ] ] ]
 
-[...lists.flat(x, 2)];
-// [
-//   [ 'a', 1 ],
-//   [ 'b', 2 ],
-//   [ 'c', 3 ],
-//   [ 'd', 4 ],
-//   [ 'e', [ [Array] ] ]
-// ]
+lists.flat(x, 2).map(c => [...c]);
+// [ [ 'a', 'b', 'c', 'd', 'e' ], [ 1, 2, 3, 3, [ [Array], [Array] ] ] ]
 ```
 
 ### references
