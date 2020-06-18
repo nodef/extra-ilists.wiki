@@ -1,9 +1,9 @@
-Combines matching entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines matching entries from all lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-map.zip(xs, [fm], [ft], [vd]);
-// xs: maps
+lists.zip(xs, [fm], [ft], [vd]);
+// xs: n lists
 // fm: map function (vs, k)
 // ft: till function (dones) (some)
 // vd: default value
@@ -39,3 +39,10 @@ lists.zip([x, y], null, array.every, 0).map(c => [...c]);
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
 
+[cartesianProduct]: https://github.com/nodef/extra-lists/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-lists/wiki/zip
+[:running:]: https://npm.runkit.com/@extra-lists/zip
+[:vhs:]: https://asciinema.org/a/340729
+[:package:]: https://www.npmjs.com/package/@extra-lists/zip
+[:moon:]: https://www.npmjs.com/package/@extra-lists/zip.min
+[:ledger:]: https://unpkg.com/@extra-lists/zip/
