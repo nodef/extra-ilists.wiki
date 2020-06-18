@@ -1,5 +1,4 @@
 Gives entries present in both lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
@@ -31,7 +30,6 @@ var y = [['b', 20], ['c', 30], ['e', 50]];
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
 [intersection]: https://github.com/nodef/extra-lists/wiki/intersection
-[intersection$]: https://github.com/nodef/extra-lists/wiki/intersection$
 [union]: https://github.com/nodef/extra-lists/wiki/union
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference

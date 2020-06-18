@@ -1,5 +1,4 @@
 Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
@@ -37,7 +36,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
 [filter]: https://github.com/nodef/extra-lists/wiki/filter
-[filter$]: https://github.com/nodef/extra-lists/wiki/filter$
 [map]: https://github.com/nodef/extra-lists/wiki/map
 [reduce]: https://github.com/nodef/extra-lists/wiki/reduce
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt

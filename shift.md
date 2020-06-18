@@ -1,5 +1,4 @@
 Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [shift], [shift$].
 
 ```javascript
 lists.shift(x);
@@ -24,7 +23,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [shift]: https://github.com/nodef/extra-lists/wiki/shift
-[shift$]: https://github.com/nodef/extra-lists/wiki/shift$
 [:vhs:]: https://asciinema.org/a/340395
 [:running:]: https://npm.runkit.com/@extra-lists/shift
 [:package:]: https://www.npmjs.com/package/@extra-lists/shift

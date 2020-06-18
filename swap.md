@@ -1,5 +1,4 @@
 Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [swap], [swap$].
 
 ```javascript
 lists.swap(x, k, l);
@@ -26,7 +25,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
 [swap]: https://github.com/nodef/extra-lists/wiki/swap
-[swap$]: https://github.com/nodef/extra-lists/wiki/swap$
 [:vhs:]: https://asciinema.org/a/340400
 [:running:]: https://npm.runkit.com/@extra-lists/swap
 [:package:]: https://www.npmjs.com/package/@extra-lists/swap

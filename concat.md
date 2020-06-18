@@ -1,5 +1,4 @@
 Appends entries from all lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [concat], [concat$].
 
 ```javascript
 lists.concat(...xs);
@@ -25,7 +24,6 @@ var z = [['d', 40], ['e', 50]];
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
 [concat]: https://github.com/nodef/extra-lists/wiki/concat
-[concat$]: https://github.com/nodef/extra-lists/wiki/concat$
 [:vhs:]: https://asciinema.org/a/340344
 [:running:]: https://npm.runkit.com/@extra-lists/concat
 [:package:]: https://www.npmjs.com/package/@extra-lists/concat

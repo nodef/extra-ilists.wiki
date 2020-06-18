@@ -1,5 +1,4 @@
 Removes first n lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
 
 ```javascript
@@ -26,7 +25,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
 [drop]: https://github.com/nodef/extra-lists/wiki/drop
-[drop$]: https://github.com/nodef/extra-lists/wiki/drop$
 [take]: https://github.com/nodef/extra-lists/wiki/take
 [:vhs:]: https://asciinema.org/a/340348
 [:running:]: https://npm.runkit.com/@extra-lists/drop

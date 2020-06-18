@@ -1,5 +1,4 @@
 Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
 
 ```javascript
@@ -27,7 +26,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
 [take]: https://github.com/nodef/extra-lists/wiki/take
-[take$]: https://github.com/nodef/extra-lists/wiki/take$
 [drop]: https://github.com/nodef/extra-lists/wiki/drop
 [:vhs:]: https://asciinema.org/a/340403
 [:running:]: https://npm.runkit.com/@extra-lists/take

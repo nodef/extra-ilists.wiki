@@ -1,5 +1,4 @@
 Gives lists present in any lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
@@ -12,13 +11,13 @@ lists.union(x, y, [fc]);
 ```javascript
 const lists = require('extra-lists');
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
-var y = [['b', 20], ['c', 30], ['d', 40]];
-[...lists.union(x, y)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ] ]
+var x = [['a', 'b', 'c'], [1, 2, 3]];
+var y = [['b', 'c', 'd'], [20, 30, 40]];
+lists.union(x, y).map(v => [...v]);
+// [ [ 'a', 'b', 'c', 'd' ], [ 1, 2, 3, 40 ] ]
 
-[...lists.union(x, y, (a, b) => b)];
-// [ [ 'a', 1 ], [ 'b', 20 ], [ 'c', 30 ], [ 'd', 40 ] ]
+lists.union(x, y, (a, b) => b).map(v => [...v]);
+// [ [ 'a', 'b', 'c', 'd' ], [ 1, 20, 30, 40 ] ]
 ```
 
 ### references
@@ -31,7 +30,6 @@ var y = [['b', 20], ['c', 30], ['d', 40]];
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
 [union]: https://github.com/nodef/extra-lists/wiki/union
-[union$]: https://github.com/nodef/extra-lists/wiki/union$
 [intersection]: https://github.com/nodef/extra-lists/wiki/intersection
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference

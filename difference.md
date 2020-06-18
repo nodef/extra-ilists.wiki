@@ -1,5 +1,4 @@
 Gives entries of lists not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
@@ -32,7 +31,6 @@ var y = [['b', -2], ['d', -4]];
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
-[difference$]: https://github.com/nodef/extra-lists/wiki/difference$
 [union]: https://github.com/nodef/extra-lists/wiki/union
 [intersection]: https://github.com/nodef/extra-lists/wiki/intersection
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
