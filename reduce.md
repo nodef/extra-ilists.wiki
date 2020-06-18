@@ -12,10 +12,10 @@ lists.reduce(x, fr, [acc]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-entries.reduce(x, (acc, v) => acc+v);
+lists.reduce(x, (acc, v) => acc+v);
 // 10
 
-entries.reduce(x, (acc, v) => acc+v, 100);
+lists.reduce(x, (acc, v) => acc+v, 100);
 // 110
 ```
 

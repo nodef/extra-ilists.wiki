@@ -11,10 +11,10 @@ lists.some(x, [ft]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
-entries.some(x, v => v > 10);
+lists.some(x, v => v > 10);
 // false
 
-entries.some(x, v => v < 0);
+lists.some(x, v => v < 0);
 // true
 ```
 

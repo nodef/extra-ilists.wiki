@@ -11,10 +11,10 @@ lists.key(x, [r]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-entries.key(x);
+lists.key(x);
 // 'c'
 
-entries.key(x, 0.5);
+lists.key(x, 0.5);
 // 'b'
 ```
 

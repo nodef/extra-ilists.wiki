@@ -11,11 +11,11 @@ lists.head(x, [ed]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-entries.head(x);
+lists.head(x);
 // [ 'a', 1 ]
 
 var x = [];
-entries.head(x, ['', -1]);
+lists.head(x, ['', -1]);
 // [ '', -1 ]
 ```
 

@@ -10,7 +10,7 @@ lists.forEach(x, fc);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
-entries.forEach(x, v => console.log(v));
+lists.forEach(x, v => console.log(v));
 // 1
 // 2
 // -3

@@ -13,13 +13,13 @@ lists.max(x, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
-entries.max(x);
+lists.max(x);
 // [ 'b', 2 ]
 
-entries.max(x, (a, b) => Math.abs(a) - Math.abs(b));
+lists.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 'd', -4 ]
 
-entries.max(x, null, v => Math.abs(v));
+lists.max(x, null, v => Math.abs(v));
 // [ 'd', -4 ]
 ```
 

@@ -11,10 +11,10 @@ lists.isKey(x, k);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.isKey(x, 'd');
+lists.isKey(x, 'd');
 // false
 
-entries.isKey(x, 'c');
+lists.isKey(x, 'c');
 // true
 ```
 

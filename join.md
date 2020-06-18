@@ -11,10 +11,10 @@ lists.join(x, [sep], [asc]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-entries.join(x);
+lists.join(x);
 // 'a=1,b=2,c=3'
 
-entries.join(x, ', ', ' => ');
+lists.join(x, ', ', ' => ');
 // 'a => 1, b => 2, c => 3'
 ```
 

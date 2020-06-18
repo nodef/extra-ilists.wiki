@@ -14,17 +14,17 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 var y = [['a', 1], ['b', 2]];
-entries.isEqual(x, y);
+lists.isEqual(x, y);
 // true
 
 var y = [['a', 11], ['b', 12]];
-entries.isEqual(x, y);
+lists.isEqual(x, y);
 // false
 
-entries.isEqual(x, y, (a, b) => (a % 10) - (b % 10));
+lists.isEqual(x, y, (a, b) => (a % 10) - (b % 10));
 // true
 
-entries.isEqual(x, y, null, v => v % 10);
+lists.isEqual(x, y, null, v => v % 10);
 // true
 ```
 

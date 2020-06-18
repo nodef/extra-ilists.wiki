@@ -12,10 +12,10 @@ lists.findAll(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...entries.findAll(x, v => v % 2 === 0)];
+[...lists.findAll(x, v => v % 2 === 0)];
 // [ 2, 4 ]                      ^                   ^
 
-[...entries.findAll(x, v => v % 8 === 0)];
+[...lists.findAll(x, v => v % 8 === 0)];
 // []
 ```
 

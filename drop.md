@@ -1,4 +1,4 @@
-Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first n lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
 
@@ -12,10 +12,10 @@ lists.drop(x, [n]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
-[...entries.drop(x, 2)];
+[...lists.drop(x, 2)];
 // [ [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
 
-[...entries.drop(x, 3)];
+[...lists.drop(x, 3)];
 // [ [ 'd', 4 ], [ 'e', 5 ] ]
 ```
 

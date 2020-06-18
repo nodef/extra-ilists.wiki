@@ -13,11 +13,11 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 var y = [['b', 2], ['d', 4]];
-[...entries.difference(x, y)];
+[...lists.difference(x, y)];
 // [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
 
 var y = [['b', -2], ['d', -4]];
-[...entries.difference(x, y)];
+[...lists.difference(x, y)];
 // [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
 ```
 

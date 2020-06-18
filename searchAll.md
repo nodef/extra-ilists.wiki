@@ -12,10 +12,10 @@ lists.searchAll(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', -2]];
-[...entries.searchAll(x, v => v === 2)];
+[...lists.searchAll(x, v => v === 2)];
 // [ 'b' ]           ^
 
-[...entries.searchAll(x, v => Math.abs(v) === 2)];
+[...lists.searchAll(x, v => Math.abs(v) === 2)];
 // [ 'b', 'd' ]      ^                   ^
 ```
 

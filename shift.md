@@ -10,11 +10,11 @@ lists.shift(x);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-[...entries.shift(x)];
+[...lists.shift(x)];
 // [ [ 'b', 2 ], [ 'c', 3 ] ]
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...entries.shift(x)];
+[...lists.shift(x)];
 // [ [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ] ]
 ```
 

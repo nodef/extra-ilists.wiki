@@ -13,13 +13,13 @@ lists.isEntry(x, e, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.isEntry(x, ['c', 3]);
+lists.isEntry(x, ['c', 3]);
 // false
 
-entries.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+lists.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
+lists.isEntry(x, ['c', 3], null, v => Math.abs(v));
 // true
 ```
 

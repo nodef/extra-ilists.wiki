@@ -12,13 +12,13 @@ lists.submap(x, [n], [r]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...entries.submap(x)];
+[...lists.submap(x)];
 // [ [ 'a', 1 ], [ 'd', 4 ] ]
 
-[...entries.submap(x, 3, 0.3)];
+[...lists.submap(x, 3, 0.3)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'd', 4 ] ]
 
-[...entries.submap(x, 2, 0.3)];
+[...lists.submap(x, 2, 0.3)];
 // [ [ 'b', 2 ], [ 'd', 4 ] ]
 ```
 

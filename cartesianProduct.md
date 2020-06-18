@@ -12,7 +12,7 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
 var y = [['d', 10], ['e', 20]];
-[...entries.cartesianProduct([x, y])].map(x => [...x]);
+[...lists.cartesianProduct([x, y])].map(x => [...x]);
 // [
 //   [ [ 'a', 1 ], [ 'd', 10 ] ],
 //   [ [ 'a', 1 ], [ 'e', 20 ] ],
@@ -22,7 +22,7 @@ var y = [['d', 10], ['e', 20]];
 //   [ [ 'c', 3 ], [ 'e', 20 ] ]
 // ]
 
-[...entries.cartesianProduct([x, y], a => entries.max(a))];
+[...lists.cartesianProduct([x, y], a => lists.max(a))];
 // [
 //   [ 'd', 10 ],
 //   [ 'e', 20 ],

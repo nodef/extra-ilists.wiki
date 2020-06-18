@@ -11,10 +11,10 @@ lists.scanWhile(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
-entries.scanWhile(x, v => v % 2 !== 0);
+lists.scanWhile(x, v => v % 2 !== 0);
 // 'b'                       ^
 
-entries.scanWhile(x, v => v % 8 !== 0);
+lists.scanWhile(x, v => v % 8 !== 0);
 // undefined
 ```
 

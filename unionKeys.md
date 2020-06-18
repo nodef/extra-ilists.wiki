@@ -11,7 +11,7 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 var y = [['b', 20], ['c', 30], ['e', 50]];
-entries.unionKeys(x, y);
+lists.unionKeys(x, y);
 // Set(5) { 'a', 'b', 'c', 'd', 'e' }
 ```
 

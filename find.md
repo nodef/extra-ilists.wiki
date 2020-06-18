@@ -12,10 +12,10 @@ lists.find(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-entries.find(x, v => v % 2 === 0);
+lists.find(x, v => v % 2 === 0);
 // 2                             ^
 
-entries.find(x, v => v % 8 === 0);
+lists.find(x, v => v % 8 === 0);
 // undefined
 ```
 

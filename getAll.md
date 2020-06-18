@@ -11,10 +11,10 @@ lists.getAll(x, ks);
 const lists = require('extra-lists');
 
 var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
-entries.getAll(x, ['b', 'd']);
+lists.getAll(x, ['b', 'd']);
 // [ 4, 8 ]
 
-entries.getAll(x, ['e']);
+lists.getAll(x, ['e']);
 // [ undefined ]
 ```
 

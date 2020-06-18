@@ -10,11 +10,11 @@ lists.tail(x);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-[...entries.tail(x)];
+[...lists.tail(x)];
 // [ [ 'b', 2 ], [ 'c', 3 ] ]
 
 var x = [['a', 1]];
-[...entries.tail(x)];
+[...lists.tail(x)];
 // []
 ```
 

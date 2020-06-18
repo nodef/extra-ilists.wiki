@@ -13,13 +13,13 @@ lists.min(x, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
-entries.min(x);
+lists.min(x);
 // [ 'd', -4 ]
 
-entries.min(x, (a, b) => Math.abs(a) - Math.abs(b));
+lists.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 'a', 1 ]
 
-entries.min(x, null, v => Math.abs(v));
+lists.min(x, null, v => Math.abs(v));
 // [ 'a', 1 ]
 ```
 

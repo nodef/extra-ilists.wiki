@@ -11,11 +11,11 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 var y = [['c', 3], ['d', 4]];
-[...entries.concat(x, y)];
+[...lists.concat(x, y)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ] ]
 
 var z = [['d', 40], ['e', 50]];
-[...entries.concat(x, y, z)];
+[...lists.concat(x, y, z)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ], [ 'e', 50 ] ]
 ```
 

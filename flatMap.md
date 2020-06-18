@@ -15,10 +15,10 @@ var x = [
   ['ab', [['a', 1], ['b', 2]]],
   ['cde', [['c', 3], ['de', [['d', 4], ['e', [['e', 5]]]]]]]
 ];
-[...entries.flatMap(x)];
+[...lists.flatMap(x)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
 
-[...entries.flatMap(x, v => entries.flat(v, 1))];
+[...lists.flatMap(x, v => lists.flat(v, 1))];
 // [
 //   [ 'a', 1 ],
 //   [ 'b', 2 ],
@@ -27,7 +27,7 @@ var x = [
 //   [ 'e', [ [Array] ] ]
 // ]
 
-[...entries.flatMap(x, v => entries.flat(v))];
+[...lists.flatMap(x, v => lists.flat(v))];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
 ```
 

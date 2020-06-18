@@ -1,4 +1,4 @@
-Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest and largest lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -13,13 +13,13 @@ lists.range(x, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
-entries.range(x);
+lists.range(x);
 // [ [ 'd', -4 ], [ 'b', 2 ] ]
 
-entries.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+lists.range(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ [ 'a', 1 ], [ 'd', -4 ] ]
 
-entries.range(x, null, v => Math.abs(v));
+lists.range(x, null, v => Math.abs(v));
 // [ [ 'a', 1 ], [ 'd', -4 ] ]
 ```
 

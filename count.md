@@ -11,10 +11,10 @@ lists.count(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
-entries.count(x, v => v % 2 === 1);
+lists.count(x, v => v % 2 === 1);
 // 2
 
-entries.count(x, v => v % 2 === 0);
+lists.count(x, v => v % 2 === 0);
 // 3
 ```
 

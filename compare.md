@@ -1,8 +1,8 @@
-Compares two entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-entries.compare(x, y, [fc], [fm]);
+lists.compare(x, y, [fc], [fm]);
 // x:  entries
 // y:  another entries
 // fc: compare function (a, b)
@@ -15,21 +15,21 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
 var y = [['a', 1], ['b', 2], ['c', 3]];
-entries.compare(x, y);
+lists.compare(x, y);
 // -1
 
 var y = [['a', 1], ['b', 2]];
-entries.compare(x, y);
+lists.compare(x, y);
 // 0
 
 var y = [['a', 1], ['b', -2]];
-entries.compare(x, y);
+lists.compare(x, y);
 // 1
 
-entries.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+lists.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // 0
 
-entries.compare(x, y, null, v => Math.abs(v));
+lists.compare(x, y, null, v => Math.abs(v));
 // 0
 ```
 

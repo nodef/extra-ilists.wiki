@@ -13,10 +13,10 @@ lists.set(x, k, v);
 const lists = require('extra-lists');
 
 var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
-[...entries.set(x, 'b', 40)];
+[...lists.set(x, 'b', 40)];
 // [ [ 'a', 2 ], [ 'b', 40 ], [ 'c', 6 ], [ 'd', 8 ] ]
 
-[...entries.set(x, 'd', 80)];
+[...lists.set(x, 'd', 80)];
 // [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ], [ 'd', 80 ] ]
 ```
 

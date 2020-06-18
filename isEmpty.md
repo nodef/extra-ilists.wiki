@@ -10,11 +10,11 @@ lists.isEmpty(x);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-entries.isEmpty(x);
+lists.isEmpty(x);
 // false
 
 var x = [];
-entries.isEmpty(x);
+lists.isEmpty(x);
 // true
 ```
 

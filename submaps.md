@@ -11,11 +11,11 @@ lists.submaps(x, [n]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2]];
-[...entries.submaps(x)].map(a => [...a]);
+[...lists.submaps(x)].map(a => [...a]);
 // [ [], [ [ 'a', 1 ] ], [ [ 'b', 2 ] ], [ [ 'a', 1 ], [ 'b', 2 ] ] ]
 
 var x = [['a', 1], ['b', 2], ['c', 3]];
-[...entries.submaps(x)].map(a => [...a]);
+[...lists.submaps(x)].map(a => [...a]);
 // [
 //   [],
 //   [ [ 'a', 1 ] ],

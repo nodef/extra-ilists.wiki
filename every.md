@@ -11,10 +11,10 @@ lists.every(x, ft);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
-entries.every(x, v => v > 0);
+lists.every(x, v => v > 0);
 // false
 
-entries.every(x, v => v > -10);
+lists.every(x, v => v > -10);
 // true
 ```
 

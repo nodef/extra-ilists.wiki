@@ -13,13 +13,13 @@ lists.isValue(x, v, [fc], [fm]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.isValue(x, 3);
+lists.isValue(x, 3);
 // false
 
-entries.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+lists.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.isValue(x, 3, null, v => Math.abs(v));
+lists.isValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 

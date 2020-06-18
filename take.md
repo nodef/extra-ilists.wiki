@@ -12,10 +12,10 @@ lists.take(x, [n]);
 const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...entries.take(x, 2)];
+[...lists.take(x, 2)];
 // [ [ 'a', 1 ], [ 'b', 2 ] ]
 
-[...entries.take(x, 3)];
+[...lists.take(x, 3)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 

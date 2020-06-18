@@ -14,17 +14,17 @@ const lists = require('extra-lists');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 var y = [['b', 2], ['d', 4]];
-entries.isSubmap(x, y);
+lists.isSubmap(x, y);
 // true
 
 var y = [['b', -2], ['d', -4]];
-entries.isSubmap(x, y);
+lists.isSubmap(x, y);
 // false
 
-entries.isSubmap(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+lists.isSubmap(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.isSubmap(x, y, null, v => Math.abs(v));
+lists.isSubmap(x, y, null, v => Math.abs(v));
 // true
 ```
 
