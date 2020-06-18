@@ -47,3 +47,4 @@ lists.flatMap(x, v => lists.flat(v)).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-lists/flat-map.min
 [:ledger:]: https://unpkg.com/@extra-lists/flat-map/
+[:vhs:]: https://asciinema.org/a/340759

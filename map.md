@@ -33,3 +33,4 @@ lists.map(x, v => v * 2);
 [:package:]: https://www.npmjs.com/package/@extra-lists/map
 [:moon:]: https://www.npmjs.com/package/@extra-lists/map.min
 [:ledger:]: https://unpkg.com/@extra-lists/map/
+[:vhs:]: https://asciinema.org/a/340779

@@ -49,3 +49,4 @@ var y = [['d', 'e'], [10, 20]];
 [:package:]: https://www.npmjs.com/package/@extra-lists/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-lists/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-lists/cartesian-product/
+[:vhs:]: https://asciinema.org/a/340744

@@ -31,3 +31,4 @@ lists.set(x, 'd', 80);
 [:package:]: https://www.npmjs.com/package/@extra-lists/set
 [:moon:]: https://www.npmjs.com/package/@extra-lists/set.min
 [:ledger:]: https://unpkg.com/@extra-lists/set/
+[:vhs:]: https://asciinema.org/a/340796

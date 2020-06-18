@@ -37,3 +37,4 @@ var x = [['a', 'b', 'c', 'd', 'e'], [1, -2, 3, 2, 5]];
 [:package:]: https://www.npmjs.com/package/@extra-lists/search-value-all
 [:moon:]: https://www.npmjs.com/package/@extra-lists/search-value-all.min
 [:ledger:]: https://unpkg.com/@extra-lists/search-value-all/
+[:vhs:]: https://asciinema.org/a/340795

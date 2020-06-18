@@ -34,3 +34,4 @@ lists.range(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/range
 [:moon:]: https://www.npmjs.com/package/@extra-lists/range.min
 [:ledger:]: https://unpkg.com/@extra-lists/range/
+[:vhs:]: https://asciinema.org/a/340784

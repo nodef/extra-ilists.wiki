@@ -33,3 +33,4 @@ lists.search(x, v => v === 4);
 [:package:]: https://www.npmjs.com/package/@extra-lists/search
 [:moon:]: https://www.npmjs.com/package/@extra-lists/search.min
 [:ledger:]: https://unpkg.com/@extra-lists/search/
+[:vhs:]: https://asciinema.org/a/340791

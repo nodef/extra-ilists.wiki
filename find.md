@@ -33,3 +33,4 @@ lists.find(x, v => v % 8 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/find
 [:moon:]: https://www.npmjs.com/package/@extra-lists/find.min
 [:ledger:]: https://unpkg.com/@extra-lists/find/
+[:vhs:]: https://asciinema.org/a/340756

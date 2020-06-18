@@ -3,8 +3,8 @@ Compares two lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 lists.compare(x, y, [fc], [fm]);
-// x:  entries
-// y:  another entries
+// x:  lists
+// y:  another lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 // --> x=y: 0, otherwise: -ve/+ve
@@ -45,3 +45,4 @@ lists.compare(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/compare
 [:moon:]: https://www.npmjs.com/package/@extra-lists/compare.min
 [:ledger:]: https://unpkg.com/@extra-lists/compare/
+[:vhs:]: https://asciinema.org/a/340746

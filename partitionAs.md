@@ -37,3 +37,4 @@ lists.partitionAs(x, v => v % 3);
 [:package:]: https://www.npmjs.com/package/@extra-lists/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-lists/partition-as.min
 [:ledger:]: https://unpkg.com/@extra-lists/partition-as/
+[:vhs:]: https://asciinema.org/a/340783

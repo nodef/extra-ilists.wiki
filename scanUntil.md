@@ -30,3 +30,4 @@ lists.scanUntil(x, v => v % 8 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-lists/scan-until.min
 [:ledger:]: https://unpkg.com/@extra-lists/scan-until/
+[:vhs:]: https://asciinema.org/a/340789

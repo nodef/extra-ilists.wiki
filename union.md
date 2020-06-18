@@ -38,3 +38,4 @@ lists.union(x, y, (a, b) => b).map(v => [...v]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/union
 [:moon:]: https://www.npmjs.com/package/@extra-lists/union.min
 [:ledger:]: https://unpkg.com/@extra-lists/union/
+[:vhs:]: https://asciinema.org/a/340806

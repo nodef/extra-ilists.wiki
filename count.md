@@ -31,3 +31,4 @@ lists.count(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/count
 [:moon:]: https://www.npmjs.com/package/@extra-lists/count.min
 [:ledger:]: https://unpkg.com/@extra-lists/count/
+[:vhs:]: https://asciinema.org/a/340748

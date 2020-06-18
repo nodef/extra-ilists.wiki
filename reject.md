@@ -45,3 +45,4 @@ lists.reject(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/reject
 [:moon:]: https://www.npmjs.com/package/@extra-lists/reject.min
 [:ledger:]: https://unpkg.com/@extra-lists/reject/
+[:vhs:]: https://asciinema.org/a/340786

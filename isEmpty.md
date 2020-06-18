@@ -31,3 +31,4 @@ lists.isEmpty(x);
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-empty/
+[:vhs:]: https://asciinema.org/a/340768

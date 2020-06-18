@@ -27,3 +27,4 @@ lists.is(1);
 [:package:]: https://www.npmjs.com/package/@extra-lists/is
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is.min
 [:ledger:]: https://unpkg.com/@extra-lists/is/
+[:vhs:]: https://asciinema.org/a/340765

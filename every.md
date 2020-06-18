@@ -31,3 +31,4 @@ lists.every(x, v => v > -10);
 [:package:]: https://www.npmjs.com/package/@extra-lists/every
 [:moon:]: https://www.npmjs.com/package/@extra-lists/every.min
 [:ledger:]: https://unpkg.com/@extra-lists/every/
+[:vhs:]: https://asciinema.org/a/340753

@@ -30,3 +30,4 @@ lists.isKey(x, 'c');
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-key
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-key.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-key/
+[:vhs:]: https://asciinema.org/a/340772

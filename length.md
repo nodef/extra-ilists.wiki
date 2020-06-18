@@ -25,3 +25,4 @@ lists.length(x);
 [:package:]: https://www.npmjs.com/package/@extra-lists/length
 [:moon:]: https://www.npmjs.com/package/@extra-lists/length.min
 [:ledger:]: https://unpkg.com/@extra-lists/length/
+[:vhs:]: https://asciinema.org/a/340778

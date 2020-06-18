@@ -36,3 +36,4 @@ lists.reduce(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-lists/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-lists/reduce.min
 [:ledger:]: https://unpkg.com/@extra-lists/reduce/
+[:vhs:]: https://asciinema.org/a/340785

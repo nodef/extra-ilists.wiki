@@ -36,3 +36,4 @@ lists.submap(x, 2, 0.3).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/submap
 [:moon:]: https://www.npmjs.com/package/@extra-lists/submap.min
 [:ledger:]: https://unpkg.com/@extra-lists/submap/
+[:vhs:]: https://asciinema.org/a/340800

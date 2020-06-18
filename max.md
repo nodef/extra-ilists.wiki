@@ -35,3 +35,4 @@ lists.max(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/max
 [:moon:]: https://www.npmjs.com/package/@extra-lists/max.min
 [:ledger:]: https://unpkg.com/@extra-lists/max/
+[:vhs:]: https://asciinema.org/a/340780

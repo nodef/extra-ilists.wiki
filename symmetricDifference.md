@@ -39,3 +39,4 @@ lists.symmetricDifference(x, y).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-lists/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-lists/symmetric-difference/
+[:vhs:]: https://asciinema.org/a/340803

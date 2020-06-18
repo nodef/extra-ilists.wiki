@@ -33,3 +33,4 @@ var x = [['a', 'b', 'c', 'd'], [1, 2, 3,  4]];
 [:package:]: https://www.npmjs.com/package/@extra-lists/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-lists/find-all.min
 [:ledger:]: https://unpkg.com/@extra-lists/find-all/
+[:vhs:]: https://asciinema.org/a/340757

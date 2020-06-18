@@ -48,3 +48,4 @@ lists.flat(x, 2).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/flat
 [:moon:]: https://www.npmjs.com/package/@extra-lists/flat.min
 [:ledger:]: https://unpkg.com/@extra-lists/flat/
+[:vhs:]: https://asciinema.org/a/340758

@@ -25,3 +25,4 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 [:package:]: https://www.npmjs.com/package/@extra-lists/values
 [:moon:]: https://www.npmjs.com/package/@extra-lists/values.min
 [:ledger:]: https://unpkg.com/@extra-lists/values/
+[:vhs:]: https://asciinema.org/a/340809

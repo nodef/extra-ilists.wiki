@@ -40,3 +40,4 @@ lists.isEqual(x, y, null, v => v % 10);
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-equal/
+[:vhs:]: https://asciinema.org/a/340771

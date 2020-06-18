@@ -38,3 +38,4 @@ lists.intersection(x, y, (a, b) => b).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-lists/intersection.min
 [:ledger:]: https://unpkg.com/@extra-lists/intersection/
+[:vhs:]: https://asciinema.org/a/340764

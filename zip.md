@@ -45,3 +45,4 @@ lists.zip([x, y], null, array.every, 0).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/zip
 [:moon:]: https://www.npmjs.com/package/@extra-lists/zip.min
 [:ledger:]: https://unpkg.com/@extra-lists/zip/
+[:vhs:]: https://asciinema.org/a/340810

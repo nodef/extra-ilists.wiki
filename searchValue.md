@@ -37,3 +37,4 @@ lists.searchValue(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/search-value
 [:moon:]: https://www.npmjs.com/package/@extra-lists/search-value.min
 [:ledger:]: https://unpkg.com/@extra-lists/search-value/
+[:vhs:]: https://asciinema.org/a/340794

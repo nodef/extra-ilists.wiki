@@ -30,3 +30,4 @@ lists.partition(x, v => v % 2 == 1).map(x => [...x]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/partition
 [:moon:]: https://www.npmjs.com/package/@extra-lists/partition.min
 [:ledger:]: https://unpkg.com/@extra-lists/partition/
+[:vhs:]: https://asciinema.org/a/340782

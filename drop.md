@@ -30,3 +30,4 @@ lists.drop(x, 3).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/drop
 [:moon:]: https://www.npmjs.com/package/@extra-lists/drop.min
 [:ledger:]: https://unpkg.com/@extra-lists/drop/
+[:vhs:]: https://asciinema.org/a/340751

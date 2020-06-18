@@ -28,3 +28,4 @@ lists.entry(x, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-lists/entry
 [:moon:]: https://www.npmjs.com/package/@extra-lists/entry.min
 [:ledger:]: https://unpkg.com/@extra-lists/entry/
+[:vhs:]: https://asciinema.org/a/340752

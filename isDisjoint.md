@@ -34,3 +34,4 @@ lists.isDisjoint(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-disjoint.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-disjoint/
+[:vhs:]: https://asciinema.org/a/340766

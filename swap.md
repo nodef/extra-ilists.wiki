@@ -29,3 +29,4 @@ lists.swap(x, 'a', 'd').map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/swap
 [:moon:]: https://www.npmjs.com/package/@extra-lists/swap.min
 [:ledger:]: https://unpkg.com/@extra-lists/swap/
+[:vhs:]: https://asciinema.org/a/340802

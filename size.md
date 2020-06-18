@@ -25,3 +25,4 @@ lists.size(x);
 [:package:]: https://www.npmjs.com/package/@extra-lists/size
 [:moon:]: https://www.npmjs.com/package/@extra-lists/size.min
 [:ledger:]: https://unpkg.com/@extra-lists/size/
+[:vhs:]: https://asciinema.org/a/340798

@@ -32,3 +32,4 @@ lists.countAs(x, v => v % 2);
 [:package:]: https://www.npmjs.com/package/@extra-lists/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-lists/count-as.min
 [:ledger:]: https://unpkg.com/@extra-lists/count-as/
+[:vhs:]: https://asciinema.org/a/340749

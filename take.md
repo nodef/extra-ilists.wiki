@@ -31,3 +31,4 @@ lists.take(x, 3).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/take
 [:moon:]: https://www.npmjs.com/package/@extra-lists/take.min
 [:ledger:]: https://unpkg.com/@extra-lists/take/
+[:vhs:]: https://asciinema.org/a/340805

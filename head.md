@@ -31,3 +31,4 @@ lists.head(x, ['', -1]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/head
 [:moon:]: https://www.npmjs.com/package/@extra-lists/head.min
 [:ledger:]: https://unpkg.com/@extra-lists/head/
+[:vhs:]: https://asciinema.org/a/340763

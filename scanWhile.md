@@ -30,3 +30,4 @@ lists.scanWhile(x, v => v % 8 !== 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-lists/scan-while.min
 [:ledger:]: https://unpkg.com/@extra-lists/scan-while/
+[:vhs:]: https://asciinema.org/a/340790

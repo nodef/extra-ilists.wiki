@@ -29,3 +29,4 @@ lists.tail(x).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/tail
 [:moon:]: https://www.npmjs.com/package/@extra-lists/tail.min
 [:ledger:]: https://unpkg.com/@extra-lists/tail/
+[:vhs:]: https://asciinema.org/a/340804

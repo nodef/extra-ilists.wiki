@@ -30,3 +30,4 @@ lists.remove(x, 'd');
 [:package:]: https://www.npmjs.com/package/@extra-lists/remove
 [:moon:]: https://www.npmjs.com/package/@extra-lists/remove.min
 [:ledger:]: https://unpkg.com/@extra-lists/remove/
+[:vhs:]: https://asciinema.org/a/340788

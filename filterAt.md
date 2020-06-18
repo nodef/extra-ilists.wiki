@@ -45,3 +45,4 @@ lists.filterAt(x, ['b', 'd']);
 [:package:]: https://www.npmjs.com/package/@extra-lists/filter-at
 [:moon:]: https://www.npmjs.com/package/@extra-lists/filter-at.min
 [:ledger:]: https://unpkg.com/@extra-lists/filter-at/
+[:vhs:]: https://asciinema.org/a/340755

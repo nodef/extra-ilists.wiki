@@ -45,3 +45,4 @@ lists.filter(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/filter
 [:moon:]: https://www.npmjs.com/package/@extra-lists/filter.min
 [:ledger:]: https://unpkg.com/@extra-lists/filter/
+[:vhs:]: https://asciinema.org/a/340754

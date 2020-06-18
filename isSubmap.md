@@ -40,3 +40,4 @@ lists.isSubmap(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-submap
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-submap.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-submap/
+[:vhs:]: https://asciinema.org/a/340773

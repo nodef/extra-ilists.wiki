@@ -35,3 +35,4 @@ lists.isValue(x, 3, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-value.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-value/
+[:vhs:]: https://asciinema.org/a/340774

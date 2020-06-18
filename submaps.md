@@ -44,3 +44,4 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 [:package:]: https://www.npmjs.com/package/@extra-lists/submaps
 [:moon:]: https://www.npmjs.com/package/@extra-lists/submaps.min
 [:ledger:]: https://unpkg.com/@extra-lists/submaps/
+[:vhs:]: https://asciinema.org/a/340801

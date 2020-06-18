@@ -39,3 +39,4 @@ lists.difference(x, y).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/difference
 [:moon:]: https://www.npmjs.com/package/@extra-lists/difference.min
 [:ledger:]: https://unpkg.com/@extra-lists/difference/
+[:vhs:]: https://asciinema.org/a/340750

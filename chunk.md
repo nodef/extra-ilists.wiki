@@ -55,3 +55,4 @@ lists.chunk(x, 4, 3);
 [:package:]: https://www.npmjs.com/package/@extra-lists/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-lists/chunk.min
 [:ledger:]: https://unpkg.com/@extra-lists/chunk/
+[:vhs:]: https://asciinema.org/a/340745

@@ -30,3 +30,4 @@ lists.some(x, v => v < 0);
 [:package:]: https://www.npmjs.com/package/@extra-lists/some
 [:moon:]: https://www.npmjs.com/package/@extra-lists/some.min
 [:ledger:]: https://unpkg.com/@extra-lists/some/
+[:vhs:]: https://asciinema.org/a/340799

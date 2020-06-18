@@ -29,3 +29,4 @@ lists.key(x, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-lists/key
 [:moon:]: https://www.npmjs.com/package/@extra-lists/key.min
 [:ledger:]: https://unpkg.com/@extra-lists/key/
+[:vhs:]: https://asciinema.org/a/340776

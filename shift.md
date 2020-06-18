@@ -27,3 +27,4 @@ lists.shift(x).map(c => [...c]);
 [:package:]: https://www.npmjs.com/package/@extra-lists/shift
 [:moon:]: https://www.npmjs.com/package/@extra-lists/shift.min
 [:ledger:]: https://unpkg.com/@extra-lists/shift/
+[:vhs:]: https://asciinema.org/a/340797

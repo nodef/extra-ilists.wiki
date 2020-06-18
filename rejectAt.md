@@ -45,3 +45,4 @@ lists.rejectAt(x, ['b', 'd']);
 [:package:]: https://www.npmjs.com/package/@extra-lists/reject-at
 [:moon:]: https://www.npmjs.com/package/@extra-lists/reject-at.min
 [:ledger:]: https://unpkg.com/@extra-lists/reject-at/
+[:vhs:]: https://asciinema.org/a/340787

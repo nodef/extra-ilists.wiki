@@ -29,3 +29,4 @@ lists.value(x, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-lists/value
 [:moon:]: https://www.npmjs.com/package/@extra-lists/value.min
 [:ledger:]: https://unpkg.com/@extra-lists/value/
+[:vhs:]: https://asciinema.org/a/340808

@@ -31,3 +31,4 @@ lists.get(x, 'd');
 [:package:]: https://www.npmjs.com/package/@extra-lists/get
 [:moon:]: https://www.npmjs.com/package/@extra-lists/get.min
 [:ledger:]: https://unpkg.com/@extra-lists/get/
+[:vhs:]: https://asciinema.org/a/340761

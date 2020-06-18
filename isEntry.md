@@ -34,3 +34,4 @@ lists.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-lists/is-entry
 [:moon:]: https://www.npmjs.com/package/@extra-lists/is-entry.min
 [:ledger:]: https://unpkg.com/@extra-lists/is-entry/
+[:vhs:]: https://asciinema.org/a/340770
