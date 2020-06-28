@@ -1,5 +1,5 @@
 Checks if lists has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subset], [subsets], [isSubset].
+> Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
 lists.isSubset(x, y, [fc], [fm]);

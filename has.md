@@ -1,5 +1,5 @@
 Checks if lists has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [key], [keys], [isKey].
+> Similar: [key], [keys], [has].
 
 ```javascript
 lists.isKey(x, k);

@@ -1,5 +1,5 @@
 Checks if map has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [entry], [isEntry].
+> Similar: [entry], [hasEntry].
 
 ```javascript
 lists.isEntry(x, e, [fc], [fm]);

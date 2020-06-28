@@ -1,5 +1,5 @@
 Checks if lists has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [hasValue].
 
 ```javascript
 lists.isValue(x, v, [fc], [fm]);
