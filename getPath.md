@@ -1,4 +1,6 @@
 Gets value at path in nested lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [get], [getAll], [getPath].<br>
+> Similar: [hasPath], [getPath].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript

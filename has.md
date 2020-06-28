@@ -1,4 +1,5 @@
 Checks if lists has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [key], [keys], [has].
 
 ```javascript
