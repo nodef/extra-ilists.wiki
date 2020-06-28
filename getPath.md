@@ -1,10 +1,10 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in nested lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-lists.get(x, k);
-// x: lists
-// k: key
+lists.getPath(x, p);
+// x: nested lists
+// p: path
 ```
 
 ```javascript
@@ -28,3 +28,11 @@ lists.getPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[get]: https://github.com/nodef/extra-lists/wiki/get
+[set]: https://github.com/nodef/extra-lists/wiki/set
+[remove]: https://github.com/nodef/extra-lists/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-lists/get-path
+[:vhs:]: https://asciinema.org/a/343728
+[:package:]: https://www.npmjs.com/package/@extra-lists/get-path
+[:moon:]: https://www.npmjs.com/package/@extra-lists/get-path.min
+[:ledger:]: https://unpkg.com/@extra-lists/get-path/

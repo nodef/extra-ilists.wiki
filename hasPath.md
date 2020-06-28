@@ -1,10 +1,9 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [get], [set], [remove].
+Checks if nested lists has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-lists.get(x, k);
-// x: lists
-// k: key
+lists.hasPath(x, p);
+// x: nested lists
+// p: path
 ```
 
 ```javascript
@@ -28,3 +27,8 @@ lists.hasPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[:running:]: https://npm.runkit.com/@extra-lists/has-path
+[:vhs:]: https://asciinema.org/a/343729
+[:package:]: https://www.npmjs.com/package/@extra-lists/has-path
+[:moon:]: https://www.npmjs.com/package/@extra-lists/has-path.min
+[:ledger:]: https://unpkg.com/@extra-lists/has-path/
