@@ -33,3 +33,5 @@ lists.getAll(x, ['e']);
 [:moon:]: https://www.npmjs.com/package/@extra-lists/get-all.min
 [:ledger:]: https://unpkg.com/@extra-lists/get-all/
 [:vhs:]: https://asciinema.org/a/340762
+[getAll]: https://github.com/nodef/extra-lists/wiki/getAll
+[getPath]: https://github.com/nodef/extra-lists/wiki/getPath

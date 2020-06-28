@@ -34,3 +34,9 @@ lists.hasPath(y, ['x', 'b', 'c']);
 [:package:]: https://www.npmjs.com/package/@extra-lists/has-path
 [:moon:]: https://www.npmjs.com/package/@extra-lists/has-path.min
 [:ledger:]: https://unpkg.com/@extra-lists/has-path/
+[has]: https://github.com/nodef/extra-lists/wiki/has
+[hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-lists/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-lists/wiki/getPath

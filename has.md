@@ -3,7 +3,7 @@ Checks if lists has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [has].
 
 ```javascript
-lists.isKey(x, k);
+lists.has(x, k);
 // x: lists
 // k: key?
 ```
@@ -24,3 +24,15 @@ lists.has(x, 'c');
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[has]: https://github.com/nodef/extra-lists/wiki/has
+[hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-lists/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
+[key]: https://github.com/nodef/extra-lists/wiki/key
+[keys]: https://github.com/nodef/extra-lists/wiki/keys
+[:running:]: https://npm.runkit.com/@extra-lists/has
+[:vhs:]: https://asciinema.org/a/343731
+[:package:]: https://www.npmjs.com/package/@extra-lists/has
+[:moon:]: https://www.npmjs.com/package/@extra-lists/has.min
+[:ledger:]: https://unpkg.com/@extra-lists/has/

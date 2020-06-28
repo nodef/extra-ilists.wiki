@@ -38,3 +38,6 @@ lists.getPath(y, ['x', 'b', 'c']);
 [:package:]: https://www.npmjs.com/package/@extra-lists/get-path
 [:moon:]: https://www.npmjs.com/package/@extra-lists/get-path.min
 [:ledger:]: https://unpkg.com/@extra-lists/get-path/
+[getAll]: https://github.com/nodef/extra-lists/wiki/getAll
+[getPath]: https://github.com/nodef/extra-lists/wiki/getPath
+[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath

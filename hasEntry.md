@@ -3,7 +3,7 @@ Checks if map has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [entries], [hasEntry].
 
 ```javascript
-lists.isEntry(x, e, [fc], [fm]);
+lists.hasEntry(x, e, [fc], [fm]);
 // x:  a map
 // e:  entry?
 // fc: compare function (a, b)
@@ -29,3 +29,15 @@ lists.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[has]: https://github.com/nodef/extra-lists/wiki/has
+[hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-lists/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
+[entry]: https://github.com/nodef/extra-lists/wiki/entry
+[entries]: https://github.com/nodef/extra-lists/wiki/entries
+[:running:]: https://npm.runkit.com/@extra-lists/has-entry
+[:vhs:]: https://asciinema.org/a/343732
+[:package:]: https://www.npmjs.com/package/@extra-lists/has-entry
+[:moon:]: https://www.npmjs.com/package/@extra-lists/has-entry.min
+[:ledger:]: https://unpkg.com/@extra-lists/has-entry/

@@ -3,7 +3,7 @@ Checks if lists has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [hasValue].
 
 ```javascript
-lists.isValue(x, v, [fc], [fm]);
+lists.hasValue(x, v, [fc], [fm]);
 // x:  lists
 // v:  value?
 // fc: compare function (a, b)
@@ -29,3 +29,15 @@ lists.hasValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[has]: https://github.com/nodef/extra-lists/wiki/has
+[hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-lists/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
+[value]: https://github.com/nodef/extra-lists/wiki/value
+[values]: https://github.com/nodef/extra-lists/wiki/values
+[:running:]: https://npm.runkit.com/@extra-lists/has-value
+[:vhs:]: https://asciinema.org/a/343735
+[:package:]: https://www.npmjs.com/package/@extra-lists/has-value
+[:moon:]: https://www.npmjs.com/package/@extra-lists/has-value.min
+[:ledger:]: https://unpkg.com/@extra-lists/has-value/

@@ -3,7 +3,7 @@ Checks if lists has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
-lists.isSubset(x, y, [fc], [fm]);
+lists.hasSubset(x, y, [fc], [fm]);
 // x:  lists
 // y:  subset?
 // fc: compare function (a, b)
@@ -34,3 +34,15 @@ lists.hasSubset(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
+[has]: https://github.com/nodef/extra-lists/wiki/has
+[hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-lists/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
+[subset]: https://github.com/nodef/extra-lists/wiki/subset
+[subsets]: https://github.com/nodef/extra-lists/wiki/subsets
+[:running:]: https://npm.runkit.com/@extra-lists/has-subset
+[:vhs:]: https://asciinema.org/a/343734
+[:package:]: https://www.npmjs.com/package/@extra-lists/has-subset
+[:moon:]: https://www.npmjs.com/package/@extra-lists/has-subset.min
+[:ledger:]: https://unpkg.com/@extra-lists/has-subset/
