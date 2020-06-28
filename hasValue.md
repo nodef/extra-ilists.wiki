@@ -28,11 +28,3 @@ lists.hasValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[value]: https://github.com/nodef/extra-lists/wiki/value
-[values]: https://github.com/nodef/extra-lists/wiki/values
-[isValue]: https://github.com/nodef/extra-lists/wiki/isValue
-[:running:]: https://npm.runkit.com/@extra-lists/is-value
-[:package:]: https://www.npmjs.com/package/@extra-lists/is-value
-[:moon:]: https://www.npmjs.com/package/@extra-lists/is-value.min
-[:ledger:]: https://unpkg.com/@extra-lists/is-value/
-[:vhs:]: https://asciinema.org/a/340774

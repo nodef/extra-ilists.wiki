@@ -23,11 +23,3 @@ lists.has(x, 'c');
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[key]: https://github.com/nodef/extra-lists/wiki/key
-[keys]: https://github.com/nodef/extra-lists/wiki/keys
-[isKey]: https://github.com/nodef/extra-lists/wiki/isKey
-[:running:]: https://npm.runkit.com/@extra-lists/is-key
-[:package:]: https://www.npmjs.com/package/@extra-lists/is-key
-[:moon:]: https://www.npmjs.com/package/@extra-lists/is-key.min
-[:ledger:]: https://unpkg.com/@extra-lists/is-key/
-[:vhs:]: https://asciinema.org/a/340772

@@ -33,11 +33,3 @@ lists.hasSubset(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[:running:]: https://npm.runkit.com/@extra-lists/is-subset
-[:vhs:]: https://asciinema.org/a/341138
-[:package:]: https://www.npmjs.com/package/@extra-lists/is-subset
-[:moon:]: https://www.npmjs.com/package/@extra-lists/is-subset.min
-[:ledger:]: https://unpkg.com/@extra-lists/is-subset/
-[subset]: https://github.com/nodef/extra-lists/wiki/subset
-[subsets]: https://github.com/nodef/extra-lists/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-lists/wiki/isSubset
