@@ -14,17 +14,17 @@ const lists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
 var y = [['b', 'd'], [2, 4]];
-lists.isSubset(x, y);
+lists.hasSubset(x, y);
 // true
 
 var y = [['b', 'd'], [-2, -4]];
-lists.isSubset(x, y);
+lists.hasSubset(x, y);
 // false
 
-lists.isSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+lists.hasSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-lists.isSubset(x, y, null, v => Math.abs(v));
+lists.hasSubset(x, y, null, v => Math.abs(v));
 // true
 ```
 
