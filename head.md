@@ -2,6 +2,8 @@ Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail].
 
+<br>
+
 ```javascript
 lists.head(x, [ed]);
 // x:  lists
@@ -20,7 +22,11 @@ lists.head(x, ['', -1]);
 // [ '', -1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.head: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:head)
 - [_.head: lodash](https://lodash.com/docs/4.17.15#head)

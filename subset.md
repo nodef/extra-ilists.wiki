@@ -2,6 +2,8 @@ Picks an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [subset], [subsets], [isSubset].
 
+<br>
+
 ```javascript
 lists.subset(x, [n], [r]);
 // x: lists
@@ -23,7 +25,11 @@ lists.subset(x, 2, 0.3).map(c => [...c]);
 // [ [ 'b', 'd' ], [ 2, 4 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
 - [shuffle-seed: @webcaetano](https://www.npmjs.com/package/shuffle-seed)

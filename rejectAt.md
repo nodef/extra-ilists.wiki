@@ -2,6 +2,8 @@ Gets lists without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 lists.rejectAt(x, ks);
 // x:  lists
@@ -19,7 +21,11 @@ lists.rejectAt(x, ['b', 'd']);
 // [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)

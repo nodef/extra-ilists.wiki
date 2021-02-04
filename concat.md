@@ -1,5 +1,7 @@
 Appends entries from all lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 lists.concat(...xs);
 // xs: n lists
@@ -17,7 +19,11 @@ var z = [['d', 'e'], [40, 50]];
 // [ [ 'a', 'b', 'c', 'd', 'd', 'e' ], [ 1, 2, 3, 4, 40, 50 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)

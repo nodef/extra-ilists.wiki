@@ -2,6 +2,8 @@ Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [entry], [isEntry].
 
+<br>
+
 ```javascript
 lists.entry(x, [r]);
 // x: lists
@@ -19,7 +21,11 @@ lists.entry(x, 0.5);
 // [ 'b', 2 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 

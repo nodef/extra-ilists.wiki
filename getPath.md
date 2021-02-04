@@ -4,6 +4,8 @@ Gets value at path in nested lists. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [hasPath], [getPath].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 lists.getPath(x, p);
 // x: nested lists
@@ -25,7 +27,11 @@ lists.getPath(y, ['x', 'b', 'c']);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

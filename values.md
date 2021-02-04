@@ -2,6 +2,8 @@ Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [value], [values], [isValue].
 
+<br>
+
 ```javascript
 lists.values(x);
 // x: lists
@@ -15,7 +17,11 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 // [ 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 

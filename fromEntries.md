@@ -1,5 +1,7 @@
 Creates lists from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 lists.fromEntries(es);
 // es: entries
@@ -13,7 +15,11 @@ lists.fromEntries(es).map(c => [...c]);
 // [ [ 'a', 'b', 'c' ], [ 1, 2, 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 

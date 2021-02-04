@@ -2,6 +2,8 @@ Flattens nested lists to given depth. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 lists.flat(x, [n], [fm], [ft]);
 // x:  nested lists
@@ -35,7 +37,11 @@ lists.flat(x, 2).map(c => [...c]);
 // [ [ 'a', 'b', 'c', 'd', 'e' ], [ 1, 2, 3, 3, [ [Array], [Array] ] ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

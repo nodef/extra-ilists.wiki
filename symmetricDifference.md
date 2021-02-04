@@ -2,6 +2,8 @@ Gives entries not present in both lists. [:running:] [:vhs:] [:package:] [:moon:
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 lists.symmetricDifference(x, y);
 // x: lists
@@ -21,7 +23,11 @@ lists.symmetricDifference(x, y).map(c => [...c]);
 // [ [ 'a', 'b', 'c', 'e', 'f' ], [ 1, 2, 3, 50, 60 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)

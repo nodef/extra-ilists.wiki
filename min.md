@@ -2,6 +2,8 @@ Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [min], [max], [range].
 
+<br>
+
 ```javascript
 lists.min(x, [fc], [fm]);
 // x:  lists
@@ -24,7 +26,11 @@ lists.min(x, null, v => Math.abs(v));
 // [ 'a', 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)

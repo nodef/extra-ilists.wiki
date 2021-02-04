@@ -2,6 +2,8 @@ Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [subset], [subsets], [isSubset].
 
+<br>
+
 ```javascript
 lists.subsets(x, [n]);
 // x: lists
@@ -34,7 +36,11 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 

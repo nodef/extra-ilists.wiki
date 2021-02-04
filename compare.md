@@ -2,6 +2,8 @@ Compares two lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [compare], [isEqual].
 
+<br>
+
 ```javascript
 lists.compare(x, y, [fc], [fm]);
 // x:  lists
@@ -34,7 +36,11 @@ lists.compare(x, y, null, v => Math.abs(v));
 // 0
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [String.prototype.localeCompare: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)

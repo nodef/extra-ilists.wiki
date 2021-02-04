@@ -2,6 +2,8 @@ Gives entries present in both lists. [:running:] [:vhs:] [:package:] [:moon:] [:
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 lists.intersection(x, y, [fc]);
 // x:  lists
@@ -21,7 +23,11 @@ lists.intersection(x, y, (a, b) => b).map(c => [...c]);
 // [ [ 'b', 'c' ], [ 20, 30 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)

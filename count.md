@@ -2,6 +2,8 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 > Alternatives: [count], [countAs].
 
+<br>
+
 ```javascript
 lists.count(x, ft);
 // x:  lists
@@ -19,7 +21,11 @@ lists.count(x, v => v % 2 === 0);
 // 3
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.count: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)

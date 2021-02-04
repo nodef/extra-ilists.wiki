@@ -3,6 +3,8 @@ Checks if nested lists has a path. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 
+<br>
+
 ```javascript
 lists.hasPath(x, p);
 // x: nested lists
@@ -24,7 +26,11 @@ lists.hasPath(y, ['x', 'b', 'c']);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

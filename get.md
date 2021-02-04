@@ -3,6 +3,8 @@ Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 lists.get(x, k);
 // x: lists
@@ -20,7 +22,11 @@ lists.get(x, 'd');
 // 8
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

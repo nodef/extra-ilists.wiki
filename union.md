@@ -2,6 +2,8 @@ Gives lists present in any lists. [:running:] [:vhs:] [:package:] [:moon:] [:led
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 lists.union(x, y, [fc]);
 // x:  lists
@@ -21,7 +23,11 @@ lists.union(x, y, (a, b) => b).map(v => [...v]);
 // [ [ 'a', 'b', 'c', 'd' ], [ 1, 20, 30, 40 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

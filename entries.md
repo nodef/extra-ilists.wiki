@@ -2,6 +2,8 @@ Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [keys], [values], [entries].
 
+<br>
+
 ```javascript
 lists.entries(x);
 // x: lists
@@ -15,7 +17,11 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 

@@ -2,6 +2,8 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 
 > Alternatives: [partition], [partitionAs].
 
+<br>
+
 ```javascript
 lists.partition(x, ft);
 // x:  lists
@@ -21,7 +23,11 @@ lists.partition(x, v => v % 2 == 1).map(x => [...x]);
 // [ [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ], [ [ 'b', 'd' ], [ 2, 4 ] ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 

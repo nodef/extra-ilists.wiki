@@ -1,5 +1,7 @@
 Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 lists.shift(x);
 // x: lists
@@ -17,7 +19,11 @@ lists.shift(x).map(c => [...c]);
 // [ [ 'b', 'c', 'd' ], [ 2, 3, 4 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

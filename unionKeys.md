@@ -2,6 +2,8 @@ Gives keys present in any lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 
 > Similar: [unionKeys], [intersectionKeys].
 
+<br>
+
 ```javascript
 lists.unionKeys(...xs);
 // xs: n lists
@@ -16,7 +18,11 @@ lists.unionKeys(x, y);
 // Set(5) { 'a', 'b', 'c', 'd', 'e' }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

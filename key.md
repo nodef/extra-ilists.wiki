@@ -2,6 +2,8 @@ Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [key], [keys], [isKey].
 
+<br>
+
 ```javascript
 lists.key(x, [r]);
 // x: lists
@@ -19,7 +21,11 @@ lists.key(x, 0.5);
 // 'b'
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 

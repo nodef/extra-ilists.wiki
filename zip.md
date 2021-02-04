@@ -2,6 +2,8 @@ Combines matching entries from all lists. [:running:] [:vhs:] [:package:] [:moon
 
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
 lists.zip(xs, [fm], [ft], [vd]);
 // xs: n lists
@@ -29,7 +31,11 @@ lists.zip([x, y], null, array.every, 0).map(c => [...c]);
 // [ [ 'a', 'b', 'c' ], [ [ 1, 10 ], [ 2, 20 ], [ 3, 0 ] ] ] (longest)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.zipWith: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [List-Extra.zip: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)

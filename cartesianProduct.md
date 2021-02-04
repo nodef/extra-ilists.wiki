@@ -2,6 +2,8 @@ Lists cartesian product of lists. [:running:] [:vhs:] [:package:] [:moon:] [:led
 
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
 lists.cartesianProduct(xs, fm);
 // xs: lists
@@ -34,7 +36,11 @@ var y = [['d', 'e'], [10, 20]];
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.cartesianProduct: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:cartesianProduct)
 - [List-Extra.cartesianProduct: elm](https://package.elm-lang.org/packages/elm-community/list-extra/latest/List-Extra#cartesianProduct)

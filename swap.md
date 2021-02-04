@@ -1,5 +1,7 @@
 Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 lists.swap(x, k, l);
 // x: lists
@@ -18,7 +20,11 @@ lists.swap(x, 'a', 'd').map(c => [...c]);
 // [ [ 'd', 'b', 'c', 'a' ], [ 1, 2, 3, 4 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))

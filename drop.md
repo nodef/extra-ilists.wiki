@@ -2,6 +2,8 @@ Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 lists.drop(x, [n]);
 // x: lists
@@ -19,7 +21,11 @@ lists.drop(x, 3).map(c => [...c]);
 // [ [ 'd', 'e' ], [ 4, 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.drop: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:drop)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
