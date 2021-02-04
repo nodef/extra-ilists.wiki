@@ -1,4 +1,12 @@
-Compares two lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/compare)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/compare)
+[:vhs:](https://asciinema.org/a/340746)
+[:moon:](https://www.npmjs.com/package/@extra-lists/compare.min)
+[:scroll:](https://unpkg.com/@extra-lists/compare/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -10,7 +18,7 @@ lists.compare(x, y, [fc], [fm]);
 // y:  another lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
-// --> x=y: 0, otherwise: -ve/+ve
+// → x=y: 0, otherwise: -ve/+ve
 ```
 
 ```javascript
@@ -48,8 +56,3 @@ lists.compare(x, y, null, v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-lists/wiki/compare
 [isEqual]: https://github.com/nodef/extra-lists/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-lists/compare
-[:package:]: https://www.npmjs.com/package/@extra-lists/compare
-[:moon:]: https://www.npmjs.com/package/@extra-lists/compare.min
-[:ledger:]: https://unpkg.com/@extra-lists/compare/
-[:vhs:]: https://asciinema.org/a/340746

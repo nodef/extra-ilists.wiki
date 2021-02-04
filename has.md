@@ -1,4 +1,12 @@
-Checks if lists has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists has a key.
+[:package:](https://www.npmjs.com/package/@extra-lists/has)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/has)
+[:vhs:](https://asciinema.org/a/343731)
+[:moon:](https://www.npmjs.com/package/@extra-lists/has.min)
+[:scroll:](https://unpkg.com/@extra-lists/has/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [key], [keys], [has].
@@ -38,8 +46,3 @@ lists.has(x, 'c');
 [hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
 [key]: https://github.com/nodef/extra-lists/wiki/key
 [keys]: https://github.com/nodef/extra-lists/wiki/keys
-[:running:]: https://npm.runkit.com/@extra-lists/has
-[:vhs:]: https://asciinema.org/a/343731
-[:package:]: https://www.npmjs.com/package/@extra-lists/has
-[:moon:]: https://www.npmjs.com/package/@extra-lists/has.min
-[:ledger:]: https://unpkg.com/@extra-lists/has/

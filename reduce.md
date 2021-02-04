@@ -1,4 +1,12 @@
-Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reduces values to a single value.
+[:package:](https://www.npmjs.com/package/@extra-lists/reduce)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/reduce)
+[:vhs:](https://asciinema.org/a/340785)
+[:moon:](https://www.npmjs.com/package/@extra-lists/reduce.min)
+[:scroll:](https://unpkg.com/@extra-lists/reduce/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -39,8 +47,3 @@ lists.reduce(x, (acc, v) => acc+v, 100);
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-lists/reduce
-[:package:]: https://www.npmjs.com/package/@extra-lists/reduce
-[:moon:]: https://www.npmjs.com/package/@extra-lists/reduce.min
-[:ledger:]: https://unpkg.com/@extra-lists/reduce/
-[:vhs:]: https://asciinema.org/a/340785

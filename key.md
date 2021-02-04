@@ -1,4 +1,12 @@
-Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary key.
+[:package:](https://www.npmjs.com/package/@extra-lists/key)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/key)
+[:vhs:](https://asciinema.org/a/340776)
+[:moon:](https://www.npmjs.com/package/@extra-lists/key.min)
+[:scroll:](https://unpkg.com/@extra-lists/key/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [key], [keys], [isKey].
 
@@ -32,8 +40,3 @@ lists.key(x, 0.5);
 [key]: https://github.com/nodef/extra-lists/wiki/key
 [keys]: https://github.com/nodef/extra-lists/wiki/keys
 [isKey]: https://github.com/nodef/extra-lists/wiki/isKey
-[:running:]: https://npm.runkit.com/@extra-lists/key
-[:package:]: https://www.npmjs.com/package/@extra-lists/key
-[:moon:]: https://www.npmjs.com/package/@extra-lists/key.min
-[:ledger:]: https://unpkg.com/@extra-lists/key/
-[:vhs:]: https://asciinema.org/a/340776

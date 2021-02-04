@@ -1,4 +1,12 @@
-Combines matching entries from all lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines matching entries from all lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/zip)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/zip)
+[:vhs:](https://asciinema.org/a/340810)
+[:moon:](https://www.npmjs.com/package/@extra-lists/zip.min)
+[:scroll:](https://unpkg.com/@extra-lists/zip/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -48,8 +56,3 @@ lists.zip([x, y], null, array.every, 0).map(c => [...c]);
 
 [cartesianProduct]: https://github.com/nodef/extra-lists/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-lists/wiki/zip
-[:running:]: https://npm.runkit.com/@extra-lists/zip
-[:package:]: https://www.npmjs.com/package/@extra-lists/zip
-[:moon:]: https://www.npmjs.com/package/@extra-lists/zip.min
-[:ledger:]: https://unpkg.com/@extra-lists/zip/
-[:vhs:]: https://asciinema.org/a/340810

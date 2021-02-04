@@ -1,4 +1,12 @@
-Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets first entry.
+[:package:](https://www.npmjs.com/package/@extra-lists/head)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/head)
+[:vhs:](https://asciinema.org/a/340763)
+[:moon:](https://www.npmjs.com/package/@extra-lists/head.min)
+[:scroll:](https://unpkg.com/@extra-lists/head/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [head], [tail].
 
@@ -34,8 +42,3 @@ lists.head(x, ['', -1]);
 
 [head]: https://github.com/nodef/extra-lists/wiki/head
 [tail]: https://github.com/nodef/extra-lists/wiki/tail
-[:running:]: https://npm.runkit.com/@extra-lists/head
-[:package:]: https://www.npmjs.com/package/@extra-lists/head
-[:moon:]: https://www.npmjs.com/package/@extra-lists/head.min
-[:ledger:]: https://unpkg.com/@extra-lists/head/
-[:vhs:]: https://asciinema.org/a/340763

@@ -1,4 +1,12 @@
-Flattens nested lists to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested lists to given depth.
+[:package:](https://www.npmjs.com/package/@extra-lists/flat)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/flat)
+[:vhs:](https://asciinema.org/a/340758)
+[:moon:](https://www.npmjs.com/package/@extra-lists/flat.min)
+[:scroll:](https://unpkg.com/@extra-lists/flat/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [flat], [flatMap].
 
@@ -51,8 +59,3 @@ lists.flat(x, 2).map(c => [...c]);
 
 [flat]: https://github.com/nodef/extra-lists/wiki/flat
 [flatMap]: https://github.com/nodef/extra-lists/wiki/flatMap
-[:running:]: https://npm.runkit.com/@extra-lists/flat
-[:package:]: https://www.npmjs.com/package/@extra-lists/flat
-[:moon:]: https://www.npmjs.com/package/@extra-lists/flat.min
-[:ledger:]: https://unpkg.com/@extra-lists/flat/
-[:vhs:]: https://asciinema.org/a/340758

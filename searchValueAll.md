@@ -1,4 +1,12 @@
-Finds keys with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds keys with given value.
+[:package:](https://www.npmjs.com/package/@extra-lists/search-value-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/search-value-all)
+[:vhs:](https://asciinema.org/a/340795)
+[:moon:](https://www.npmjs.com/package/@extra-lists/search-value-all.min)
+[:scroll:](https://unpkg.com/@extra-lists/search-value-all/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [searchValue], [searchValueAll].<br>
 > Similar: [search], [searchValue].
@@ -40,8 +48,3 @@ var x = [['a', 'b', 'c', 'd', 'e'], [1, -2, 3, 2, 5]];
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
 [searchValueAll]: https://github.com/nodef/extra-lists/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-lists/wiki/search
-[:running:]: https://npm.runkit.com/@extra-lists/search-value-all
-[:package:]: https://www.npmjs.com/package/@extra-lists/search-value-all
-[:moon:]: https://www.npmjs.com/package/@extra-lists/search-value-all.min
-[:ledger:]: https://unpkg.com/@extra-lists/search-value-all/
-[:vhs:]: https://asciinema.org/a/340795

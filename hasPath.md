@@ -1,4 +1,12 @@
-Checks if nested lists has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested lists has a path.
+[:package:](https://www.npmjs.com/package/@extra-lists/has-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/has-path)
+[:vhs:](https://asciinema.org/a/343729)
+[:moon:](https://www.npmjs.com/package/@extra-lists/has-path.min)
+[:scroll:](https://unpkg.com/@extra-lists/has-path/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath].
@@ -36,11 +44,6 @@ lists.hasPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:running:]: https://npm.runkit.com/@extra-lists/has-path
-[:vhs:]: https://asciinema.org/a/343729
-[:package:]: https://www.npmjs.com/package/@extra-lists/has-path
-[:moon:]: https://www.npmjs.com/package/@extra-lists/has-path.min
-[:ledger:]: https://unpkg.com/@extra-lists/has-path/
 [has]: https://github.com/nodef/extra-lists/wiki/has
 [hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
 [hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry

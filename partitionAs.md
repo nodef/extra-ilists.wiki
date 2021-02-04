@@ -1,4 +1,12 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by similarity.
+[:package:](https://www.npmjs.com/package/@extra-lists/partition-as)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/partition-as)
+[:vhs:](https://asciinema.org/a/340783)
+[:moon:](https://www.npmjs.com/package/@extra-lists/partition-as.min)
+[:scroll:](https://unpkg.com/@extra-lists/partition-as/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [partition], [partitionAs].
 
@@ -8,7 +16,7 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 lists.partitionAs(x, [fm]);
 // x:  lists
 // fm: map function (v, k, x)
-// --> Map {key => values}
+// → Map {key => values}
 ```
 
 ```javascript
@@ -40,8 +48,3 @@ lists.partitionAs(x, v => v % 3);
 
 [partition]: https://github.com/nodef/extra-lists/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-lists/wiki/partitionAs
-[:running:]: https://npm.runkit.com/@extra-lists/partition-as
-[:package:]: https://www.npmjs.com/package/@extra-lists/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-lists/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-lists/partition-as/
-[:vhs:]: https://asciinema.org/a/340783

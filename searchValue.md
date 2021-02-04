@@ -1,4 +1,12 @@
-Finds key with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key with given value.
+[:package:](https://www.npmjs.com/package/@extra-lists/search-value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/search-value)
+[:vhs:](https://asciinema.org/a/340794)
+[:moon:](https://www.npmjs.com/package/@extra-lists/search-value.min)
+[:scroll:](https://unpkg.com/@extra-lists/search-value/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [searchValue], [searchValueAll].<br>
 > Similar: [search], [searchValue].
@@ -40,8 +48,3 @@ lists.searchValue(x, 2, null, v => Math.abs(v));
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
 [searchValueAll]: https://github.com/nodef/extra-lists/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-lists/wiki/search
-[:running:]: https://npm.runkit.com/@extra-lists/search-value
-[:package:]: https://www.npmjs.com/package/@extra-lists/search-value
-[:moon:]: https://www.npmjs.com/package/@extra-lists/search-value.min
-[:ledger:]: https://unpkg.com/@extra-lists/search-value/
-[:vhs:]: https://asciinema.org/a/340794

@@ -1,4 +1,12 @@
-Gets size of lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/length)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/length)
+[:vhs:](https://asciinema.org/a/340778)
+[:moon:](https://www.npmjs.com/package/@extra-lists/length.min)
+[:scroll:](https://unpkg.com/@extra-lists/length/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [size], [isEmpty].
 
@@ -28,8 +36,3 @@ lists.length(x);
 
 [size]: https://github.com/nodef/extra-lists/wiki/size
 [isEmpty]: https://github.com/nodef/extra-lists/wiki/isEmpty
-[:running:]: https://npm.runkit.com/@extra-lists/length
-[:package:]: https://www.npmjs.com/package/@extra-lists/length
-[:moon:]: https://www.npmjs.com/package/@extra-lists/length.min
-[:ledger:]: https://unpkg.com/@extra-lists/length/
-[:vhs:]: https://asciinema.org/a/340778

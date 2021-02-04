@@ -1,4 +1,12 @@
-Checks if two lists are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two lists are equal.
+[:package:](https://www.npmjs.com/package/@extra-lists/is-equal)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/is-equal)
+[:vhs:](https://asciinema.org/a/340771)
+[:moon:](https://www.npmjs.com/package/@extra-lists/is-equal.min)
+[:scroll:](https://unpkg.com/@extra-lists/is-equal/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -43,8 +51,3 @@ lists.isEqual(x, y, null, v => v % 10);
 
 [compare]: https://github.com/nodef/extra-lists/wiki/compare
 [isEqual]: https://github.com/nodef/extra-lists/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-lists/is-equal
-[:package:]: https://www.npmjs.com/package/@extra-lists/is-equal
-[:moon:]: https://www.npmjs.com/package/@extra-lists/is-equal.min
-[:ledger:]: https://unpkg.com/@extra-lists/is-equal/
-[:vhs:]: https://asciinema.org/a/340771

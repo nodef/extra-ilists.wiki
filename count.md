@@ -1,4 +1,12 @@
-Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts values which satisfy a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/count)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/count)
+[:vhs:](https://asciinema.org/a/340748)
+[:moon:](https://www.npmjs.com/package/@extra-lists/count.min)
+[:scroll:](https://unpkg.com/@extra-lists/count/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [count], [countAs].
 
@@ -34,8 +42,3 @@ lists.count(x, v => v % 2 === 0);
 
 [count]: https://github.com/nodef/extra-lists/wiki/count
 [countAs]: https://github.com/nodef/extra-lists/wiki/countAs
-[:running:]: https://npm.runkit.com/@extra-lists/count
-[:package:]: https://www.npmjs.com/package/@extra-lists/count
-[:moon:]: https://www.npmjs.com/package/@extra-lists/count.min
-[:ledger:]: https://unpkg.com/@extra-lists/count/
-[:vhs:]: https://asciinema.org/a/340748

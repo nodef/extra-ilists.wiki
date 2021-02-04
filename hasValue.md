@@ -1,4 +1,12 @@
-Checks if lists has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists has a value.
+[:package:](https://www.npmjs.com/package/@extra-lists/has-value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/has-value)
+[:vhs:](https://asciinema.org/a/343735)
+[:moon:](https://www.npmjs.com/package/@extra-lists/has-value.min)
+[:scroll:](https://unpkg.com/@extra-lists/has-value/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [value], [values], [hasValue].
@@ -43,8 +51,3 @@ lists.hasValue(x, 3, null, v => Math.abs(v));
 [hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
 [value]: https://github.com/nodef/extra-lists/wiki/value
 [values]: https://github.com/nodef/extra-lists/wiki/values
-[:running:]: https://npm.runkit.com/@extra-lists/has-value
-[:vhs:]: https://asciinema.org/a/343735
-[:package:]: https://www.npmjs.com/package/@extra-lists/has-value
-[:moon:]: https://www.npmjs.com/package/@extra-lists/has-value.min
-[:ledger:]: https://unpkg.com/@extra-lists/has-value/

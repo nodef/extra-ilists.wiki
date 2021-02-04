@@ -1,4 +1,12 @@
-Checks if lists is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists is empty.
+[:package:](https://www.npmjs.com/package/@extra-lists/is-empty)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/is-empty)
+[:vhs:](https://asciinema.org/a/340768)
+[:moon:](https://www.npmjs.com/package/@extra-lists/is-empty.min)
+[:scroll:](https://unpkg.com/@extra-lists/is-empty/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [size], [isEmpty].
 
@@ -34,8 +42,3 @@ lists.isEmpty(x);
 
 [size]: https://github.com/nodef/extra-lists/wiki/size
 [isEmpty]: https://github.com/nodef/extra-lists/wiki/isEmpty
-[:running:]: https://npm.runkit.com/@extra-lists/is-empty
-[:package:]: https://www.npmjs.com/package/@extra-lists/is-empty
-[:moon:]: https://www.npmjs.com/package/@extra-lists/is-empty.min
-[:ledger:]: https://unpkg.com/@extra-lists/is-empty/
-[:vhs:]: https://asciinema.org/a/340768

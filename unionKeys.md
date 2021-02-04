@@ -1,4 +1,12 @@
-Gives keys present in any lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives keys present in any lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/union-keys)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/union-keys)
+[:vhs:](https://asciinema.org/a/340807)
+[:moon:](https://www.npmjs.com/package/@extra-lists/union-keys.min)
+[:scroll:](https://unpkg.com/@extra-lists/union-keys/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [unionKeys], [intersectionKeys].
 
@@ -33,8 +41,3 @@ lists.unionKeys(x, y);
 
 [unionKeys]: https://github.com/nodef/extra-lists/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-lists/wiki/intersectionKeys
-[:running:]: https://npm.runkit.com/@extra-lists/union-keys
-[:package:]: https://www.npmjs.com/package/@extra-lists/union-keys
-[:moon:]: https://www.npmjs.com/package/@extra-lists/union-keys.min
-[:ledger:]: https://unpkg.com/@extra-lists/union-keys/
-[:vhs:]: https://asciinema.org/a/340807

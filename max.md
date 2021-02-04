@@ -1,4 +1,12 @@
-Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest value.
+[:package:](https://www.npmjs.com/package/@extra-lists/max)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/max)
+[:vhs:](https://asciinema.org/a/340780)
+[:moon:](https://www.npmjs.com/package/@extra-lists/max.min)
+[:scroll:](https://unpkg.com/@extra-lists/max/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -9,7 +17,7 @@ lists.max(x, [fc], [fm]);
 // x:  lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
-// --> [key, value]
+// → [key, value]
 ```
 
 ```javascript
@@ -38,8 +46,3 @@ lists.max(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-lists/wiki/min
 [max]: https://github.com/nodef/extra-lists/wiki/max
 [range]: https://github.com/nodef/extra-lists/wiki/range
-[:running:]: https://npm.runkit.com/@extra-lists/max
-[:package:]: https://www.npmjs.com/package/@extra-lists/max
-[:moon:]: https://www.npmjs.com/package/@extra-lists/max.min
-[:ledger:]: https://unpkg.com/@extra-lists/max/
-[:vhs:]: https://asciinema.org/a/340780

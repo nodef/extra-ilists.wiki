@@ -1,4 +1,12 @@
-Lists cartesian product of lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/cartesian-product)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/cartesian-product)
+[:vhs:](https://asciinema.org/a/340744)
+[:moon:](https://www.npmjs.com/package/@extra-lists/cartesian-product.min)
+[:scroll:](https://unpkg.com/@extra-lists/cartesian-product/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -52,8 +60,3 @@ var y = [['d', 'e'], [10, 20]];
 
 [cartesianProduct]: https://github.com/nodef/extra-lists/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-lists/wiki/zip
-[:running:]: https://npm.runkit.com/@extra-lists/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-lists/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-lists/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-lists/cartesian-product/
-[:vhs:]: https://asciinema.org/a/340744

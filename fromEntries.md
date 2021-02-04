@@ -1,4 +1,12 @@
-Creates lists from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates lists from entries.
+[:package:](https://www.npmjs.com/package/@extra-lists/from-entries)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/from-entries)
+[:vhs:](https://asciinema.org/a/341144)
+[:moon:](https://www.npmjs.com/package/@extra-lists/from-entries.min)
+[:scroll:](https://unpkg.com/@extra-lists/from-entries/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 <br>
 
@@ -22,9 +30,3 @@ lists.fromEntries(es).map(c => [...c]);
 ## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
-
-[:running:]: https://npm.runkit.com/@extra-lists/from-entries
-[:package:]: https://www.npmjs.com/package/@extra-lists/from-entries
-[:moon:]: https://www.npmjs.com/package/@extra-lists/from-entries.min
-[:ledger:]: https://unpkg.com/@extra-lists/from-entries/
-[:vhs:]: https://asciinema.org/a/341144

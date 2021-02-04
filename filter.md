@@ -1,4 +1,12 @@
-Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps entries which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/filter)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/filter)
+[:vhs:](https://asciinema.org/a/340754)
+[:moon:](https://www.npmjs.com/package/@extra-lists/filter.min)
+[:scroll:](https://unpkg.com/@extra-lists/filter/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -48,8 +56,3 @@ lists.filter(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-lists/filter
-[:package:]: https://www.npmjs.com/package/@extra-lists/filter
-[:moon:]: https://www.npmjs.com/package/@extra-lists/filter.min
-[:ledger:]: https://unpkg.com/@extra-lists/filter/
-[:vhs:]: https://asciinema.org/a/340754

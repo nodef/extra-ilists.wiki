@@ -1,4 +1,12 @@
-Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets value at key.
+[:package:](https://www.npmjs.com/package/@extra-lists/set)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/set)
+[:vhs:](https://asciinema.org/a/340796)
+[:moon:](https://www.npmjs.com/package/@extra-lists/set.min)
+[:scroll:](https://unpkg.com/@extra-lists/set/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [get], [set], [remove].
 
@@ -34,8 +42,3 @@ lists.set(x, 'd', 80);
 [set]: https://github.com/nodef/extra-lists/wiki/set
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-lists/set
-[:package:]: https://www.npmjs.com/package/@extra-lists/set
-[:moon:]: https://www.npmjs.com/package/@extra-lists/set.min
-[:ledger:]: https://unpkg.com/@extra-lists/set/
-[:vhs:]: https://asciinema.org/a/340796

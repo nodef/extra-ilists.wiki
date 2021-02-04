@@ -1,4 +1,12 @@
-Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if any value satisfies a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/some)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/some)
+[:vhs:](https://asciinema.org/a/340799)
+[:moon:](https://www.npmjs.com/package/@extra-lists/some.min)
+[:scroll:](https://unpkg.com/@extra-lists/some/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [some], [every].
 
@@ -33,8 +41,3 @@ lists.some(x, v => v < 0);
 
 [some]: https://github.com/nodef/extra-lists/wiki/some
 [every]: https://github.com/nodef/extra-lists/wiki/every
-[:running:]: https://npm.runkit.com/@extra-lists/some
-[:package:]: https://www.npmjs.com/package/@extra-lists/some
-[:moon:]: https://www.npmjs.com/package/@extra-lists/some.min
-[:ledger:]: https://unpkg.com/@extra-lists/some/
-[:vhs:]: https://asciinema.org/a/340799

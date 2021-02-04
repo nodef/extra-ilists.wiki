@@ -1,4 +1,12 @@
-Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary value.
+[:package:](https://www.npmjs.com/package/@extra-lists/value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/value)
+[:vhs:](https://asciinema.org/a/340808)
+[:moon:](https://www.npmjs.com/package/@extra-lists/value.min)
+[:scroll:](https://unpkg.com/@extra-lists/value/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [value], [values], [isValue].
 
@@ -32,8 +40,3 @@ lists.value(x, 0.5);
 [value]: https://github.com/nodef/extra-lists/wiki/value
 [values]: https://github.com/nodef/extra-lists/wiki/values
 [isValue]: https://github.com/nodef/extra-lists/wiki/isValue
-[:running:]: https://npm.runkit.com/@extra-lists/value
-[:package:]: https://www.npmjs.com/package/@extra-lists/value
-[:moon:]: https://www.npmjs.com/package/@extra-lists/value.min
-[:ledger:]: https://unpkg.com/@extra-lists/value/
-[:vhs:]: https://asciinema.org/a/340808

@@ -1,4 +1,12 @@
-Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Exchanges two values.
+[:package:](https://www.npmjs.com/package/@extra-lists/swap)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/swap)
+[:vhs:](https://asciinema.org/a/340802)
+[:moon:](https://www.npmjs.com/package/@extra-lists/swap.min)
+[:scroll:](https://unpkg.com/@extra-lists/swap/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 <br>
 
@@ -29,10 +37,3 @@ lists.swap(x, 'a', 'd').map(c => [...c]);
 - [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
-
-[swap]: https://github.com/nodef/extra-lists/wiki/swap
-[:running:]: https://npm.runkit.com/@extra-lists/swap
-[:package:]: https://www.npmjs.com/package/@extra-lists/swap
-[:moon:]: https://www.npmjs.com/package/@extra-lists/swap.min
-[:ledger:]: https://unpkg.com/@extra-lists/swap/
-[:vhs:]: https://asciinema.org/a/340802

@@ -1,4 +1,12 @@
-Picks an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary submap.
+[:package:](https://www.npmjs.com/package/@extra-lists/subset)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/subset)
+[:vhs:](https://asciinema.org/a/341139)
+[:moon:](https://www.npmjs.com/package/@extra-lists/subset.min)
+[:scroll:](https://unpkg.com/@extra-lists/subset/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [subset], [subsets], [isSubset].
 
@@ -36,11 +44,6 @@ lists.subset(x, 2, 0.3).map(c => [...c]);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
-[:running:]: https://npm.runkit.com/@extra-lists/subset
-[:vhs:]: https://asciinema.org/a/341139
-[:package:]: https://www.npmjs.com/package/@extra-lists/subset
-[:moon:]: https://www.npmjs.com/package/@extra-lists/subset.min
-[:ledger:]: https://unpkg.com/@extra-lists/subset/
 [subset]: https://github.com/nodef/extra-lists/wiki/subset
 [subsets]: https://github.com/nodef/extra-lists/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-lists/wiki/isSubset

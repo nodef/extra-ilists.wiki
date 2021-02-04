@@ -1,4 +1,12 @@
-Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts occurrences of values.
+[:package:](https://www.npmjs.com/package/@extra-lists/count-as)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/count-as)
+[:vhs:](https://asciinema.org/a/340749)
+[:moon:](https://www.npmjs.com/package/@extra-lists/count-as.min)
+[:scroll:](https://unpkg.com/@extra-lists/count-as/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [count], [countAs].
 
@@ -8,7 +16,7 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 lists.countAs(x, [fm]);
 // x:  lists
 // fm: map function (v, k, x)
-// --> Map {value => count}
+// → Map {value => count}
 ```
 
 ```javascript
@@ -35,8 +43,3 @@ lists.countAs(x, v => v % 2);
 
 [count]: https://github.com/nodef/extra-lists/wiki/count
 [countAs]: https://github.com/nodef/extra-lists/wiki/countAs
-[:running:]: https://npm.runkit.com/@extra-lists/count-as
-[:package:]: https://www.npmjs.com/package/@extra-lists/count-as
-[:moon:]: https://www.npmjs.com/package/@extra-lists/count-as.min
-[:ledger:]: https://unpkg.com/@extra-lists/count-as/
-[:vhs:]: https://asciinema.org/a/340749

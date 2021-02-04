@@ -1,4 +1,12 @@
-Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest entry.
+[:package:](https://www.npmjs.com/package/@extra-lists/min)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/min)
+[:vhs:](https://asciinema.org/a/340781)
+[:moon:](https://www.npmjs.com/package/@extra-lists/min.min)
+[:scroll:](https://unpkg.com/@extra-lists/min/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -9,7 +17,7 @@ lists.min(x, [fc], [fm]);
 // x:  lists
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
-// --> [key, value]
+// → [key, value]
 ```
 
 ```javascript
@@ -38,8 +46,3 @@ lists.min(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-lists/wiki/min
 [max]: https://github.com/nodef/extra-lists/wiki/max
 [range]: https://github.com/nodef/extra-lists/wiki/range
-[:running:]: https://npm.runkit.com/@extra-lists/min
-[:package:]: https://www.npmjs.com/package/@extra-lists/min
-[:moon:]: https://www.npmjs.com/package/@extra-lists/min.min
-[:ledger:]: https://unpkg.com/@extra-lists/min/
-[:vhs:]: https://asciinema.org/a/340781

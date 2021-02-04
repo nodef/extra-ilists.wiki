@@ -1,4 +1,12 @@
-Discards entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards entries which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/reject)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/reject)
+[:vhs:](https://asciinema.org/a/340786)
+[:moon:](https://www.npmjs.com/package/@extra-lists/reject.min)
+[:scroll:](https://unpkg.com/@extra-lists/reject/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -48,8 +56,3 @@ lists.reject(x, v => v % 2 === 0);
 [filter]: https://github.com/nodef/extra-lists/wiki/filter
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-lists/reject
-[:package:]: https://www.npmjs.com/package/@extra-lists/reject
-[:moon:]: https://www.npmjs.com/package/@extra-lists/reject.min
-[:ledger:]: https://unpkg.com/@extra-lists/reject/
-[:vhs:]: https://asciinema.org/a/340786

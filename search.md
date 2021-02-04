@@ -1,4 +1,12 @@
-Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of an entry passing a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/search)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/search)
+[:vhs:](https://asciinema.org/a/340791)
+[:moon:](https://www.npmjs.com/package/@extra-lists/search.min)
+[:scroll:](https://unpkg.com/@extra-lists/search/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [search], [searchAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -36,8 +44,3 @@ lists.search(x, v => v === 4);
 [searchAll]: https://github.com/nodef/extra-lists/wiki/searchAll
 [find]: https://github.com/nodef/extra-lists/wiki/find
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
-[:running:]: https://npm.runkit.com/@extra-lists/search
-[:package:]: https://www.npmjs.com/package/@extra-lists/search
-[:moon:]: https://www.npmjs.com/package/@extra-lists/search.min
-[:ledger:]: https://unpkg.com/@extra-lists/search/
-[:vhs:]: https://asciinema.org/a/340791

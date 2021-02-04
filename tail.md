@@ -1,4 +1,12 @@
-Gets lists without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets lists without the first entry.
+[:package:](https://www.npmjs.com/package/@extra-lists/tail)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/tail)
+[:vhs:](https://asciinema.org/a/340804)
+[:moon:](https://www.npmjs.com/package/@extra-lists/tail.min)
+[:scroll:](https://unpkg.com/@extra-lists/tail/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [head], [tail].
 
@@ -32,8 +40,3 @@ lists.tail(x).map(c => [...c]);
 
 [head]: https://github.com/nodef/extra-lists/wiki/head
 [tail]: https://github.com/nodef/extra-lists/wiki/tail
-[:running:]: https://npm.runkit.com/@extra-lists/tail
-[:package:]: https://www.npmjs.com/package/@extra-lists/tail
-[:moon:]: https://www.npmjs.com/package/@extra-lists/tail.min
-[:ledger:]: https://unpkg.com/@extra-lists/tail/
-[:vhs:]: https://asciinema.org/a/340804

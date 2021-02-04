@@ -1,4 +1,12 @@
-Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of first entry not passing a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/scan-until)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/scan-until)
+[:vhs:](https://asciinema.org/a/340789)
+[:moon:](https://www.npmjs.com/package/@extra-lists/scan-until.min)
+[:scroll:](https://unpkg.com/@extra-lists/scan-until/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [scanWhile], [scanUntil].
 
@@ -33,8 +41,3 @@ lists.scanUntil(x, v => v % 8 === 0);
 
 [scanWhile]: https://github.com/nodef/extra-lists/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-lists/wiki/scanUntil
-[:running:]: https://npm.runkit.com/@extra-lists/scan-until
-[:package:]: https://www.npmjs.com/package/@extra-lists/scan-until
-[:moon:]: https://www.npmjs.com/package/@extra-lists/scan-until.min
-[:ledger:]: https://unpkg.com/@extra-lists/scan-until/
-[:vhs:]: https://asciinema.org/a/340789

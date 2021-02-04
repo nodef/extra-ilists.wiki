@@ -1,4 +1,12 @@
-Gets lists with given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets lists with given keys.
+[:package:](https://www.npmjs.com/package/@extra-lists/filter-at)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/filter-at)
+[:vhs:](https://asciinema.org/a/340755)
+[:moon:](https://www.npmjs.com/package/@extra-lists/filter-at.min)
+[:scroll:](https://unpkg.com/@extra-lists/filter-at/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -48,8 +56,3 @@ lists.filterAt(x, ['b', 'd']);
 [filter]: https://github.com/nodef/extra-lists/wiki/filter
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-lists/filter-at
-[:package:]: https://www.npmjs.com/package/@extra-lists/filter-at
-[:moon:]: https://www.npmjs.com/package/@extra-lists/filter-at.min
-[:ledger:]: https://unpkg.com/@extra-lists/filter-at/
-[:vhs:]: https://asciinema.org/a/340755

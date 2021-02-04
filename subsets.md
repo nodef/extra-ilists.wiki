@@ -1,4 +1,12 @@
-Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsets.
+[:package:](https://www.npmjs.com/package/@extra-lists/subsets)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/subsets)
+[:vhs:](https://asciinema.org/a/341140)
+[:moon:](https://www.npmjs.com/package/@extra-lists/subsets.min)
+[:scroll:](https://unpkg.com/@extra-lists/subsets/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [subset], [subsets], [isSubset].
 
@@ -44,11 +52,6 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
-[:running:]: https://npm.runkit.com/@extra-lists/subsets
-[:vhs:]: https://asciinema.org/a/341140
-[:package:]: https://www.npmjs.com/package/@extra-lists/subsets
-[:moon:]: https://www.npmjs.com/package/@extra-lists/subsets.min
-[:ledger:]: https://unpkg.com/@extra-lists/subsets/
 [subset]: https://github.com/nodef/extra-lists/wiki/subset
 [subsets]: https://github.com/nodef/extra-lists/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-lists/wiki/isSubset

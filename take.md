@@ -1,4 +1,12 @@
-Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n entries only.
+[:package:](https://www.npmjs.com/package/@extra-lists/take)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/take)
+[:vhs:](https://asciinema.org/a/340805)
+[:moon:](https://www.npmjs.com/package/@extra-lists/take.min)
+[:scroll:](https://unpkg.com/@extra-lists/take/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [take], [drop].
 
@@ -34,8 +42,3 @@ lists.take(x, 3).map(c => [...c]);
 
 [take]: https://github.com/nodef/extra-lists/wiki/take
 [drop]: https://github.com/nodef/extra-lists/wiki/drop
-[:running:]: https://npm.runkit.com/@extra-lists/take
-[:package:]: https://www.npmjs.com/package/@extra-lists/take
-[:moon:]: https://www.npmjs.com/package/@extra-lists/take.min
-[:ledger:]: https://unpkg.com/@extra-lists/take/
-[:vhs:]: https://asciinema.org/a/340805

@@ -1,4 +1,12 @@
-Gets value at path in nested lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in nested lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/get-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/get-path)
+[:vhs:](https://asciinema.org/a/343728)
+[:moon:](https://www.npmjs.com/package/@extra-lists/get-path.min)
+[:scroll:](https://unpkg.com/@extra-lists/get-path/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath].<br>
@@ -40,11 +48,6 @@ lists.getPath(y, ['x', 'b', 'c']);
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [set]: https://github.com/nodef/extra-lists/wiki/set
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-lists/get-path
-[:vhs:]: https://asciinema.org/a/343728
-[:package:]: https://www.npmjs.com/package/@extra-lists/get-path
-[:moon:]: https://www.npmjs.com/package/@extra-lists/get-path.min
-[:ledger:]: https://unpkg.com/@extra-lists/get-path/
 [getAll]: https://github.com/nodef/extra-lists/wiki/getAll
 [getPath]: https://github.com/nodef/extra-lists/wiki/getPath
 [hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath

@@ -1,4 +1,12 @@
-Flattens nested lists, using map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested lists, using map function.
+[:package:](https://www.npmjs.com/package/@extra-lists/flat-map)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/flat-map)
+[:vhs:](https://asciinema.org/a/340759)
+[:moon:](https://www.npmjs.com/package/@extra-lists/flat-map.min)
+[:scroll:](https://unpkg.com/@extra-lists/flat-map/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [flat], [flatMap].
 
@@ -50,8 +58,3 @@ lists.flatMap(x, v => lists.flat(v)).map(c => [...c]);
 
 [flat]: https://github.com/nodef/extra-lists/wiki/flat
 [flatMap]: https://github.com/nodef/extra-lists/wiki/flatMap
-[:running:]: https://npm.runkit.com/@extra-lists/flat-map
-[:package:]: https://www.npmjs.com/package/@extra-lists/flat-map
-[:moon:]: https://www.npmjs.com/package/@extra-lists/flat-map.min
-[:ledger:]: https://unpkg.com/@extra-lists/flat-map/
-[:vhs:]: https://asciinema.org/a/340759

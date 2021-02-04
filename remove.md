@@ -1,4 +1,12 @@
-Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Deletes an entry.
+[:package:](https://www.npmjs.com/package/@extra-lists/remove)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/remove)
+[:vhs:](https://asciinema.org/a/340788)
+[:moon:](https://www.npmjs.com/package/@extra-lists/remove.min)
+[:scroll:](https://unpkg.com/@extra-lists/remove/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [get], [set], [remove].
 
@@ -33,8 +41,3 @@ lists.remove(x, 'd');
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [set]: https://github.com/nodef/extra-lists/wiki/set
-[:running:]: https://npm.runkit.com/@extra-lists/remove
-[:package:]: https://www.npmjs.com/package/@extra-lists/remove
-[:moon:]: https://www.npmjs.com/package/@extra-lists/remove.min
-[:ledger:]: https://unpkg.com/@extra-lists/remove/
-[:vhs:]: https://asciinema.org/a/340788

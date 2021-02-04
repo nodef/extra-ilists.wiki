@@ -1,4 +1,12 @@
-Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds values passing a test.
+[:package:](https://www.npmjs.com/package/@extra-lists/find-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/find-all)
+[:vhs:](https://asciinema.org/a/340757)
+[:moon:](https://www.npmjs.com/package/@extra-lists/find-all.min)
+[:scroll:](https://unpkg.com/@extra-lists/find-all/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -36,8 +44,3 @@ var x = [['a', 'b', 'c', 'd'], [1, 2, 3,  4]];
 [findAll]: https://github.com/nodef/extra-lists/wiki/findAll
 [search]: https://github.com/nodef/extra-lists/wiki/search
 [searchValue]: https://github.com/nodef/extra-lists/wiki/searchValue
-[:running:]: https://npm.runkit.com/@extra-lists/find-all
-[:package:]: https://www.npmjs.com/package/@extra-lists/find-all
-[:moon:]: https://www.npmjs.com/package/@extra-lists/find-all.min
-[:ledger:]: https://unpkg.com/@extra-lists/find-all/
-[:vhs:]: https://asciinema.org/a/340757

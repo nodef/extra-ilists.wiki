@@ -1,4 +1,12 @@
-Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all values.
+[:package:](https://www.npmjs.com/package/@extra-lists/values)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/values)
+[:vhs:](https://asciinema.org/a/340809)
+[:moon:](https://www.npmjs.com/package/@extra-lists/values.min)
+[:scroll:](https://unpkg.com/@extra-lists/values/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [value], [values], [isValue].
 
@@ -28,8 +36,3 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 [value]: https://github.com/nodef/extra-lists/wiki/value
 [values]: https://github.com/nodef/extra-lists/wiki/values
 [isValue]: https://github.com/nodef/extra-lists/wiki/isValue
-[:running:]: https://npm.runkit.com/@extra-lists/values
-[:package:]: https://www.npmjs.com/package/@extra-lists/values
-[:moon:]: https://www.npmjs.com/package/@extra-lists/values.min
-[:ledger:]: https://unpkg.com/@extra-lists/values/
-[:vhs:]: https://asciinema.org/a/340809

@@ -1,4 +1,12 @@
-Gives entries not present in both lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries not present in both lists.
+[:package:](https://www.npmjs.com/package/@extra-lists/symmetric-difference)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/symmetric-difference)
+[:vhs:](https://asciinema.org/a/340803)
+[:moon:](https://www.npmjs.com/package/@extra-lists/symmetric-difference.min)
+[:scroll:](https://unpkg.com/@extra-lists/symmetric-difference/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -42,8 +50,3 @@ lists.symmetricDifference(x, y).map(c => [...c]);
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-lists/symmetric-difference
-[:package:]: https://www.npmjs.com/package/@extra-lists/symmetric-difference
-[:moon:]: https://www.npmjs.com/package/@extra-lists/symmetric-difference.min
-[:ledger:]: https://unpkg.com/@extra-lists/symmetric-difference/
-[:vhs:]: https://asciinema.org/a/340803

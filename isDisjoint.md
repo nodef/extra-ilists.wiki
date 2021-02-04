@@ -1,4 +1,12 @@
-Checks if lists have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists have no common keys.
+[:package:](https://www.npmjs.com/package/@extra-lists/is-disjoint)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/is-disjoint)
+[:vhs:](https://asciinema.org/a/340766)
+[:moon:](https://www.npmjs.com/package/@extra-lists/is-disjoint.min)
+[:scroll:](https://unpkg.com/@extra-lists/is-disjoint/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -37,8 +45,3 @@ lists.isDisjoint(x, y);
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-lists/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-lists/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-lists/is-disjoint
-[:package:]: https://www.npmjs.com/package/@extra-lists/is-disjoint
-[:moon:]: https://www.npmjs.com/package/@extra-lists/is-disjoint.min
-[:ledger:]: https://unpkg.com/@extra-lists/is-disjoint/
-[:vhs:]: https://asciinema.org/a/340766

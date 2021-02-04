@@ -1,4 +1,12 @@
-Checks if lists has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if lists has a subset.
+[:package:](https://www.npmjs.com/package/@extra-lists/has-subset)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/has-subset)
+[:vhs:](https://asciinema.org/a/343734)
+[:moon:](https://www.npmjs.com/package/@extra-lists/has-subset.min)
+[:scroll:](https://unpkg.com/@extra-lists/has-subset/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [subset], [subsets], [hasSubset].
@@ -48,8 +56,3 @@ lists.hasSubset(x, y, null, v => Math.abs(v));
 [hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
 [subset]: https://github.com/nodef/extra-lists/wiki/subset
 [subsets]: https://github.com/nodef/extra-lists/wiki/subsets
-[:running:]: https://npm.runkit.com/@extra-lists/has-subset
-[:vhs:]: https://asciinema.org/a/343734
-[:package:]: https://www.npmjs.com/package/@extra-lists/has-subset
-[:moon:]: https://www.npmjs.com/package/@extra-lists/has-subset.min
-[:ledger:]: https://unpkg.com/@extra-lists/has-subset/

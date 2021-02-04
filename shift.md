@@ -1,4 +1,12 @@
-Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first entry.
+[:package:](https://www.npmjs.com/package/@extra-lists/shift)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/shift)
+[:vhs:](https://asciinema.org/a/340797)
+[:moon:](https://www.npmjs.com/package/@extra-lists/shift.min)
+[:scroll:](https://unpkg.com/@extra-lists/shift/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 <br>
 
@@ -27,10 +35,3 @@ lists.shift(x).map(c => [...c]);
 
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
-
-[shift]: https://github.com/nodef/extra-lists/wiki/shift
-[:running:]: https://npm.runkit.com/@extra-lists/shift
-[:package:]: https://www.npmjs.com/package/@extra-lists/shift
-[:moon:]: https://www.npmjs.com/package/@extra-lists/shift.min
-[:ledger:]: https://unpkg.com/@extra-lists/shift/
-[:vhs:]: https://asciinema.org/a/340797

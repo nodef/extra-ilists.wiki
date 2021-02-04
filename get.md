@@ -1,4 +1,12 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at key.
+[:package:](https://www.npmjs.com/package/@extra-lists/get)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
+[:running:](https://npm.runkit.com/@extra-lists/get)
+[:vhs:](https://asciinema.org/a/340761)
+[:moon:](https://www.npmjs.com/package/@extra-lists/get.min)
+[:scroll:](https://unpkg.com/@extra-lists/get/)
+[:newspaper:](https://nodef.github.io/extra-lists/)
+[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
@@ -35,10 +43,5 @@ lists.get(x, 'd');
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [set]: https://github.com/nodef/extra-lists/wiki/set
 [remove]: https://github.com/nodef/extra-lists/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-lists/get
-[:package:]: https://www.npmjs.com/package/@extra-lists/get
-[:moon:]: https://www.npmjs.com/package/@extra-lists/get.min
-[:ledger:]: https://unpkg.com/@extra-lists/get/
-[:vhs:]: https://asciinema.org/a/340761
 [getAll]: https://github.com/nodef/extra-lists/wiki/getAll
 [getPath]: https://github.com/nodef/extra-lists/wiki/getPath
