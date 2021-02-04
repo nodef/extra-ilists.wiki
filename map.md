@@ -1,4 +1,5 @@
 Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript

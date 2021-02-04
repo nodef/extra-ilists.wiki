@@ -1,4 +1,5 @@
 Gets lists without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [head], [tail].
 
 ```javascript

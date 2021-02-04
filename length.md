@@ -1,4 +1,5 @@
 Gets size of lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [size], [isEmpty].
 
 ```javascript

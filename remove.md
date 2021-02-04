@@ -1,4 +1,5 @@
 Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [get], [set], [remove].
 
 ```javascript

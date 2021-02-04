@@ -1,4 +1,5 @@
 Flattens nested lists to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [flat], [flatMap].
 
 ```javascript

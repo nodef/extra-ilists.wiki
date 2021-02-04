@@ -1,4 +1,5 @@
 Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [entry], [isEntry].
 
 ```javascript

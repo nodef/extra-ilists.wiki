@@ -1,4 +1,5 @@
 Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [keys], [values], [entries].
 
 ```javascript

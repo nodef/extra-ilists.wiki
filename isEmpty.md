@@ -1,4 +1,5 @@
 Checks if lists is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [size], [isEmpty].
 
 ```javascript

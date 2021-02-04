@@ -1,4 +1,5 @@
 Picks an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [subset], [subsets], [isSubset].
 
 ```javascript

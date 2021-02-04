@@ -1,4 +1,5 @@
 Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [take], [drop].
 
 ```javascript
