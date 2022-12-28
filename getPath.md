@@ -1,12 +1,4 @@
-Gets value at path in nested lists.
-[:package:](https://www.npmjs.com/package/@extra-lists/get-path)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/get-path)
-[:vhs:](https://asciinema.org/a/343728)
-[:moon:](https://www.npmjs.com/package/@extra-lists/get-path.min)
-[:scroll:](https://unpkg.com/@extra-lists/get-path/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Get value at path in nested ilists.
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath].<br>
@@ -15,24 +7,24 @@ Gets value at path in nested lists.
 <br>
 
 ```javascript
-lists.getPath(x, p);
-// x: nested lists
+function getPath(x, p)
+// x: nested ilists
 // p: path
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xilists = require('extra-ilists');
 
 var x = [['a', 'b', 'c'], [2, 4, 6]];
 var y = [['x', 'e', 'f'], [x, 10, 12]];
-lists.getPath(y, ['e']);
-// 10
+xilists.getPath(y, ['e']);
+// → 10
 
-lists.getPath(y, ['x', 'b']);
-// 4
+xilists.getPath(y, ['x', 'b']);
+// → 4
 
-lists.getPath(y, ['x', 'b', 'c']);
-// undefined
+xilists.getPath(y, ['x', 'b', 'c']);
+// → undefined
 ```
 
 <br>
@@ -45,9 +37,10 @@ lists.getPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[get]: https://github.com/nodef/extra-lists/wiki/get
-[set]: https://github.com/nodef/extra-lists/wiki/set
-[remove]: https://github.com/nodef/extra-lists/wiki/remove
-[getAll]: https://github.com/nodef/extra-lists/wiki/getAll
-[getPath]: https://github.com/nodef/extra-lists/wiki/getPath
-[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
+
+[get]: https://github.com/nodef/extra-ilists/wiki/get
+[set]: https://github.com/nodef/extra-ilists/wiki/set
+[remove]: https://github.com/nodef/extra-ilists/wiki/remove
+[getAll]: https://github.com/nodef/extra-ilists/wiki/getAll
+[getPath]: https://github.com/nodef/extra-ilists/wiki/getPath
+[hasPath]: https://github.com/nodef/extra-ilists/wiki/hasPath

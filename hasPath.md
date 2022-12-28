@@ -1,12 +1,4 @@
-Checks if nested lists has a path.
-[:package:](https://www.npmjs.com/package/@extra-lists/has-path)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/has-path)
-[:vhs:](https://asciinema.org/a/343729)
-[:moon:](https://www.npmjs.com/package/@extra-lists/has-path.min)
-[:scroll:](https://unpkg.com/@extra-lists/has-path/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Check if nested ilists has a path.
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath].
@@ -14,24 +6,24 @@ Checks if nested lists has a path.
 <br>
 
 ```javascript
-lists.hasPath(x, p);
-// x: nested lists
-// p: path
+function hasPath(x, p)
+// x: nested ilists
+// p: search path
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xilists = require('extra-ilists');
 
 var x = [['a', 'b', 'c'], [2, 4, 6]];
 var y = [['x', 'e', 'f'], [x, 10, 12]];
-lists.hasPath(y, ['e']);
-// true
+xilists.hasPath(y, ['e']);
+// → true
 
-lists.hasPath(y, ['x', 'b']);
-// true
+xilists.hasPath(y, ['x', 'b']);
+// → true
 
-lists.hasPath(y, ['x', 'b', 'c']);
-// false
+xilists.hasPath(y, ['x', 'b', 'c']);
+// → false
 ```
 
 <br>
@@ -44,9 +36,10 @@ lists.hasPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[has]: https://github.com/nodef/extra-lists/wiki/has
-[hasValue]: https://github.com/nodef/extra-lists/wiki/hasValue
-[hasEntry]: https://github.com/nodef/extra-lists/wiki/hasEntry
-[hasSubset]: https://github.com/nodef/extra-lists/wiki/hasSubset
-[hasPath]: https://github.com/nodef/extra-lists/wiki/hasPath
-[getPath]: https://github.com/nodef/extra-lists/wiki/getPath
+
+[has]: https://github.com/nodef/extra-ilists/wiki/has
+[hasValue]: https://github.com/nodef/extra-ilists/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-ilists/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-ilists/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-ilists/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-ilists/wiki/getPath

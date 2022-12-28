@@ -1,28 +1,20 @@
-Lists all key-value pairs.
-[:package:](https://www.npmjs.com/package/@extra-lists/entries)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/entries)
-[:vhs:](https://asciinema.org/a/341143)
-[:moon:](https://www.npmjs.com/package/@extra-lists/entries.min)
-[:scroll:](https://unpkg.com/@extra-lists/entries/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+List all key-value pairs.
 
 > Similar: [keys], [values], [entries].
 
 <br>
 
 ```javascript
-lists.entries(x);
-// x: lists
+function entries(x)
+// x: ilists
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xilists = require('extra-ilists');
 
 var x = [['a', 'b', 'c'], [1, 2, 3]];
-[...lists.entries(x)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
+[...xilists.entries(x)];
+// → [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 
 <br>
@@ -33,6 +25,7 @@ var x = [['a', 'b', 'c'], [1, 2, 3]];
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 
-[keys]: https://github.com/nodef/extra-lists/wiki/keys
-[values]: https://github.com/nodef/extra-lists/wiki/values
-[entries]: https://github.com/nodef/extra-lists/wiki/entries
+
+[keys]: https://github.com/nodef/extra-ilists/wiki/keys
+[values]: https://github.com/nodef/extra-ilists/wiki/values
+[entries]: https://github.com/nodef/extra-ilists/wiki/entries

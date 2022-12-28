@@ -1,30 +1,22 @@
-Calls a function for each value.
-[:package:](https://www.npmjs.com/package/@extra-lists/for-each)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/for-each)
-[:vhs:](https://asciinema.org/a/340760)
-[:moon:](https://www.npmjs.com/package/@extra-lists/for-each.min)
-[:scroll:](https://unpkg.com/@extra-lists/for-each/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Call a function for each value.
 
 <br>
 
 ```javascript
-lists.forEach(x, fc);
-// x:  lists
-// fc: called function (v, k, x)
+function forEach(x, fc)
+// x:  ilists
+// fc: null
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xilists = require('extra-ilists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, -3, -4]];
-lists.forEach(x, v => console.log(v));
-// 1
-// 2
-// -3
-// -4
+xilists.forEach(x, v => console.log(v));
+// → 1
+// → 2
+// → -3
+// → -4
 ```
 
 <br>

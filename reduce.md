@@ -1,33 +1,25 @@
-Reduces values to a single value.
-[:package:](https://www.npmjs.com/package/@extra-lists/reduce)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/reduce)
-[:vhs:](https://asciinema.org/a/340785)
-[:moon:](https://www.npmjs.com/package/@extra-lists/reduce.min)
-[:scroll:](https://unpkg.com/@extra-lists/reduce/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Reduce values of entries to a single value.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-lists.reduce(x, fr, [acc]);
-// x:   lists
+function reduce(x, fr, acc?)
+// x:   ilists
 // fr:  reduce function (acc, v, k, x)
 // acc: initial value
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xilists = require('extra-ilists');
 
 var x = [['a', 'b', 'c', 'd'], [1, 2, 3, 4]];
-lists.reduce(x, (acc, v) => acc+v);
-// 10
+xilists.reduce(x, (acc, v) => acc+v);
+// → 10
 
-lists.reduce(x, (acc, v) => acc+v, 100);
-// 110
+xilists.reduce(x, (acc, v) => acc+v, 100);
+// → 110
 ```
 
 <br>
@@ -41,9 +33,10 @@ lists.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
-[map]: https://github.com/nodef/extra-lists/wiki/map
-[reduce]: https://github.com/nodef/extra-lists/wiki/reduce
-[filter]: https://github.com/nodef/extra-lists/wiki/filter
-[filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
-[reject]: https://github.com/nodef/extra-lists/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
+
+[map]: https://github.com/nodef/extra-ilists/wiki/map
+[reduce]: https://github.com/nodef/extra-ilists/wiki/reduce
+[filter]: https://github.com/nodef/extra-ilists/wiki/filter
+[filterAt]: https://github.com/nodef/extra-ilists/wiki/filterAt
+[reject]: https://github.com/nodef/extra-ilists/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-ilists/wiki/rejectAt

@@ -1,32 +1,24 @@
-Keeps entries which pass a test.
-[:package:](https://www.npmjs.com/package/@extra-lists/filter)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/filter)
-[:vhs:](https://asciinema.org/a/340754)
-[:moon:](https://www.npmjs.com/package/@extra-lists/filter.min)
-[:scroll:](https://unpkg.com/@extra-lists/filter/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Keep entries which pass a test.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-lists.filter(x, ft);
-// x:  lists
+function filter(x, ft)
+// x:  ilists
 // ft: test function (v, k, x)
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xilists = require('extra-ilists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-lists.filter(x, v => v % 2 === 1);
-// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
+xilists.filter(x, v => v % 2 === 1);
+// → [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 
-lists.filter(x, v => v % 2 === 0);
-// [ [ 'b', 'd' ], [ 2, 4 ] ]
+xilists.filter(x, v => v % 2 === 0);
+// → [ [ 'b', 'd' ], [ 2, 4 ] ]
 ```
 
 <br>
@@ -50,9 +42,10 @@ lists.filter(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[filter]: https://github.com/nodef/extra-lists/wiki/filter
-[map]: https://github.com/nodef/extra-lists/wiki/map
-[reduce]: https://github.com/nodef/extra-lists/wiki/reduce
-[filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
-[reject]: https://github.com/nodef/extra-lists/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-lists/wiki/rejectAt
+
+[filter]: https://github.com/nodef/extra-ilists/wiki/filter
+[map]: https://github.com/nodef/extra-ilists/wiki/map
+[reduce]: https://github.com/nodef/extra-ilists/wiki/reduce
+[filterAt]: https://github.com/nodef/extra-ilists/wiki/filterAt
+[reject]: https://github.com/nodef/extra-ilists/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-ilists/wiki/rejectAt
